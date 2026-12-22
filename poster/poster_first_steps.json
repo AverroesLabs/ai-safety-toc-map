@@ -1,0 +1,3306 @@
+{
+"29b772ed19c85b3a2874b1b87d755258c6f8e72c": "r2-arxiv-the-feasibility-of-training-sovereign-la-2510-19801-0-0#s2",
+"237cd6ecea24721c00dff567172738e8b0c5748e": "r2-web-orgs-new-bis-licensing-policy-for-h200s-tough-4eca2b258242-0-1#s4",
+"016bace2806cd3cd121463cb7e58660485d4a250": "r2-lw-b-clr-s-2027-spi-agenda-plans-mkxhmbq8jmnb-0-0#s5",
+"be8f7c6fd3f59ee2eaa29d0ecf595e6ea89dd807": "r2-lw-ai-75-math-is-easier-2p5suvwod4ap-0-12#s2",
+"43275406b2c48cb5032b2ae8f196e2714ad7b8c1": "r2-eaf-disinformation-as-a-gcr-threat-multiplie-eqxanmweqbne-0-2#s6",
+"f016f20e41360cbb5b06cae1eed6dbb17b0172e2": "r2-arxiv-an-affective-taxis-hypothesis-for-alignm-2505-17024-0-0#s1",
+"9d0c71f2ba11ccf1b76c957db5144e3528efef83": "r2-eaf-the-flaws-that-make-today-s-ai-architect-kn3hgzdajbra-0-12#s6",
+"d9047880915cbd059da19622478a7413d81c4832": "r2-arxiv-position-ai-governance-needs-iso-like-in-2608-14568-0-3#s4",
+"037f5552a6a4f85b870a8ea566dd15d8db10fa6f": "r2-arxiv-democratizing-ai-governance-balancing-ex-2502-08651-0-2#s1",
+"652385248d1cc1f209494988b0c4c2914a6f093c": "r2-web-orgs-neuro-astera-f16824b5159f-0-0#s4",
+"81910923a190546acf8a4887a564ac0f4766c7fb": "r2-web-orgs-research-modeling-cooperation-f1bf7a6bfaf7-0-0#s1",
+"b04fa431f830500ec68b91b438b3f9f01917b2d1": "r2-lw-b-alignment-as-a-dot-product-of-morality-7ikwjolpbor4-0-1#s1",
+"555e235470a0c3aafb74234647cb155a39c7812c": "r2-eaf-designing-artificial-wisdom-gitwise-and-k5yf9dyhep6u-0-1#s1",
+"f3bb637ee019ad4e2b762dab38407dfdd63a9e4e": "r2-web-orgs-news-caml-19b3fb5c0ebc-0-0#s2",
+"25900afb5f4399fe7c214eae04933ff386c10453": "prog-spar-f26-strategic-interaction-between-ai-agents-crisis-bargaini#s2",
+"a051773291fb6ed60ee6f276e136cd6fc320553e": "r2-arxiv-co-creative-learning-via-metropolis-hast-2506-15468-0-0#s1",
+"9f37c36b7b8f072b433775047acf65dc419b0f6e": "r2-web-orgs-treaty-following-ai-institute-for-law-ai-2c7e642ef0c0-1-6#s3",
+"3c7d4fc40119a6b307bef03cc62bd2453bfa79d9": "r2-arxiv-position-ai-is-not-ready-for-strategic-c-2609-16189-0-0#s1",
+"5b82ee7ecdbfc38f564a2c8efb045ddd9631e872": "r2-arxiv-hysafe-ai-hybrid-safety-architectural-an-2507-17118-0-0#s2",
+"9329b4c1bf79d3e54d7720f288e44e26742238b5": "r2-arxiv-lasm-layer-wise-scaling-mechanism-for-de-2507-10610-0-1#s1",
+"fe7414fb33fb102779b65d40a8eac11c63edc3ef": "r2-lw-b-ai-178-a-fire-alarm-for-general-intellig-bk7e4jhnmykp-0-16#s5",
+"3d49bef65f75159f3ae6224b1072c49f18fded3b": "r2-web-orgs-is-openai-s-preparedness-framework-bette-c6b5f1f71b45-0-0#s1",
+"a9640c7448beec2fb36651dae561e5cfa4671802": "r2-web-orgs-interaction-models-a-scalable-approach-t-7d0b1f997989-0-0#s2",
+"b93a7aa61442c4f53caa620cda5a4fafdda19cba": "r2-arxiv-adversarial-training-for-high-stakes-rel-2205-01663-0-1#s1",
+"d9e41cdc7017644eeea618979d8a23ce3799d5e7": "r2-arxiv-adversarial-training-for-high-stakes-rel-2205-01663-0-1#s2",
+"e05b8206e46cb1e65d4463a11aea2368625b6e9a": "r2-arxiv-detecting-jailbreak-attempts-in-clinical-2602-13321-0-16#s1",
+"28f8c0a117db24b71ea6f734a57d71d303c025d7": "r2-web-orgs-notes-on-cooperating-with-unaligned-ais-d08d253a4efb-0-5#s7",
+"45389e3f41a2456f0b33567d45e1941ca76b5b58": "r2-web-orgs-reacting-to-dario-s-we-must-pace-the-fro-32ef17bd59f8-0-3#s1",
+"cf09f7e9921632992c577118cf2e01a90bf7b6b0": "r2-web-orgs-debate-chapter-8-ai-safety-atlas-dff20ed74489-0-5#s2",
+"d1d5ade4a625b50d4aa9687e3808e2be3aa4cae2": "r2-lw-ai-governance-needs-technical-work-mobq8y56pwlk-0-0#s7",
+"09b5357bc74127d312cf01c2d6ec208928b590ce": "r2-arxiv-position-paper-technical-research-and-ta-2406-06987-0-2#s7",
+"39e90f6c586a6b9b8b50a9d37c4c2b21869a8bb6": "r2-web-orgs-metr-s-gpt-4-5-pre-deployment-evaluation-5047be2a432c-0-3#s5",
+"46f8e3cefa2c2b4032b1a11659856e391512d180": "r2-arxiv-in-training-defenses-against-emergent-mi-2508-06249-0-7#s1",
+"f880ca21571273107e28208942efbcf2e63986b0": "r2-web-orgs-notes-on-handling-non-concentrated-failu-75da4d51b9a2-0-4#s1",
+"030d98fd46ca32cccfb97d423c0962bd532139a7": "r2-web-orgs-tais-rfp-research-areas-coefficient-givi-ec4104e8c281-0-12#s4",
+"4a7a550a611e546530bbe4f02e526038a94639f4": "r2-lw-b-black-box-interpretability-methodology-b-jo6lpyp7t3rp-0-0#s1",
+"ff38b00e21c0325b610483d8d9a378a99b1b6df1": "prog-spar-f26-topological-signatures-of-deception-comparing-persisten#s1",
+"37728d3f39a52de3698a4f32b17c6e7b4c064678": "prog-spar-f26-operationalizing-ai-bio-governance-a-practical-ibc-fram#s1",
+"5ef1fcd74f2a5eaa42291603a56f4cba98815398": "r2-web-orgs-kairos-apart-research-61c54254e6a3-0-0#s1",
+"ccee5fec5c0ff488b6a9ca639257a9565b120601": "r2-web-orgs-tradeoff-between-desirable-properties-fo-0e1294da3b76-0-0#s4",
+"2b73518717be751eaa2ba44952bde6a2423cb9f4": "r2-arxiv-hacktrace-behavior-supervised-detection-2610-03055-0-1#s1",
+"cf4a7a52d7fa84dbc4359240c2c0086225c3b7c5": "fund-caif-2026-multi-agent-safety-call#s6",
+"a2bdb88523e12226e4392a1a6b8377bd371a0834": "r2-eaf-retrospective-pibbss-fellowship-2023-izwpwjroqxpl-0-5#s1",
+"95585385dd4204170fff24ad48189886f53a4e2f": "r2-lw-ai-75-math-is-easier-2p5suvwod4ap-0-12#s1",
+"e9e2058d3933291126ec7470c9388a5296a65dac": [
+"r2-eaf-large-language-models-as-fiduciaries-to-cweiotmbs73i-0-3#s2"
+],
+"6a8ac12d8971be3308470c50dec37a71ec632bd8": [
+"r2-web-orgs-the-resource-frame-what-ai-doesn-t-inher-2dc602501a97-0-1#s5"
+],
+"190497f550d24a8eb26a5ddfda22e1c76368e915": [
+"media-aislg-paradigm-3#s6"
+],
+"dc806dd1953f84e3b276183e24c14255a0b95414": [
+"r2-arxiv-hard-choices-in-artificial-intelligence-2106-11022-0-0#s3"
+],
+"979adf5cb5e9f07fd7487b6e4815f7c95b7827c1": [
+"r2-eaf-the-flaws-that-make-today-s-ai-architect-kn3hgzdajbra-0-12#s6",
+"r2-eaf-disinformation-as-a-gcr-threat-multiplie-eqxanmweqbne-0-2#s3"
+],
+"dea267a6ab2ef637e76e9b9ed685ce2ab5fb659b": [
+"r2-eaf-the-economics-of-compute-export-controls-tzle4jyeaney-0-4#s1",
+"r2-eaf-a-mechanism-for-pacing-the-frontier-ammxqkaqvhmp-0-1#s1"
+],
+"2062a2e061054a461c1c9e15ae248d6229a1b701": [
+"papers-anthropic-2025-recommended-directions-evaluating-capabilities#s1",
+"r2-arxiv-lessons-from-external-review-of-deepmind-2604-21964-0-2#s1",
+"r2-arxiv-domestic-frontier-ai-regulation-an-iaea-2507-06379-0-0#s2",
+"r2-web-orgs-leveraging-the-eu-ai-code-of-practice-fo-6f1f4bf73eb6-0-3#s1",
+"r2-web-orgs-internal-channels-guidance-aiwi-1aa7ef289c96-0-4#s1",
+"r2-web-orgs-how-should-ai-companies-approach-interna-589be6fa416f-0-1#s3"
+],
+"bf76ef52942ce0b427f3040e5c67b505ff475c2c": [
+"r2-lw-ai-unsafety-via-non-zero-sum-debate-brimqeld5wyy-0-0#s2",
+"r2-web-orgs-summer-research-fellowship-2024-center-o-0f1244e6f46f-0-3#s1",
+"r2-web-orgs-mitigations-chapter-7-ai-safety-atlas-0e39d6f4dc17-0-14#s1",
+"r2-eaf-2017-ai-safety-literature-review-and-cha-xkwiepwrdfwo-0-13#s1",
+"r2-arxiv-hacktrace-behavior-supervised-detection-2610-03055-0-1#s1",
+"r2-arxiv-actionable-activation-directions-for-det-2606-20225-0-3#s3",
+"r2-web-orgs-tais-rfp-research-areas-coefficient-givi-ec4104e8c281-0-6#s5",
+"r2-arxiv-extending-mona-in-camera-dropbox-reprodu-2603-29993-0-2#s1",
+"r2-web-orgs-notes-on-handling-non-concentrated-failu-75da4d51b9a2-0-4#s1"
+],
+"43d38661cee24cd5b1b7438456baaaed97739260": [
+"meta-larsen-2022-center-for-human-compatible-ai-chai#s1"
+],
+"dcadd9c76f219c23e9f590b1f85ab54a86006234": [
+"r2-eaf-retrospective-pibbss-fellowship-2023-izwpwjroqxpl-0-5#s1"
+],
+"bcab42da04f54627db85720cc8790729e41a7a54": [
+"r2-lw-apply-to-the-conceptual-boundaries-works-tlb86dhrtygk-0-1#s2",
+"prog-mats-stream-oehm-therapeutics-biodefense#s3",
+"r2-eaf-please-donate-to-caip-post-1-of-7-on-ai-9uzhnekhxzjw-0-5#s4"
+],
+"6c4181419878b4a1194f50a9c51f17a318f2dadc": [
+"r2-web-orgs-notes-on-cooperating-with-unaligned-ais-d08d253a4efb-0-0#s1"
+],
+"058f26dad6e6f23d6631540803f02c503fc2ddd6": [
+"r2-arxiv-evaluating-human-ai-safety-a-framework-f-2603-26676-0-0#s1",
+"r2-web-orgs-concordia-ai-and-ai-verify-foundation-ai-d22a5d8275be-0-1#s2",
+"r2-web-orgs-phase-0-safety-e214899c1541-0-10#s5",
+"r2-web-orgs-how-claude-performs-on-robotics-tasks-an-e303ca6905c7-0-0#s1",
+"r2-web-orgs-u-s-open-source-ai-governance-center-for-a0daba94586e-0-1#s1",
+"r2-web-orgs-metr-s-gpt-4-5-pre-deployment-evaluation-5047be2a432c-0-3#s3"
+],
+"9bcf982e3416684aaccce86c2e3e39d7c88a2e20": [
+"r2-arxiv-learning-to-be-monitored-causal-bounds-a-2610-31733-0-0#s1",
+"r2-web-orgs-tais-rfp-research-areas-coefficient-givi-ec4104e8c281-0-12#s4",
+"r2-arxiv-the-implications-of-linguistic-illegibil-2609-02852-0-2#s1",
+"r2-web-orgs-red-teaming-openai-s-internal-agent-moni-b30896a85035-0-1#s2",
+"orgtech-luthien-2026-theory-of-change#s1",
+"r2-eaf-how-can-economists-have-an-impact-on-the-jblye98cbstf-0-6#s5"
+],
+"3018f7c8a409a4ed4a60391be64a60ccbe5f3199": [
+"r2-arxiv-how-frontier-ai-companies-could-implemen-2512-14902-0-1#s2",
+"r2-arxiv-countering-autonomous-cyber-threats-2410-18312-0-4#s1",
+"r2-arxiv-conversational-complexity-for-assessing-2409-01247-0-0#s2",
+"r2-web-orgs-layered-ai-defenses-have-holes-vulnerabi-6cecc0742735-0-2#s1",
+"r2-web-orgs-many-shot-jailbreaking-anthropic-0db64752e655-0-3#s1",
+"r2-web-orgs-the-weekly-ten-4-10-may-2026-the-guardra-9b79489311cf-0-9#s1"
+],
+"08a63bea1936cfcfa3f08944f6a7477a3b1ee063": [
+"r2-web-orgs-the-uk-ai-safety-summit-our-recommendati-8d1277fa8344-0-5#s2",
+"r2-arxiv-llm-cyber-evaluations-don-t-capture-real-2502-00072-0-0#s6",
+"r2-web-orgs-recommendations-for-implementing-ivos-pu-aa8d7ae63947-0-6#s2",
+"prog-spar-sp26-integration-testing-for-sl5-inference-deployments#s4",
+"r2-web-orgs-new-bis-licensing-policy-for-h200s-tough-4eca2b258242-0-1#s5"
+],
+"78b883baac7a332dfced8326ca670484c8fbb890": [
+"r2-web-orgs-the-weekly-ten-17-23-august-2026-the-gua-d065feee5831-0-9#s2"
+],
+"c76f2903bd755ab6c3128071bf47355f977bcfae": [
+"r2-web-orgs-frontier-ai-and-nuclear-security-frontie-1e2aa389bea7-0-3#s2"
+],
+"f04cf41726509d30525379238e428d95b1355fd9": [
+"r2-web-orgs-on-ai-progress-and-vigilance-can-go-hand-f4b654897f83-0-2#s3",
+"r2-arxiv-hysafe-ai-hybrid-safety-architectural-an-2507-17118-0-0#s2",
+"r2-arxiv-assurance-of-ai-systems-from-a-dependabi-2407-13948-0-0#s3",
+"r2-arxiv-the-digital-gorilla-rebalancing-power-in-2602-20080-0-1#s1"
+],
+"2aa1fdd0608b1f6770ff476e4dfcc46db44aab86": [
+"r2-web-orgs-the-weekly-ten-27-july-2-august-2026-the-5f766881f601-0-0#s1"
+],
+"6920717da78882b53062502da64ee49952dbcd08": [
+"r2-web-orgs-project-vend-phase-two-anthropic-6c54ca3f4c58-0-0#s1",
+"r2-arxiv-foundations-of-unknown-aware-machine-lea-2505-14933-0-1#s1"
+],
+"1cf73abee1a992e35a1e5d13833c0fc00b497465": [
+"r2-arxiv-position-ai-is-not-ready-for-strategic-c-2609-16189-0-0#s1",
+"r2-lw-b-ai-178-a-fire-alarm-for-general-intellig-bk7e4jhnmykp-0-16#s5",
+"r2-web-orgs-publications-ai-safety-asia-1255d48f3b66-0-0#s3"
+],
+"41d77b5596215d71bc9471538e9e12024f421d0c": [
+"r2-web-orgs-our-plans-until-2025-simon-institute-for-3c49944931a9-0-1#s2",
+"r2-web-orgs-my-recent-lecture-at-berkeley-and-a-visi-f99e678f3785-0-3#s3"
+],
+"c18fd24203dbb563b0c44599c58dcc28e7e523c0": [
+"r2-eaf-digital-people-could-make-ai-safer-yscqffztktzp-0-3#s3"
+],
+"61a557a99f6bcbbcd259bc45c05e4fc34b5e0fbf": [
+"r2-arxiv-co-creative-learning-via-metropolis-hast-2506-15468-0-0#s1",
+"r2-web-orgs-treaty-following-ai-institute-for-law-ai-2c7e642ef0c0-1-6#s3",
+"r2-arxiv-cooperative-ai-via-decentralized-commitm-2311-07815-0-0#s1"
+],
+"cd81782ad20c89494b2d08bb4996bb6520af07f0": [
+"r2-lw-aligned-objectives-prize-competition-8wwb9zhwk8qh-0-0#s7"
+],
+"224992bc3418b4fc56aadad0bc43a78d5e86620d": [
+"r2-arxiv-democratizing-ai-governance-balancing-ex-2502-08651-0-2#s1"
+],
+"83e15e8b85d110e33ed0e8b30b77bb0983ac71ab": [
+"r2-web-orgs-our-2025-in-review-odyssean-institute-20120a80e2c5-0-2#s2"
+],
+"224d4b5a0ce15153ffd268fe303dff97918de8c8": [
+"r2-web-orgs-flf-s-focus-future-of-life-foundation-490f74d38173-0-1#s1",
+"r2-web-orgs-news-far-ai-e607dbb1a970-0-9#s1",
+"r2-eaf-designing-artificial-wisdom-gitwise-and-k5yf9dyhep6u-0-1#s2"
+],
+"a03a4d90fa692c89d5384d81d9862ec859cf7d76": [
+"r2-arxiv-case-repositories-towards-case-based-rea-2311-10934-0-0#s8"
+],
+"055cd45b541c5a2d2e6f08a66054d84e82c8fba8": [
+"r2-arxiv-foundational-moral-values-for-ai-alignme-2311-17017-0-0#s2"
+],
+"c7400a2aecdfdb0e2635cb597d369d70902739d5": [
+"r2-eaf-video-and-transcript-of-talk-on-writing-abhsvw7rqzka-0-0#s1"
+],
+"332bec79065ab2fe712a75623ca0510f2902b305": [
+"r2-web-orgs-neuro-astera-f16824b5159f-0-0#s4",
+"r2-web-orgs-loiz-ro-fait-progresser-l-ia-s-curitaire-b1cf22dd5974-0-0#s2"
+],
+"53c7440972128691fb978f6e725583a13e6acef5": [
+"r2-web-orgs-reducing-long-term-risks-from-malevolent-fa5a462bbbe7-0-0#s2"
+],
+"328fad990aaab21388071ecc6d7a7048176a8ef5": [
+"prog-spar-f26-strategic-interaction-between-ai-agents-crisis-bargaini#s2"
+],
+"8d4291243b3eb2cf5dd97379c1323f7ee7cc77cc": [
+"r2-web-orgs-international-institutions-for-advanced-b895c9178aa1-0-4#s5"
+],
+"9422392efcf1b1199806edb5cc56dc470eee3b83": [
+"r2-arxiv-justifications-for-democratizing-ai-alig-2507-19548-0-5#s2"
+],
+"a9014cdcd02532d7b890f02879a7ce9bbdc0fb97": [
+"r2-arxiv-godseed-benevolent-or-malevolent-1402-5380-0-1#s2"
+],
+"5816c80d066a3448b4e1afb24bfbaf8812bbd6e1": [
+"r2-lw-a-test-for-language-model-consciousness-9hxh2pxffxee-0-1#s1"
+],
+"763705fe0a54d6dd263b52d4739fac646d54c7ea": [
+"r2-arxiv-position-ai-lock-in-is-in-progress-and-w-2608-14565-0-2#s8"
+],
+"62d9df6552e0c32a59b76af37b84ba746abc3443": [
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7",
+"r2-web-blogs-what-the-first-ai-elections-tell-us-da0e0da37b23-0-1#s2"
+],
+"44513984f0e1387821efddca26f490cb14638a29": [
+"r2-web-blogs-scream-if-you-want-to-move-slower-a-nasc-2bf92028208b-0-1#s1"
+],
+"9e892b3ffe663659a20b8d9f552d92c1195cde0d": [
+"r2-lw-b-a-i-and-the-second-person-standpoint-keid8ecyir7j-0-1#s5",
+"r2-eaf-the-flaws-that-make-today-s-ai-architect-kn3hgzdajbra-0-12#s6"
+],
+"6769455086107bc72984f5c1ebcd56a661d549f3": [
+"r2-lw-b-the-world-s-first-frontier-ai-regulation-vo7oyd42w8je-0-7#s3",
+"r2-eaf-the-case-for-journalism-on-ai-byrh5cmhmgdo-0-3#s1",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-web-blogs-ajeya-cotra-inside-the-openai-agent-swar-62936f3b4648-1-2#s4",
+"r2-eaf-the-end-of-openai-s-nonprofit-era-rrpgevvksqfq-0-1#s1"
+],
+"a2868b8c3acd7e09c23266e3979d6931645f812c": [
+"r2-manifund-0-exit-auditing-irreversible-decisions-i-5561eb05-ae5-0-0#s2",
+"r2-web-orgs-agents-for-cyber-defense-frontier-model-9a36ec0edcbf-0-3#s9"
+],
+"9eb01c4865ea8160ceb24a8c4a8bb72d15bffe1a": [
+"r2-eaf-eric-schmidt-s-blueprint-for-us-technolo-tnygqjpoesrg-0-0#s3",
+"r2-eaf-how-to-make-the-best-of-the-most-importa-lbtcjfxhrs8k-0-4#s1"
+],
+"d46c2e5a2c89b03e4c8e31a256658d99ff116cda": [
+"r2-arxiv-chain-of-thought-monitoring-can-be-unrel-2608-04735-0-1#s2",
+"r2-lw-does-bayes-beat-goodhart-yjq6r9wgk5at-0-2#s1",
+"r2-arxiv-towards-worst-case-guarantees-with-scale-2602-05184-0-1#s1",
+"r2-lw-why-ai-may-not-foom-77xlbxs6vyqu-0-0#s1",
+"r2-web-orgs-debate-chapter-8-ai-safety-atlas-dff20ed74489-0-0#s1",
+"r2-arxiv-salmon-self-alignment-with-instructable-2310-05910-0-4#s1",
+"r2-eaf-video-and-transcript-of-talk-on-automati-5zc7bfbpctpg-0-5#s2",
+"r2-lw-b-automated-alignment-is-harder-than-you-t-gpuyfbmnh8pj-0-2#s1"
+],
+"3882d0685c53b6be04cad6bdbbbe6610a8f97598": [
+"r2-lw-have-frontier-ai-systems-surpassed-the-s-n8vobiggrryj-0-0#s1"
+],
+"2da7c2e726403ab8c9ffde1556dfd927ba3cc98f": [
+"papers-gdm-2025-agi-safety-misalignment#s12",
+"r2-lw-b-alignment-is-missing-a-causal-account-ccfentuzyhtz-0-3#s2",
+"r2-lw-b-an-operationalization-of-opaque-serial-d-x8bvtwxtoajb-0-2#s1",
+"r2-web-orgs-san-diego-alignment-workshop-2025-far-ai-76a63697ec1a-0-6#s1",
+"r2-lw-b-claude-gpt-and-gemini-all-struggle-to-ev-dwegsepxpkjz-0-0#s1"
+],
+"bf0b1d3139791e0b70cdbf1ce0e8996def2aab64": [
+"r2-lw-b-a-taxonomy-of-barriers-to-trading-with-e-whc2w6wuhev4-0-1#s2"
+],
+"757935445eb9d054a4022427e993207f44e1d515": [
+"meta-larsen-2022-center-for-human-compatible-ai-chai#s1",
+"r2-lw-b-corrigibility-research-fund-grantees-rou-ckarj4gaqgfj-0-2#s1"
+],
+"16f7c4e2ca8abb75792455493fe4127a621540b1": [
+"r2-lw-an-119-ai-safety-when-agents-are-shaped-kx7nv8dhtfig-0-0#s2",
+"r2-lw-ai-learns-betrayal-and-how-to-avoid-it-oecxs2zcn4rp-0-0#s1"
+],
+"78f2499bf6247c45cc85f2de84e43b7b50fe2371": [
+"r2-lw-on-the-uk-summit-zbrvxgu264u3-0-6#s4",
+"r2-lw-without-fundamental-advances-misalignmen-gfzfdhzhcuyw-0-9#s1",
+"r2-arxiv-military-ai-cyber-agents-maicas-constitu-2506-12094-0-2#s7"
+],
+"450bb5ad7b7a263ceed766c29fea175b556f97b9": [
+"r2-lw-b-ai-187-coming-into-play-o7pywzwwwgde-0-0#s1",
+"r2-lw-b-auditing-games-for-sandbagging-paper-qmlwkemqmdat-0-2#s2",
+"eaf-robertson-2024-aigov-agendas-compute-governance#s3",
+"r2-lw-exploring-mild-behaviour-in-embedded-age-vns4vgkgd6yg-0-2#s1",
+"r2-web-orgs-international-ai-safety-report-2025-inte-78e77ef68e54-0-4#s1"
+],
+"6c9afc7f3198a3a8585c602841effc4d2af1abaa": [
+"meta-katz-2025-map-of-work-needed-safe-ai#s11",
+"r2-lw-deep-forgetting-unlearning-for-safely-sc-mfavspg4sxkr-0-2#s2",
+"r2-lw-b-fable-6-the-return-of-the-king-r9hshhssfabh-0-1#s2",
+"r2-web-orgs-precaution-shouldn-t-keep-open-source-ai-d138136e2941-0-0#s2"
+],
+"36053d74d03f0be6593570455ef056dee618c10e": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"0cd64c5ac923f005bb007ec6959a696d49a5c0aa": [
+"r2-arxiv-effective-mitigations-for-systemic-risks-2412-02145-0-15#s3"
+],
+"41d2a86cc1c92e55d0dbc943b26546175883d8d6": [
+"r2-lw-ai-11-in-search-of-a-moat-ywtjl6kpnlrx-0-6#s1",
+"r2-eaf-red-teaming-existential-risk-from-ai-cmcwchnkswqw-0-2#s2",
+"r2-lw-an-73-detecting-catastrophic-failures-by-mqqfnbvd5myr-0-2#s1",
+"r2-eaf-list-of-projects-that-seem-impactful-for-mwlyqxbaup2j-0-10#s1"
+],
+"2fe6bc11f3c9210473fcfe99825f789a8d3f04e6": [
+"r2-arxiv-semantic-misalignment-in-vision-language-2601-08355-0-0#s1"
+],
+"60ab3fe95ab04375410e58e76a4736f44bdf5b01": [
+"r2-web-orgs-cnas-insights-trump-should-talk-to-xi-ab-a153af690bda-0-0#s1",
+"r2-web-orgs-ai-worker-power-is-near-its-peak-they-re-cd76312e6ddf-0-1#s1"
+],
+"23354d297f46dd4432da0330a371d5b279bbafe2": [
+"r2-manifund-agent-circuit-breaker-deterministic-safe-90c98b20-473-0-0#s2",
+"r2-eaf-an-overview-of-catastrophic-ai-risks-6wvnfkvf2i6m-0-11#s2",
+"r2-arxiv-red-teaming-ai-red-teaming-2507-05538-0-1#s3"
+],
+"10598c5ef1af407b299231c751a642f4f7bb6961": [
+"r2-web-orgs-ai-and-robotics-researchers-boycott-sout-25d119c47499-0-1#s2"
+],
+"f7873232cbec5017f1334cb398fa50233ed880fc": [
+"r2-web-orgs--e6a9679aefae-1-10#s3",
+"r2-arxiv-watching-the-ai-watchdogs-a-fairness-and-2501-13302-0-2#s1"
+],
+"cfc70d9d2ceefa1c70cd826ac62ba6bb2aa7d421": [
+"r2-eaf-five-areas-i-wish-eas-gave-more-focus-ca9qleyu2brn-0-0#s1"
+],
+"a4d709288dedf6f517ac1711aebb300e0e4d817c": [
+"r2-lw-how-emergency-medicine-solves-the-alignm-wrqjagpivxgf-0-1#s1"
+],
+"3577c2784310cc9f0b900378ea893a3d9426f431": [
+"prog-spar-f26-emergent-alignment-does-training-on-nonhuman-welfare-tr#s1"
+],
+"b663d29302fd58ca6a934f7f1d0872af8e971935": [
+"r2-eaf-dataset-poisoning-and-ai-alignment-vulne-7neu7dtzkvez-0-0#s4",
+"r2-web-orgs-report-from-our-global-civic-debate-on-g-019cc655a04a-0-0#s1"
+],
+"622fca03231c3b82454b4bbceed764b6e5243fee": [
+"r2-eaf-lead-own-share-sovereign-wealth-funds-fo-fig4xvfzbupt-0-0#s2"
+],
+"5b27bf65fc9de41b76d20223fd367f6fd54184e4": [
+"fund-caif-2026-multi-agent-safety-call#s6",
+"r2-lw-the-ai-alignment-problem-in-socio-techni-ky3n3cm45tpp-0-2#s1"
+],
+"58bf1e17b8e248bcc3b26505711afd02b9284b4e": [
+"r2-lw-b-when-the-ai-dam-breaks-from-surveillance-8hffopmcpbbe-0-4#s1"
+],
+"22893ce28525516e997fbfc58348966a723c4290": [
+"r2-eaf-discovering-alignment-windfalls-reduces-bqhnbcrmeddl-0-6#s1",
+"r2-lw-b-long-term-risks-from-ideological-fanatic-sfewetpnb8kj-1-20#s3"
+],
+"68f76bb99ebdd08797c5c0e134ce9215c8dc33be": [
+"r2-web-orgs-incentivizing-forecasting-via-social-med-2daa48a51c88-0-0#s2"
+],
+"518bfd703e0e52b2b1111b128a50b7165113c0d2": [
+"r2-lw-ai-institution-design-hackathon-eag-bay-jjfei7wxat8u-0-0#s4",
+"r2-eaf-linkpost-imagining-and-building-wise-mac-rhdkqjpmt3sc-0-0#s1"
+],
+"b8a0c4a2c06a629361bea8ab5651663ecc4b14ef": [
+"r2-web-blogs-should-we-lock-in-post-agi-agreements-un-8afebfa05c48-0-0#s3"
+],
+"55ca43a264349637755d9e30c4995c3fb9e06ed7": [
+"r2-lw-ai-58-stargate-agi-qqmwvm68gsxj-1-0#s1"
+],
+"df74da791fdf157822eb6b324918cf346603c2d1": [
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-web-orgs-monstruo-de-utilidad-ut-riesgo-ia-riesgo-c3b6f3f38f86-0-0#s2",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"f84c6bbc70cf38645d3b6e091b14d5c10ba16b24": [
+"r2-lw-b-mechanistic-interpretability-of-biologic-sjwcbywlqblo-0-1#s1"
+],
+"2f1307f13a9f86b428a65eafb70d26b06c14b72b": [
+"r2-lw-something-unfathomable-unaligned-humanit-aehjhksokzpv-0-0#s2"
+],
+"16482d2cb15356980646b5b3f44184d08aba01a3": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"30ec7dc3d75c9e63abb320368802832403fae8c0": [
+"r2-eaf-allfed-emergency-appeal-help-us-raise-80-k7hpmcaf2xez-0-0#s4"
+],
+"a6eacfdc6e8f7da139f19bc0b3897c05dd0bc03b": [
+"r2-lw-b-will-agi-arrive-before-the-worst-climate-kbk8wr2pxtu4-0-2#s1"
+],
+"8f04983d254c32033bbcf7771f2d368e0d8dde15": [
+"r2-lw-preserving-and-continuing-alignment-rese-xrxh3usuoymc-0-1#s2"
+],
+"e7c15ef83ff558a522a4aa7c5f33ca2898cfb02b": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-1#s1"
+],
+"30658a51ed019942d0d7a4eaccb46ae07a009b47": [
+"r2-web-orgs-legal-alignment-for-safe-and-ethical-ai-0e50fa4f026a-0-0#s5",
+"r2-eaf-we-need-more-diversity-in-epistemics-wor-v7vlyfgxc3co-0-5#s1"
+],
+"5e771b7eb5a51b04f29ff69acd393c8ef153b5a1": [
+"r2-eaf-project-ideas-backup-plans-cooperative-a-fdzc3bgywdnn-0-8#s3"
+],
+"d4c4c0f5b59a70ad26e79291145cf260401a94ac": [
+"r2-lw-ai-things-that-are-perhaps-as-important-gjncy9cbeit2-0-9#s2"
+],
+"986c5c9c284c79ed1163f9a65778405c3e30f38e": [
+"r2-eaf-long-term-risks-from-ideological-fanatic-edbqpt65xjsg-1-15#s4"
+],
+"21f1f86aad3221810c94ecb4b6b60d2ae7748cac": [
+"r2-arxiv-an-affective-taxis-hypothesis-for-alignm-2505-17024-0-0#s1",
+"prog-spar-f26-emotional-expression-representation-in-language-models#s1"
+],
+"89bd8a862529117347e4ff5897d7ad6733c8771e": [
+"r2-web-orgs-agi-institutions-research-fellowship-mea-222d3ab02316-0-0#s1",
+"r2-eaf-the-flaws-that-make-today-s-ai-architect-kn3hgzdajbra-0-12#s6"
+],
+"5c36ae7ae2efcefe0e67d1befb470e366f0c2339": [
+"r2-web-blogs-scream-if-you-want-to-move-slower-a-nasc-2bf92028208b-0-1#s1"
+],
+"aaec800bcaeee529281a37d50ba33db772c7899b": [
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7",
+"r2-web-blogs-what-the-first-ai-elections-tell-us-da0e0da37b23-0-1#s2"
+],
+"6e742f56655e9c1b2e5696d3bfbfc5c26f505a0c": [
+"r2-eaf-what-success-looks-like-aurbkfnjaba6-0-23#s2",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-web-blogs-ajeya-cotra-inside-the-openai-agent-swar-62936f3b4648-1-2#s4",
+"r2-eaf-the-end-of-openai-s-nonprofit-era-rrpgevvksqfq-0-1#s1",
+"r2-web-orgs-humans-on-ai-november-10th-2026-paradigm-ab6bc4a22e72-0-6#s2"
+],
+"49e478c868b5ec4ea34b2b277c4d0021f857df0e": [
+"r2-web-orgs-priorities-for-frontier-ai-policy-instit-3003f5d42106-0-6#s10",
+"r2-web-orgs-countering-ai-chip-smuggling-has-become-d014acf0bde7-0-0#s1"
+],
+"3b4051179bfc07de3f1472ef49b75c4e2fb3ae76": [
+"papers-gdm-2025-agi-safety-misalignment#s12",
+"r2-lw-b-alignment-is-missing-a-causal-account-ccfentuzyhtz-0-3#s2",
+"r2-lw-b-an-operationalization-of-opaque-serial-d-x8bvtwxtoajb-0-2#s1",
+"r2-web-orgs-san-diego-alignment-workshop-2025-far-ai-76a63697ec1a-0-6#s1",
+"r2-lw-b-claude-gpt-and-gemini-all-struggle-to-ev-dwegsepxpkjz-0-0#s1"
+],
+"2e008291d5aa540f9b928df359741fc643fbec45": [
+"r2-arxiv-chain-of-thought-monitoring-can-be-unrel-2608-04735-0-1#s2",
+"r2-lw-does-bayes-beat-goodhart-yjq6r9wgk5at-0-2#s1",
+"r2-arxiv-towards-worst-case-guarantees-with-scale-2602-05184-0-1#s1",
+"r2-lw-why-ai-may-not-foom-77xlbxs6vyqu-0-0#s1",
+"r2-web-orgs-debate-chapter-8-ai-safety-atlas-dff20ed74489-0-0#s1",
+"r2-arxiv-salmon-self-alignment-with-instructable-2310-05910-0-4#s1",
+"r2-lw-b-automated-alignment-is-harder-than-you-t-gpuyfbmnh8pj-0-2#s1",
+"r2-web-orgs-paper-highlights-april-25-by-johannes-ga-c15980968fdd-0-5#s2"
+],
+"e3157ba38f13a4e0999d654a92baa1033b21192b": [
+"r2-arxiv-governing-agentic-ai-in-fintech-2608-11344-0-0#s1",
+"r2-web-orgs-agents-for-cyber-defense-frontier-model-9a36ec0edcbf-0-3#s9"
+],
+"fc6f849d8ab87d7347ff72c15f7422d5c269b367": [
+"r2-lw-an-119-ai-safety-when-agents-are-shaped-kx7nv8dhtfig-0-0#s2",
+"r2-web-orgs-a-science-of-cooperation-infrastructure-7ce0feb61608-0-1#s6"
+],
+"6026ed3e05f7e2d0d1ee5d9612f72ca06eb4f950": [
+"r2-lw-b-notes-on-cooperating-with-unaligned-ais-olzoha9ztf2y-0-4#s1"
+],
+"ccbb41c17ab72896cff212473626f023f1ecccbb": [
+"r2-lw-b-ai-187-coming-into-play-o7pywzwwwgde-0-0#s1",
+"r2-lw-b-auditing-games-for-sandbagging-paper-qmlwkemqmdat-0-2#s2",
+"eaf-robertson-2024-aigov-agendas-compute-governance#s3",
+"r2-lw-exploring-mild-behaviour-in-embedded-age-vns4vgkgd6yg-0-2#s1",
+"r2-web-orgs-the-rogue-replication-threat-model-metr-3bbccc042d37-0-0#s2"
+],
+"0f36473bca0e522a96db254efba78179608e48e8": [
+"r2-arxiv-military-ai-cyber-agents-maicas-constitu-2506-12094-0-2#s7",
+"r2-web-orgs-ai-security-maybe-the-most-impactful-car-90cc4ba328cb-0-5#s1",
+"r2-lw-b-ai-137-an-openai-app-for-that-yfvqlidw5bgp-0-18#s2"
+],
+"c67b7cbfe9bc45f5f6f9235226c4415255615b5a": [
+"r2-lw-have-frontier-ai-systems-surpassed-the-s-n8vobiggrryj-0-0#s1"
+],
+"3beaf99209050f9effb53447dce36ee5fb838550": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"46696c67f133c9cd0c3504ae01ea1f6fb394eca7": [
+"r2-lw-ai-11-in-search-of-a-moat-ywtjl6kpnlrx-0-6#s1",
+"r2-eaf-red-teaming-existential-risk-from-ai-cmcwchnkswqw-0-2#s2",
+"r2-lw-an-73-detecting-catastrophic-failures-by-mqqfnbvd5myr-0-2#s1",
+"r2-lw-systems-that-cannot-be-unsafe-cannot-be-jixmzhgmef7q-0-0#s3"
+],
+"bd9cf6c1f4985087869534d617c7f90351579d91": [
+"r2-eaf-five-areas-i-wish-eas-gave-more-focus-ca9qleyu2brn-0-0#s1"
+],
+"d1b2f82f1e3e5cb06d2b8691ac15d9d926b579f0": [
+"r2-arxiv-semantic-misalignment-in-vision-language-2601-08355-0-0#s1"
+],
+"0c093ff9200e9da5e2b79eb396dd7f33200596c7": [
+"r2-arxiv-red-teaming-ai-red-teaming-2507-05538-0-1#s3",
+"r2-manifund-agent-circuit-breaker-deterministic-safe-90c98b20-473-0-0#s2",
+"r2-web-orgs-limitations-chapter-5-ai-safety-atlas-53532784eb5c-0-5#s1"
+],
+"1fcd1180f08e9b091c40270bc0a6e164e317b726": [
+"r2-web-orgs--e6a9679aefae-1-10#s3",
+"r2-arxiv-watching-the-ai-watchdogs-a-fairness-and-2501-13302-0-2#s1"
+],
+"bad15d88050882929c83fd6b826cbb2e837e7bbc": [
+"r2-web-blogs-the-best-ai-bill-yet-may-not-get-far-af29dc18642d-0-7#s1"
+],
+"52b54c78e3c162b3274823b4ec1ffd611f2434b7": [
+"r2-arxiv-effective-mitigations-for-systemic-risks-2412-02145-0-15#s3"
+],
+"082bbe83fb20033f1612dc0c85635afc4b450109": [
+"r2-web-orgs-cnas-insights-trump-should-talk-to-xi-ab-a153af690bda-0-0#s1",
+"r2-eaf-sam-altman-says-openai-shares-anthropic-ky3ew8gukgej-0-0#s1"
+],
+"66ec80b28303eba5caf00a7b06b91c7af6b45fe1": [
+"r2-lw-how-emergency-medicine-solves-the-alignm-wrqjagpivxgf-0-1#s1"
+],
+"32ff21e5fc516652d84200d4f99161e544f1783e": [
+"r2-eaf-dataset-poisoning-and-ai-alignment-vulne-7neu7dtzkvez-0-0#s4",
+"r2-web-orgs-report-from-our-global-civic-debate-on-g-019cc655a04a-0-0#s1"
+],
+"8762fc96b3b0c70dfcafc4e76f1d23d57e86cccb": [
+"r2-eaf-lead-own-share-sovereign-wealth-funds-fo-fig4xvfzbupt-0-0#s2"
+],
+"958654d1ee09c00bd8963fbd8b7291d8aa1675de": [
+"r2-lw-b-when-the-ai-dam-breaks-from-surveillance-8hffopmcpbbe-0-4#s1"
+],
+"603e887336825994215efdf0edb0b0b6e21d0015": [
+"r2-eaf-ai-should-be-a-good-citizen-not-just-a-g-awhmnlxxjon6-0-3#s6",
+"r2-lw-b-gradual-disempowerment-concrete-research-gav4drgydhe2-0-13#s3"
+],
+"5a75a84683fa5d4b16cbd575901a9f1c6e79253c": [
+"prog-spar-f26-emergent-alignment-does-training-on-nonhuman-welfare-tr#s1"
+],
+"7bd08bce28dbd8ebc9cd75c329b6b57dac3113b1": [
+"r2-eaf-discovering-alignment-windfalls-reduces-bqhnbcrmeddl-0-6#s1",
+"r2-web-orgs-news-far-ai-e607dbb1a970-0-9#s1"
+],
+"d967a3fb2e5fae053b2812fd82be5b246085a702": [
+"r2-eaf-benchmoral-a-benchmarking-to-assess-the-etetmc2d38gd-0-0#s4"
+],
+"08a106db895c36f8bcf6a891f8a37fbbce88bb3e": [
+"r2-web-blogs-forecasting-research-and-implementation-36f3fe13bd14-0-0#s4"
+],
+"9e8040152d709df1d922e2394f02ebe0348c2613": [
+"r2-lw-ai-institution-design-hackathon-eag-bay-jjfei7wxat8u-0-0#s4",
+"r2-web-blogs-ai-2027-c8fff640d674-1-10#s16"
+],
+"2ca82017ab79f2255f4fa4c0a466ecb533c32d67": [
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-web-orgs-monstruo-de-utilidad-ut-riesgo-ia-riesgo-c3b6f3f38f86-0-0#s2",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"f3d44f12ed2d88abd8114e60a144391c147df2ae": [
+"r2-web-orgs-legal-alignment-for-safe-and-ethical-ai-0e50fa4f026a-0-0#s5",
+"r2-lw-ai-34-chipping-away-at-chip-exports-appkqx9b8log-0-20#s1"
+],
+"22103d082fe171125ebdb008df6a3082749beb89": [
+"r2-eaf-apprenticeship-alignment-from-simulated-vk8var7htj2z-0-0#s5"
+],
+"ba9a48cc141f993282bff5a56e238150661669da": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"1c84dc63e70c48bc1671875636e1a85abb75a094": [
+"r2-eaf-allfed-emergency-appeal-help-us-raise-80-k7hpmcaf2xez-0-0#s4"
+],
+"d0b69e11530d64705dcd9d5addef47a069825643": [
+"r2-eaf-the-intelligence-dividend-an-attempt-to-wnlyeyndbgxh-0-0#s2"
+],
+"89aa41d1bb39a5640ce50750d712400cc0cf7ed9": [
+"r2-eaf-safe-for-what-world-why-the-ai-safety-fi-dcrnvzrigmmi-0-1#s1"
+],
+"064ed1ee844d1b19d9f0724fb10e9b671eed8ed5": [
+"r2-web-blogs-should-we-lock-in-post-agi-agreements-un-8afebfa05c48-0-0#s3"
+],
+"98e398435a17efb3365f24476300cedf04efee65": [
+"r2-web-orgs-humans-on-ai-september-18th-2026-paradig-837652356b30-0-4#s1"
+],
+"565c7483293a3722b138676bb0955a57ea43f50b": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-1#s1"
+],
+"18b2529dcdb3db4a4d94828aeb1fc0abfb2337aa": [
+"r2-eaf-what-is-malevolence-on-the-nature-measur-qmoqglthjatb-0-4#s1"
+],
+"faea206a2dc2a017d5b2288e7175376fb7fada95": [
+"r2-lw-b-taboo-equilibrium-less-confused-frames-f-kdq5axwanvh5-0-2#s1"
+],
+"f472df6b0593edd8ed11edf30195767256776469": [
+"r2-eaf-reasons-for-optimism-about-measuring-mal-sfkrrs2bca5i-0-0#s2"
+],
+"94f8597e8940c314453df576193d96c5a24ceb74": [
+"meta-katz-2025-map-of-work-needed-safe-ai#s11",
+"r2-lw-deep-forgetting-unlearning-for-safely-sc-mfavspg4sxkr-0-2#s2",
+"r2-lw-b-rather-than-allow-or-ban-open-weights-re-wldsxrdfbgrn-0-1#s1",
+"r2-lw-aisn-47-reasoning-models-rjnygfggyz3o-0-2#s2"
+],
+"999cdf4214be3087184bcc7bba12fc36f58fe6fe": [
+"r2-lw-b-ai-safety-is-testing-the-wrong-environme-smnnwxf3zeti-0-0#s1"
+],
+"4baf651828267ac8b558332e970531299259f5ef": [
+"r2-lw-2-ais-as-economic-agents-frwhpxz5d5qh-0-1#s3",
+"r2-web-orgs-agents-for-cyber-defense-frontier-model-9a36ec0edcbf-0-3#s9"
+],
+"edcf3f1dc5d51821b1bed38e7d251913cedf0b56": [
+"r2-arxiv-position-ai-lock-in-is-in-progress-and-w-2608-14565-0-2#s8"
+],
+"215acf679e2114d9419f420cf68fa07935f6a4ec": [
+"plans-hendrycks-schmidt-wang-2025-superintelligence-strategy#s7",
+"r2-web-orgs-priorities-for-frontier-ai-policy-instit-3003f5d42106-0-6#s10"
+],
+"43e774a6f785157966b942e53dc71e156c51ca36": [
+"r2-eaf-catastrophe-without-agency-butcaqi2knmg-0-1#s3",
+"r2-eaf-the-flaws-that-make-today-s-ai-architect-kn3hgzdajbra-0-12#s6"
+],
+"ecc43643d1a5b6066e38ae69e33133aa4210ef46": [
+"r2-web-blogs-ai-2027-b5db06d75d6e-0-13#s1",
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7"
+],
+"23b1fb641bdb135d32fd126e6464f2cc4a335ab0": [
+"r2-lw-b-the-world-s-first-frontier-ai-regulation-vo7oyd42w8je-0-7#s3",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-web-blogs-ajeya-cotra-inside-the-openai-agent-swar-62936f3b4648-1-2#s4",
+"r2-eaf-the-end-of-openai-s-nonprofit-era-rrpgevvksqfq-0-1#s1",
+"r2-web-orgs-humans-on-ai-november-10th-2026-paradigm-ab6bc4a22e72-0-6#s2"
+],
+"422be8104dc1ea15eca588e6dace9211438f8a1e": [
+"r2-arxiv-chain-of-thought-monitoring-can-be-unrel-2608-04735-0-1#s2",
+"r2-lw-does-bayes-beat-goodhart-yjq6r9wgk5at-0-2#s1",
+"r2-arxiv-towards-worst-case-guarantees-with-scale-2602-05184-0-1#s1",
+"r2-lw-why-ai-may-not-foom-77xlbxs6vyqu-0-0#s1",
+"r2-web-orgs-debate-chapter-8-ai-safety-atlas-dff20ed74489-0-0#s1",
+"r2-lw-b-automated-alignment-is-harder-than-you-t-gpuyfbmnh8pj-0-2#s1",
+"r2-arxiv-an-ai-system-evaluation-framework-for-ad-2404-05388-0-1#s2",
+"r2-lw-announcing-the-inverse-scaling-prize-250-eqxqgfxymp8h-0-1#s1"
+],
+"13e6e201c3b039f8991d5592a060b58b76263f9d": [
+"papers-gdm-2025-agi-safety-misalignment#s12",
+"r2-lw-b-alignment-is-missing-a-causal-account-ccfentuzyhtz-0-3#s2",
+"r2-lw-b-an-operationalization-of-opaque-serial-d-x8bvtwxtoajb-0-2#s1",
+"r2-web-orgs-san-diego-alignment-workshop-2025-far-ai-76a63697ec1a-0-6#s1",
+"r2-lw-b-claude-gpt-and-gemini-all-struggle-to-ev-dwegsepxpkjz-0-0#s1"
+],
+"097aabe0fac77881fb05392c66acac87a6f8cbd7": [
+"r2-lw-ai-learns-betrayal-and-how-to-avoid-it-oecxs2zcn4rp-0-0#s1",
+"r2-eaf-state-of-the-field-ai-for-epistemics-and-eepnbvimbmmn-0-6#s1"
+],
+"e0355c78daa644dfb5166d0311494acee066e495": [
+"r2-web-orgs-a-taxonomy-of-barriers-to-trading-with-e-5990aa962f94-0-6#s1"
+],
+"9389d239a8b6f9edf04f40c97d55237e3a25e629": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"03a3d99df6ce0c7b70343df1f4d2a5e713675e68": [
+"r2-lw-to-open-source-or-to-not-open-source-tha-9hezjgpkqqjf-0-3#s1",
+"r2-lw-ai-11-in-search-of-a-moat-ywtjl6kpnlrx-0-6#s1",
+"r2-eaf-red-teaming-existential-risk-from-ai-cmcwchnkswqw-0-2#s2",
+"r2-arxiv-chain-of-thought-monitorability-a-new-an-2507-11473-0-3#s8"
+],
+"c208b027312037839acafef07101c22903ca6447": [
+"r2-lw-on-the-uk-summit-zbrvxgu264u3-0-6#s4",
+"r2-lw-without-fundamental-advances-misalignmen-gfzfdhzhcuyw-0-9#s1",
+"r2-arxiv-military-ai-cyber-agents-maicas-constitu-2506-12094-0-2#s7"
+],
+"c6228965a6c0a7b8d1a7e80182ba6210270db99b": [
+"r2-lw-b-ai-187-coming-into-play-o7pywzwwwgde-0-0#s1",
+"r2-lw-b-auditing-games-for-sandbagging-paper-qmlwkemqmdat-0-2#s2",
+"eaf-robertson-2024-aigov-agendas-compute-governance#s3",
+"r2-lw-exploring-mild-behaviour-in-embedded-age-vns4vgkgd6yg-0-2#s1",
+"r2-web-orgs-the-rogue-replication-threat-model-metr-3bbccc042d37-0-0#s2"
+],
+"5942c2f9326c8e73fc8746c9d63db2c6361c9eb8": [
+"r2-lw-deep-forgetting-unlearning-for-safely-sc-mfavspg4sxkr-0-2#s2",
+"r2-lw-b-rather-than-allow-or-ban-open-weights-re-wldsxrdfbgrn-0-1#s1",
+"r2-lw-b-fable-6-the-return-of-the-king-r9hshhssfabh-0-1#s2",
+"r2-lw-red-teaming-challenges-and-research-dire-dapkk4coxx5x-0-3#s2"
+],
+"13a79874891543e2f40745bde0b1b691d9845f22": [
+"r2-web-orgs-submission-to-the-public-consultation-fo-65f7766ade03-0-0#s9"
+],
+"22b08ca2404ee86bc6e9f2ff23779c7908fad6d1": [
+"r2-arxiv-effective-mitigations-for-systemic-risks-2412-02145-0-15#s3"
+],
+"e86c2726d030b0b68854c3da67346a8463eb18de": [
+"r2-eaf-contra-sagan-on-asteroid-weaponization-kmslah9k5rdn-0-0#s2"
+],
+"0ad0e608a6aeecff4a2ac75b1c6f9dd021c53ffe": [
+"r2-web-orgs-ai-researcher-fuxin-li-future-of-life-in-14f74cb72764-0-0#s1",
+"r2-web-orgs--e6a9679aefae-1-10#s3"
+],
+"6201fed00b660620387c3acea75bb6a6104d18ad": [
+"r2-web-orgs-cnas-insights-trump-should-talk-to-xi-ab-a153af690bda-0-0#s1",
+"r2-eaf-sam-altman-says-openai-shares-anthropic-ky3ew8gukgej-0-0#s1"
+],
+"03188cbb4514f6f75db75e13742081d95ad31f40": [
+"r2-arxiv-red-teaming-ai-red-teaming-2507-05538-0-1#s3",
+"r2-web-orgs-part-3-the-proposed-solutions-4e03bab42e1b-0-0#s1",
+"r2-manifund-agent-circuit-breaker-deterministic-safe-90c98b20-473-0-0#s2"
+],
+"50edcc69008cf94c7845d930b16339491909cf2b": [
+"r2-eaf-dataset-poisoning-and-ai-alignment-vulne-7neu7dtzkvez-0-0#s4",
+"r2-lw-b-towards-a-unified-theory-of-alignment-nt23kzkygbzy-0-0#s8"
+],
+"12b75df945ccde63670947a64b6d12d81780a5bd": [
+"r2-eaf-five-areas-i-wish-eas-gave-more-focus-ca9qleyu2brn-0-0#s1"
+],
+"681da434fdfd5272a4611d2e15bad240af27cc98": [
+"r2-eaf-lead-own-share-sovereign-wealth-funds-fo-fig4xvfzbupt-0-0#s2"
+],
+"2f401c70ad145a5a9e2e8e3e51ad86d4b96e5f03": [
+"r2-web-blogs-it-s-time-to-take-ai-welfare-seriously-b-095ef71868e6-0-0#s2"
+],
+"b3a2b922a1e7d94401f57a9d4f72bdef2ad4d867": [
+"r2-lw-ai-58-stargate-agi-qqmwvm68gsxj-1-0#s1"
+],
+"c78b123d00f8ce5a63f0eb2561e4b568899420e7": [
+"prog-spar-f26-emergent-alignment-does-training-on-nonhuman-welfare-tr#s1"
+],
+"d90a65dbaf6af7b3c9ac8700261b083634636a12": [
+"r2-eaf-defense-favoured-coordination-design-ske-leekbcbhsmfh-0-1#s3"
+],
+"1892f8d07f84a67fd39f81beec69c6e7a7eda75b": [
+"r2-lw-b-gradual-disempowerment-concrete-research-gav4drgydhe2-0-13#s3",
+"r2-arxiv-co-creative-learning-via-metropolis-hast-2506-15468-0-0#s1"
+],
+"0d343964f109f06431dc738cdd1e8945293be1f4": [
+"r2-eaf-discovering-alignment-windfalls-reduces-bqhnbcrmeddl-0-6#s1",
+"r2-web-blogs-why-ai-alignment-could-be-hard-with-mode-ccdb1a2813f1-0-2#s1"
+],
+"0bc2eb456dd5caceeb9ce4d583b1c10181f6f0d7": [
+"r2-lw-ai-institution-design-hackathon-eag-bay-jjfei7wxat8u-0-0#s4",
+"r2-eaf-linkpost-imagining-and-building-wise-mac-rhdkqjpmt3sc-0-0#s1"
+],
+"d13beaaee89f2d69333e457e70b364d34033ae19": [
+"r2-web-blogs-should-we-lock-in-post-agi-agreements-un-8afebfa05c48-0-0#s3"
+],
+"c57dcef0b5c929387b84e80ee78dd6fdc92d6eb6": [
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-eaf-a-testable-approach-to-ai-value-alignmen-qcowsqbnhukb-0-1#s1",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"55555415cc5ecbc98f8bd8b7c2062595503b0dbf": [
+"r2-lw-medical-windfall-prizes-kjztmuhsz7uf-0-2#s1"
+],
+"963547c5665767a976175a956a900d689f5ab9cd": [
+"r2-eaf-video-and-transcript-of-talk-on-writing-abhsvw7rqzka-0-8#s2",
+"r2-lw-ai-34-chipping-away-at-chip-exports-appkqx9b8log-0-20#s1"
+],
+"9495d223fae69cfa95bf9e24961b8c8d7e984efe": [
+"r2-eaf-the-intelligence-dividend-an-attempt-to-wnlyeyndbgxh-0-0#s2"
+],
+"99a1220f8cd8a65da7db2777ce10487a045a2d38": [
+"r2-eaf-safe-for-what-world-why-the-ai-safety-fi-dcrnvzrigmmi-0-1#s1"
+],
+"530adf4c1e86b0b89368e86364f92a14358d64bc": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"68c98e0ed29ea965db4dd3f7e938dac17afeee74": [
+"r2-lw-ai-43-functional-discoveries-wadfcrd6kewo-0-2#s1"
+],
+"b83edfce7fb947e1961964924d27a0fff795b0e8": [
+"r2-lw-ai-alignment-incremental-progress-units-2tbtjychcgn2-0-0#s1"
+],
+"2bc1b379aeafed2def65168a356b7e5bafea408d": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-1#s1"
+],
+"24f99ac1cf51fa216359b01016662a5434339c46": [
+"r2-eaf-what-is-malevolence-on-the-nature-measur-qmoqglthjatb-0-4#s3"
+],
+"32b2f525f002b5d730fb3029e96e76bcc9a4edf9": [
+"r2-lw-b-clr-summer-research-fellowship-2026-aelwwmfcdama-0-1#s1"
+],
+"d68cf2362a4e4807264b1035aa525c2ad8236da5": [
+"r2-arxiv-an-affective-taxis-hypothesis-for-alignm-2505-17024-0-0#s1",
+"r2-lw-b-functional-emotions-and-the-pope-s-encyc-xddhrq2ejs5o-0-14#s1"
+],
+"22c2a61c96514a8a26b1472f4a261ead7aae8f7d": [
+"r2-eaf-reasons-for-optimism-about-measuring-mal-sfkrrs2bca5i-0-0#s2"
+],
+"b40fbaf9caba45acf1feee0d6a64531378218c77": [
+"r2-eaf-basic-game-theory-and-how-you-can-do-a-b-pbjiigpfjhcp-0-0#s1"
+],
+"fdc5270fcf8bea860e484c449131078492020a38": [
+"r2-web-orgs-agi-institutions-research-fellowship-mea-222d3ab02316-0-0#s1",
+"r2-lw-axrp-episode-30-ai-security-with-jeffrey-8rbk6fmgwfg4-0-6#s1"
+],
+"dbbe4a7bbd2a1f66f6fab24c51dfe8d5d9f65e89": [
+"r2-arxiv-position-ai-lock-in-is-in-progress-and-w-2608-14565-0-2#s8"
+],
+"7ece0c2576e210ee50a491d8231a0276efa8467d": [
+"r2-web-orgs-agents-for-cyber-defense-frontier-model-9a36ec0edcbf-0-3#s9",
+"r2-eaf-sabbath-of-the-machines-keeping-humans-n-uqoegsn7h5ky-0-2#s1"
+],
+"a0479e420a8f0a7cf11afdfc32cc86ba04728f80": [
+"r2-web-orgs-early-us-policy-priorities-for-agi-by-ni-a42480828d30-0-8#s2",
+"plans-hendrycks-schmidt-wang-2025-superintelligence-strategy#s7"
+],
+"dd3b4d03f4d0b1e221315c3cc7d1781de73a6b43": [
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7",
+"r2-web-blogs-what-the-first-ai-elections-tell-us-da0e0da37b23-0-1#s2"
+],
+"20d27fafd8e9ccbfae756fcb257ac01e03fbe21a": [
+"r2-web-orgs-bare-minimum-mitigations-for-autonomous-48dbb9992611-0-3#s1",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-eaf-the-end-of-openai-s-nonprofit-era-rrpgevvksqfq-0-1#s1",
+"r2-web-orgs--d392af137376-1-1#s14",
+"r2-web-orgs-humans-on-ai-november-10th-2026-paradigm-ab6bc4a22e72-0-6#s2"
+],
+"a8717bf2396fa75d5768089c4015c6ac401f0f92": [
+"r2-arxiv-chain-of-thought-monitoring-can-be-unrel-2608-04735-0-1#s2",
+"r2-lw-continuous-adversarial-quality-assurance-qgaioedkbje3-0-3#s1",
+"r2-web-orgs-debate-chapter-8-ai-safety-atlas-dff20ed74489-0-0#s1",
+"r2-lw-my-research-methodology-ef5m6cmkrd6q-0-0#s2",
+"r2-lw-cirl-wireheading-5bd75cc58225-0-0#s1",
+"r2-lw-b-ai-safety-at-the-frontier-paper-highligh-anhoadhhfzim-0-2#s2",
+"r2-lw-b-automated-alignment-is-harder-than-you-t-gpuyfbmnh8pj-0-2#s1",
+"r2-web-orgs-training-a-misaligned-reward-seeker-ad4d7b02064b-1-0#s1"
+],
+"ec7bca9fcef651e371d46f15b9dca0366be7593a": [
+"meta-larsen-2022-center-for-human-compatible-ai-chai#s1",
+"r2-lw-b-corrigibility-research-fund-grantees-rou-ckarj4gaqgfj-0-2#s1"
+],
+"35a1bcd917d4e2aa2452573f8932a522975b77ea": [
+"r2-lw-have-frontier-ai-systems-surpassed-the-s-n8vobiggrryj-0-0#s1"
+],
+"ae1c744fce14b0c39acb1dd4e3f9b30fc16cb3ee": [
+"r2-lw-b-ai-187-coming-into-play-o7pywzwwwgde-0-0#s1",
+"r2-lw-b-auditing-games-for-sandbagging-paper-qmlwkemqmdat-0-2#s2",
+"eaf-robertson-2024-aigov-agendas-compute-governance#s3",
+"r2-web-orgs--f0d09db91755-0-0#s1",
+"r2-eaf-incident-reporting-for-ai-safety-qkk5ejystp8g-0-8#s3"
+],
+"ed4954016da3b8ef29019dc6a2cafd50d9a92443": [
+"r2-lw-on-the-uk-summit-zbrvxgu264u3-0-6#s4",
+"r2-lw-without-fundamental-advances-misalignmen-gfzfdhzhcuyw-0-9#s1",
+"r2-arxiv-military-ai-cyber-agents-maicas-constitu-2506-12094-0-2#s7"
+],
+"7e1189e42de6acf896dbf0fd8192a4b9b670c0db": [
+"r2-lw-b-notes-on-cooperating-with-unaligned-ais-olzoha9ztf2y-0-4#s1"
+],
+"19cc7b0cfb4ddee3641cf05dc5a2fd818fc3190b": [
+"r2-web-orgs-commitment-games-with-conditional-inform-99b5c7427daf-0-0#s1",
+"r2-web-orgs-a-science-of-cooperation-infrastructure-7ce0feb61608-0-1#s6"
+],
+"c7061bf0fb4958624074ccc4a3a9d3909c436efe": [
+"papers-gdm-2025-agi-safety-misalignment#s12",
+"r2-lw-b-theoretical-predictions-on-the-sample-ef-ohagt7cgmjh9-0-3#s2",
+"r2-lw-b-an-operationalization-of-opaque-serial-d-x8bvtwxtoajb-0-2#s1",
+"r2-web-orgs-san-diego-alignment-workshop-2025-far-ai-76a63697ec1a-0-6#s1",
+"r2-lw-b-claude-gpt-and-gemini-all-struggle-to-ev-dwegsepxpkjz-0-0#s1"
+],
+"072f1de3ea5e0f7a2edf2f2db813aff84c778841": [
+"r2-lw-deep-forgetting-unlearning-for-safely-sc-mfavspg4sxkr-0-2#s2",
+"r2-web-orgs-agentharm-a-benchmark-for-measuring-harm-05e697fe678d-0-0#s2",
+"r2-lw-b-fable-6-the-return-of-the-king-r9hshhssfabh-0-1#s2",
+"r2-lw-red-teaming-challenges-and-research-dire-dapkk4coxx5x-0-3#s2"
+],
+"fdda0da4c45719469a2ff4bccb6e8ccfc5ffb24a": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"b6e05a6d36e3d9b06cccd8b51db17c0fc7fccd02": [
+"r2-lw-to-open-source-or-to-not-open-source-tha-9hezjgpkqqjf-0-3#s1",
+"r2-eaf-red-teaming-existential-risk-from-ai-cmcwchnkswqw-0-2#s2",
+"r2-lw-ai-22-into-the-weeds-mremyjmt8qnc-0-8#s2",
+"r2-eaf-an-overview-of-catastrophic-ai-risks-6wvnfkvf2i6m-0-2#s2"
+],
+"5e5a6185a2c82fd834f94a569498174d40e448c3": [
+"r2-web-orgs-aiuc-ai-agent-standard-insurance-cb47a44b68d8-0-0#s19"
+],
+"c7187902bee995362d83bd128db691dad5bfc42e": [
+"r2-arxiv-red-teaming-ai-red-teaming-2507-05538-0-1#s3",
+"r2-web-orgs-ai-2040-plan-a-7f77728dcff6-1-2#s3",
+"r2-lw-b-the-scalable-formal-oversight-research-p-sfhfh9hfm6jy-0-3#s1"
+],
+"3b2cd0a419771ed4991d963d018fcaae5ad1fd1e": [
+"r2-web-orgs-openai-s-dod-contract-does-not-protect-t-83aaaa4e1dbc-0-3#s1"
+],
+"05294fb0e84d55f5f8a5d001ad1e5d0de2eb5f5d": [
+"r2-lw-the-ai-regulator-s-toolbox-a-list-of-con-eyeeznwjuqeg-0-29#s2"
+],
+"4eb9868a19d1ef8726cf417523a678425ebe2047": [
+"r2-web-orgs-cnas-insights-trump-should-talk-to-xi-ab-a153af690bda-0-0#s1",
+"r2-web-orgs-ai-researcher-heather-roff-future-of-lif-bee0b50e0ac0-0-0#s1"
+],
+"de4f33ae7f8bd82ade9af3690b16d62d2d8afeef": [
+"r2-lw-categorizing-failures-as-outer-or-inner-jkwrdwsarisx-0-0#s4",
+"r2-arxiv-bayesian-variational-autoencoders-for-un-1912-05651-0-0#s1"
+],
+"ad347586b7ac6a6b70e989878b68302d22ecdd3f": [
+"r2-eaf-five-areas-i-wish-eas-gave-more-focus-ca9qleyu2brn-0-0#s1"
+],
+"275d5d8e68f79faa1e8b17300340d5121ee91a34": [
+"r2-lw-how-emergency-medicine-solves-the-alignm-wrqjagpivxgf-0-1#s1"
+],
+"228068b5ab43229bd35e5d4f526424fb2ab3abe5": [
+"r2-eaf-lead-own-share-sovereign-wealth-funds-fo-fig4xvfzbupt-0-0#s2"
+],
+"fc23ade2d60381c416d325e4a7d4ccd0f77de612": [
+"r2-arxiv-scaling-public-input-on-ai-policy-with-p-2611-16028-0-0#s1",
+"r2-web-orgs-an-odyssey-launched-update-on-the-first-06aec15acbe2-0-1#s3"
+],
+"a1989b17be2d85e790f69085031a9defdd811c3d": [
+"prog-spar-f26-emergent-alignment-does-training-on-nonhuman-welfare-tr#s1"
+],
+"c944a278cbad235324a4be2ccaef89324501669c": [
+"r2-eaf-discovering-alignment-windfalls-reduces-bqhnbcrmeddl-0-6#s1",
+"r2-lw-trying-to-deconfuse-some-core-ai-x-risk-k8jjpdfke3ra-0-9#s1"
+],
+"52edfa6230e6160a3d7cae5a8c7de719ac096f91": [
+"r2-web-blogs-it-s-time-to-take-ai-welfare-seriously-b-095ef71868e6-0-0#s2"
+],
+"40c8844eb6774cd804dfb2e430d1c9135b258ec0": [
+"r2-lw-b-gradual-disempowerment-concrete-research-gav4drgydhe2-0-13#s3",
+"r2-arxiv-co-creative-learning-via-metropolis-hast-2506-15468-0-0#s1"
+],
+"1328e983a1ff9570b46aae5f3dd961fd27f9bdd2": [
+"r2-web-blogs-forecasting-research-and-implementation-36f3fe13bd14-0-0#s4"
+],
+"42f5e9a40cc9a9c76d09747875b7f116a8d86f6e": [
+"r2-lw-ai-58-stargate-agi-qqmwvm68gsxj-1-0#s1"
+],
+"c0153488cf14c80a410c0a658b805d1b994a57dd": [
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-eaf-niceness-is-unnatural-frgn5qesfalw-0-0#s1",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"2da6f1c5198a78476de7c08bc6be24266f9b4c86": [
+"r2-manifund-operationalizing-value-lock-in-from-fron-91959ecd-d51-0-0#s1"
+],
+"6e33007b4f5b1f7d484b156531f0b26e92aa873d": [
+"r2-lw-ai-institution-design-hackathon-eag-bay-jjfei7wxat8u-0-0#s4",
+"r2-eaf-linkpost-imagining-and-building-wise-mac-rhdkqjpmt3sc-0-0#s1"
+],
+"016e638133ded7c68dd984503e385722e981fb8a": [
+"r2-web-orgs-legal-alignment-for-safe-and-ethical-ai-0e50fa4f026a-0-0#s5",
+"r2-eaf-we-need-more-diversity-in-epistemics-wor-v7vlyfgxc3co-0-5#s1"
+],
+"14547852e9b02b04304558c5df70bf12612b4fc1": [
+"r2-web-orgs-2027-spi-agenda-plans-center-on-long-ter-ef6cd30549ea-0-4#s3"
+],
+"2fd87c048ddbbed5d34a1fca94eaf1c4b82fa9fe": [
+"r2-eaf-the-intelligence-dividend-an-attempt-to-wnlyeyndbgxh-0-0#s2"
+],
+"a1927f344255bcf37f5e040d2ea94d063d712c7a": [
+"r2-lw-ai-43-functional-discoveries-wadfcrd6kewo-0-2#s1"
+],
+"025b5462a12e31da228415b600e56a56a08bebba": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"1a86e6204551195a04aa1b78f12952a55e5595a9": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-1#s1"
+],
+"55f6f452aa75a9cc866ac008869ba999e0646340": [
+"r2-eaf-safe-for-what-world-why-the-ai-safety-fi-dcrnvzrigmmi-0-1#s1"
+],
+"1e6e0a333ebbb2aa28a1eb477ca821bb4a74131e": [
+"r2-lw-preserving-and-continuing-alignment-rese-xrxh3usuoymc-0-1#s2"
+],
+"64cabfe43e3aaef96e26fd7db57253bf2740d112": [
+"r2-lw-making-ais-less-likely-to-be-spiteful-92xkpvthdhoa-0-0#s2"
+],
+"4b728870d9f6b1fe0bb0dd165d70fa0c4c9fd1bf": [
+"r2-web-orgs-coordination-challenges-for-preventing-a-a1a1ca82751b-0-0#s4"
+],
+"a189715cc337304d6b29893cb049ffd0aadd4ea4": [
+"r2-eaf-nuclear-espionage-and-ai-governance-ckfhdw5lmoo6-0-4#s1"
+],
+"bcfe68cd41d164378d8b5f32263078538c9d33a7": [
+"r2-web-orgs-the-evidence-for-ai-consciousness-today-90ab1b5b6190-0-1#s3",
+"r2-lw-why-white-box-redteaming-makes-me-feel-w-mnyncfgt3hf6-0-0#s1"
+],
+"c067a59f633d500bba4a6f68d5e8ae86d15fc9c4": [
+"r2-eaf-basic-game-theory-and-how-you-can-do-a-b-pbjiigpfjhcp-0-0#s1"
+],
+"d74197ce1abb38f40a1529789e2dd2e4cbcfcd92": [
+"r2-arxiv-position-ai-lock-in-is-in-progress-and-w-2608-14565-0-2#s8"
+],
+"2f7b7d27c1ee8c36565d2ae74ff8ff91a7a723d0": [
+"r2-web-orgs-agents-for-cyber-defense-frontier-model-9a36ec0edcbf-0-3#s9",
+"r2-arxiv-preserving-decision-sovereignty-in-milit-2604-20867-0-4#s2"
+],
+"4d1ae07885f20ad898fe7073b014411d2a304ed2": [
+"r2-web-blogs-what-the-first-ai-elections-tell-us-da0e0da37b23-0-1#s2",
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7"
+],
+"d35f9585410667aa30297195e1181f03d49869e6": [
+"r2-arxiv-chain-of-thought-monitoring-can-be-unrel-2608-04735-0-1#s2",
+"r2-arxiv-towards-worst-case-guarantees-with-scale-2602-05184-0-1#s1",
+"r2-lw-why-ai-may-not-foom-77xlbxs6vyqu-0-0#s1",
+"r2-web-orgs-debate-chapter-8-ai-safety-atlas-dff20ed74489-0-0#s1",
+"r2-lw-cirl-wireheading-5bd75cc58225-0-0#s1",
+"r2-lw-b-ai-safety-at-the-frontier-paper-highligh-anhoadhhfzim-0-2#s2",
+"r2-web-orgs-can-we-scale-human-feedback-for-complex-bc3bb53a966c-0-2#s2",
+"r2-lw-b-automated-alignment-is-harder-than-you-t-gpuyfbmnh8pj-0-2#s1"
+],
+"8561c2518801bd6709be15dc37346993357def6a": [
+"r2-eaf-evolving-openai-s-structure-3rot9iisssg8-0-0#s1",
+"r2-eaf-what-success-looks-like-aurbkfnjaba6-0-23#s2",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-lw-b-extinction-risk-is-not-the-right-first-s-xsagzeg8ce3a-0-2#s8",
+"r2-web-orgs-humans-on-ai-november-10th-2026-paradigm-ab6bc4a22e72-0-6#s2"
+],
+"5d95c641461fc27290651b908b65ebf86766b742": [
+"plans-hendrycks-schmidt-wang-2025-superintelligence-strategy#s7",
+"r2-web-orgs-priorities-for-frontier-ai-policy-instit-3003f5d42106-0-6#s10"
+],
+"9f56c7d91334ffd3e64432bfd264dea76764b6bc": [
+"r2-lw-b-a-i-and-the-second-person-standpoint-keid8ecyir7j-0-1#s5",
+"r2-web-orgs-agi-institutions-research-fellowship-mea-222d3ab02316-0-0#s1"
+],
+"ed30de134d74ac068f7885aa10f4ab75fde9d6e7": [
+"r2-lw-have-frontier-ai-systems-surpassed-the-s-n8vobiggrryj-0-0#s1"
+],
+"4e44d6844b5531b66d86b20e23e6f166a637910b": [
+"papers-gdm-2025-agi-safety-misalignment#s12",
+"r2-lw-b-alignment-is-missing-a-causal-account-ccfentuzyhtz-0-3#s2",
+"r2-lw-b-an-operationalization-of-opaque-serial-d-x8bvtwxtoajb-0-2#s1",
+"r2-lw-b-claude-gpt-and-gemini-all-struggle-to-ev-dwegsepxpkjz-0-0#s1",
+"r2-lw-b-models-trained-to-evade-topic-probes-str-2qnltnibph5e-0-0#s1"
+],
+"66ff16e39aee466fb6728f623d71dce331871baa": [
+"r2-lw-b-notes-on-cooperating-with-unaligned-ais-olzoha9ztf2y-0-4#s1"
+],
+"2d5a08ba2ee487bf1cbd7e1b400d47e33855e852": [
+"eaf-cotra-2026-use-early-tai-plan#s14",
+"r2-lw-without-fundamental-advances-misalignmen-gfzfdhzhcuyw-0-9#s1",
+"r2-arxiv-military-ai-cyber-agents-maicas-constitu-2506-12094-0-2#s7"
+],
+"53179d9849787c55c02d8580de7878a06e432dfc": [
+"meta-larsen-2022-center-for-human-compatible-ai-chai#s1",
+"r2-lw-b-corrigibility-research-fund-grantees-rou-ckarj4gaqgfj-0-2#s1"
+],
+"79391bdfae0352ba3fd1efb16f3eb9a1054a442b": [
+"r2-lw-ai-learns-betrayal-and-how-to-avoid-it-oecxs2zcn4rp-0-0#s1",
+"r2-eaf-state-of-the-field-ai-for-epistemics-and-eepnbvimbmmn-0-6#s1"
+],
+"4cc12e91cb11c22f9151b44484931543164a3c88": [
+"meta-katz-2025-map-of-work-needed-safe-ai#s11",
+"r2-lw-deep-forgetting-unlearning-for-safely-sc-mfavspg4sxkr-0-2#s2",
+"r2-lw-b-fable-6-the-return-of-the-king-r9hshhssfabh-0-1#s2",
+"r2-lw-red-teaming-challenges-and-research-dire-dapkk4coxx5x-0-3#s2"
+],
+"3ffa78b4dc6de585d8b5fa196bf6ce48b55edfd8": [
+"r2-lw-b-ai-187-coming-into-play-o7pywzwwwgde-0-0#s1",
+"r2-lw-b-auditing-games-for-sandbagging-paper-qmlwkemqmdat-0-2#s2",
+"eaf-robertson-2024-aigov-agendas-compute-governance#s3",
+"r2-lw-exploring-mild-behaviour-in-embedded-age-vns4vgkgd6yg-0-2#s1",
+"r2-web-orgs-the-rogue-replication-threat-model-metr-3bbccc042d37-0-0#s2"
+],
+"1f3a70a9aa9c82b93451d00498f7cc9a70ff001d": [
+"r2-arxiv-the-hot-mess-of-ai-how-does-misalignment-2601-23045-0-0#s1"
+],
+"58dd4b4b140dec02b4fa7ab97a832c0f7e7a2547": [
+"r2-arxiv-effective-mitigations-for-systemic-risks-2412-02145-0-15#s3"
+],
+"46a8e5e00c43659d52432f9fa5db4df890cb1758": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"ccabac13642b9f06bd2997d11d3e454445261aa7": [
+"r2-lw-to-open-source-or-to-not-open-source-tha-9hezjgpkqqjf-0-3#s1",
+"r2-eaf-red-teaming-existential-risk-from-ai-cmcwchnkswqw-0-2#s2",
+"r2-eaf-an-overview-of-catastrophic-ai-risks-6wvnfkvf2i6m-0-2#s2",
+"r2-web-orgs-chips-for-peace-how-the-u-s-and-its-alli-d8f5c8fc05b6-0-3#s8"
+],
+"7d3eb07d8a56e166a05c206049df71c02f98d0da": [
+"r2-arxiv-red-teaming-ai-red-teaming-2507-05538-0-1#s3",
+"r2-eaf-president-biden-issues-executive-order-o-pcbsm45vlmhc-0-1#s5",
+"r2-manifund-agent-circuit-breaker-deterministic-safe-90c98b20-473-0-0#s2"
+],
+"a8ae5788a772d74c943b4703aac99599f4c6a8c0": [
+"r2-lw-categorizing-failures-as-outer-or-inner-jkwrdwsarisx-0-0#s4",
+"r2-arxiv-ai-governance-control-stack-for-operatio-2604-03262-0-0#s6"
+],
+"8ba143f2626d368ab6e651b8890d5bdc402d4569": [
+"r2-web-blogs-the-best-ai-bill-yet-may-not-get-far-af29dc18642d-0-7#s1"
+],
+"b5248bdbcf292129204fc6f90f285b9c7126cb72": [
+"r2-web-orgs-ai-worker-power-is-near-its-peak-they-re-cd76312e6ddf-0-1#s1",
+"r2-eaf-artificial-intelligence-and-nuclear-comm-bgfk3fzf36i7-0-3#s2"
+],
+"be9e3439fd04bf284b5c6741cf98d542268e1939": [
+"r2-lw-how-emergency-medicine-solves-the-alignm-wrqjagpivxgf-0-1#s1"
+],
+"862a7f7f156b8c317448fcf06aee2feea56c06c7": [
+"r2-eaf-lead-own-share-sovereign-wealth-funds-fo-fig4xvfzbupt-0-0#s2"
+],
+"eea65a2ad5f8c48729fec27869309bef170025df": [
+"r2-arxiv-scaling-public-input-on-ai-policy-with-p-2611-16028-0-0#s1",
+"r2-web-orgs-report-from-our-global-civic-debate-on-g-019cc655a04a-0-0#s1"
+],
+"563d34eeee3864942a895a272d6abe84210794da": [
+"r2-web-blogs-it-s-time-to-take-ai-welfare-seriously-b-095ef71868e6-0-0#s2"
+],
+"3402244b0060e0010d5286177eb7daa54505f167": [
+"r2-lw-b-gradual-disempowerment-concrete-research-gav4drgydhe2-0-13#s3",
+"r2-arxiv-co-creative-learning-via-metropolis-hast-2506-15468-0-0#s1"
+],
+"60ad9e9be584438eeac7d624f55770217cb560e7": [
+"r2-eaf-discovering-alignment-windfalls-reduces-bqhnbcrmeddl-0-6#s1",
+"r2-lw-trying-to-deconfuse-some-core-ai-x-risk-k8jjpdfke3ra-0-9#s1"
+],
+"6ab7a6e59b4fdc33c1935e789bc9ca82975da234": [
+"prog-spar-f26-emergent-alignment-does-training-on-nonhuman-welfare-tr#s1"
+],
+"00f8388bd92c013d03f190ab598ccaa716fc0287": [
+"r2-lw-ai-institution-design-hackathon-eag-bay-jjfei7wxat8u-0-0#s4",
+"r2-eaf-linkpost-imagining-and-building-wise-mac-rhdkqjpmt3sc-0-0#s1"
+],
+"33f6a3cc9dbb9b2a73ebeca679d872d1dabb107c": [
+"r2-web-orgs-incentivizing-forecasting-via-social-med-2daa48a51c88-0-0#s2"
+],
+"ab241c61c167cabe81af9e6a15b46423eaa2d58a": [
+"r2-lw-b-pay-people-to-create-high-quality-alignm-qaqbefnhhdnp-0-0#s3"
+],
+"2b6ac9c84a219c9a0d4e4725cf0d8e98e57103fd": [
+"r2-manifund-operationalizing-value-lock-in-from-fron-91959ecd-d51-0-0#s1"
+],
+"287872c3abe73fdfe9b84f8d4b1b02bc65e8665f": [
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"papers-hendrycks-2022-xrisk-interpretable-uncertainty#s5",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"310d3205e816d76bc7c87e89b8004358a5b082de": [
+"prog-mats-stream-oehm-therapeutics-biodefense#s4"
+],
+"8eb0ac4d360e4e5278085ca6bdfb251bbbf3f28f": [
+"r2-eaf-the-intelligence-dividend-an-attempt-to-wnlyeyndbgxh-0-0#s2"
+],
+"110e368f175f8b2734d61fd9040a5bab8e8dd79d": [
+"r2-lw-axrp-episode-26-ai-governance-with-eliza-rdm26xacb9rf-0-10#s1",
+"r2-eaf-video-and-transcript-of-talk-on-writing-abhsvw7rqzka-0-8#s2"
+],
+"4430fbcc946e9fedc561d74bdd99ff04a4814657": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"8d20779e0e561b105739b4d509896414c1f3ef05": [
+"r2-eaf-allfed-emergency-appeal-help-us-raise-80-k7hpmcaf2xez-0-0#s4"
+],
+"2fd60906c3574ffa1230a28064c56354e92b4b4e": [
+"r2-lw-ai-12-the-quest-for-sane-regulations-5ndxmavz9w5c-0-15#s2"
+],
+"30ee3ac95292a9c119e6b63541e065458543bcab": [
+"r2-lw-ai-alignment-incremental-progress-units-2tbtjychcgn2-0-0#s1"
+],
+"83276fd9aeb480c0dedea561db680f1f58929fe1": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-1#s1"
+],
+"6bde6c0dcf0121446f01546531b80a5a948cc618": [
+"r2-eaf-nuclear-espionage-and-ai-governance-ckfhdw5lmoo6-0-4#s1"
+],
+"66c2a6137ea58d8b387b73335f13e29e0587fa98": [
+"r2-lw-making-ais-less-likely-to-be-spiteful-92xkpvthdhoa-0-0#s1"
+],
+"ee1e27fe94352a1054d0ae94179da940f757958f": [
+"r2-lw-equilibrium-and-prior-selection-problems-tdu3tgt4i24q-0-2#s1"
+],
+"93bb1ded1821a412063ca26ae3318118b0b24954": [
+"r2-arxiv-an-affective-taxis-hypothesis-for-alignm-2505-17024-0-0#s1",
+"prog-spar-f26-emotional-expression-representation-in-language-models#s1"
+],
+"8a846c0ec2d9757d7d843c2ef020d1e29372644b": [
+"r2-arxiv-position-ai-lock-in-is-in-progress-and-w-2608-14565-0-2#s8"
+],
+"07fd294ea49a39a1a94506db8865cbc5cb6697fa": [
+"plans-hendrycks-schmidt-wang-2025-superintelligence-strategy#s7",
+"r2-lw-b-plan-a-by-ai-2040-duefs5krbzfj-0-12#s1"
+],
+"1cc69625a70cf8ba509fd258778ba7a81365aa70": [
+"r2-lw-2-ais-as-economic-agents-frwhpxz5d5qh-0-1#s3",
+"r2-arxiv-the-safety-failures-we-are-not-instrumen-2607-19292-0-1#s4"
+],
+"404a1843bfeb81565ad00217fb7a21ca1f583d9d": [
+"r2-web-blogs-scream-if-you-want-to-move-slower-a-nasc-2bf92028208b-0-1#s1"
+],
+"720dcedda161fee31096934e04013b41124dcc54": [
+"r2-lw-b-the-world-s-first-frontier-ai-regulation-vo7oyd42w8je-0-7#s3",
+"r2-web-orgs-bare-minimum-mitigations-for-autonomous-48dbb9992611-0-3#s1",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-web-blogs-ajeya-cotra-inside-the-openai-agent-swar-62936f3b4648-1-2#s4",
+"r2-eaf-the-end-of-openai-s-nonprofit-era-rrpgevvksqfq-0-1#s1"
+],
+"07551d19de10a1fad14e5287c219a923b1fae0f3": [
+"r2-arxiv-chain-of-thought-monitoring-can-be-unrel-2608-04735-0-1#s2",
+"r2-lw-why-ai-may-not-foom-77xlbxs6vyqu-0-0#s1",
+"r2-web-orgs-debate-chapter-8-ai-safety-atlas-dff20ed74489-0-0#s1",
+"r2-arxiv-salmon-self-alignment-with-instructable-2310-05910-0-4#s1",
+"r2-lw-cirl-wireheading-5bd75cc58225-0-0#s1",
+"r2-eaf-video-and-transcript-of-talk-on-automati-5zc7bfbpctpg-0-5#s2",
+"r2-lw-b-ai-safety-at-the-frontier-paper-highligh-anhoadhhfzim-0-2#s2",
+"r2-lw-b-automated-alignment-is-harder-than-you-t-gpuyfbmnh8pj-0-2#s1"
+],
+"997930c60254fa7fdf5c5bde129c90aef43ec71d": [
+"r2-lw-b-a-research-agenda-for-secret-loyalties-ugboeexgyvnl-0-0#s4",
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7"
+],
+"777e40e1262c014d8ace1b71c319145cd6981f19": [
+"r2-lw-b-a-i-and-the-second-person-standpoint-keid8ecyir7j-0-1#s5",
+"r2-eaf-the-flaws-that-make-today-s-ai-architect-kn3hgzdajbra-0-12#s6"
+],
+"eddf0720daa98d0f367985dbeb2572abb63219a0": [
+"r2-lw-have-frontier-ai-systems-surpassed-the-s-n8vobiggrryj-0-0#s1"
+],
+"82f1c94a55876dd2efc4231f120244c1eec7bf3d": [
+"r2-lw-b-notes-on-cooperating-with-unaligned-ais-olzoha9ztf2y-0-4#s1"
+],
+"4820b14096b34086b76fab55e7db4a74da33d773": [
+"papers-gdm-2025-agi-safety-misalignment#s12",
+"r2-lw-b-theoretical-predictions-on-the-sample-ef-ohagt7cgmjh9-0-3#s2",
+"r2-web-blogs-faq-on-catastrophic-ai-risks-yoshua-beng-bf465a7335de-0-3#s3",
+"r2-lw-b-an-operationalization-of-opaque-serial-d-x8bvtwxtoajb-0-2#s1",
+"r2-lw-b-claude-gpt-and-gemini-all-struggle-to-ev-dwegsepxpkjz-0-0#s1"
+],
+"77fa089302fe21f6d7c9ab798c07d787f1af09f6": [
+"r2-lw-ai-learns-betrayal-and-how-to-avoid-it-oecxs2zcn4rp-0-0#s1",
+"r2-arxiv-artificial-organisations-2602-13275-0-0#s1"
+],
+"5e5998445398edd106154fcbfd364e01281552cd": [
+"eaf-cotra-2026-use-early-tai-plan#s14",
+"r2-lw-on-the-uk-summit-zbrvxgu264u3-0-6#s4",
+"r2-arxiv-military-ai-cyber-agents-maicas-constitu-2506-12094-0-2#s7"
+],
+"501d13db898e4ee46383aa80a22e85b3f918ac8c": [
+"meta-katz-2025-map-of-work-needed-safe-ai#s11",
+"r2-lw-deep-forgetting-unlearning-for-safely-sc-mfavspg4sxkr-0-2#s2",
+"r2-lw-b-fable-6-the-return-of-the-king-r9hshhssfabh-0-1#s2",
+"r2-lw-red-teaming-challenges-and-research-dire-dapkk4coxx5x-0-3#s2"
+],
+"34ce7c6ae24b2e42f7278aa35a618a3f64040256": [
+"meta-larsen-2022-center-for-human-compatible-ai-chai#s1",
+"r2-lw-b-corrigibility-research-fund-grantees-rou-ckarj4gaqgfj-0-2#s1"
+],
+"2bccd4968537c5f827ceb897c32d39307db7d5f4": [
+"r2-lw-b-ai-187-coming-into-play-o7pywzwwwgde-0-0#s1",
+"r2-lw-b-auditing-games-for-sandbagging-paper-qmlwkemqmdat-0-2#s2",
+"eaf-robertson-2024-aigov-agendas-compute-governance#s3",
+"r2-lw-exploring-mild-behaviour-in-embedded-age-vns4vgkgd6yg-0-2#s1",
+"r2-web-orgs-the-rogue-replication-threat-model-metr-3bbccc042d37-0-0#s2"
+],
+"3cd72e2ab943a497a9cf414bfbced31329dc9c06": [
+"r2-lw-ai-11-in-search-of-a-moat-ywtjl6kpnlrx-0-6#s1",
+"r2-eaf-red-teaming-existential-risk-from-ai-cmcwchnkswqw-0-2#s2",
+"r2-arxiv-chain-of-thought-monitorability-a-new-an-2507-11473-0-3#s8",
+"r2-lw-an-73-detecting-catastrophic-failures-by-mqqfnbvd5myr-0-2#s1"
+],
+"b8a689899067ca0e2a51197a73fdd2edab150c75": [
+"r2-arxiv-effective-mitigations-for-systemic-risks-2412-02145-0-15#s3"
+],
+"5a0ed3075ee59ddb23a9f53613f6fb3a98d9623c": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"c543e1c9745a2920c45465c1c0098728e9c88844": [
+"r2-lw-categorizing-failures-as-outer-or-inner-jkwrdwsarisx-0-0#s4",
+"r2-arxiv-ai-governance-control-stack-for-operatio-2604-03262-0-0#s6"
+],
+"e50631d32a3efeef8ec510c4898d50ddefb0fd22": [
+"r2-arxiv-red-teaming-ai-red-teaming-2507-05538-0-1#s3",
+"r2-arxiv-security-challenges-in-ai-agent-deployme-2507-20526-0-0#s1",
+"r2-manifund-agent-circuit-breaker-deterministic-safe-90c98b20-473-0-0#s2"
+],
+"e2b468270f8922215cf57bfbe06dc4741292eee8": [
+"r2-web-orgs-aiuc-ai-agent-standard-insurance-cb47a44b68d8-0-0#s19"
+],
+"b8203657471e560d7e9d125ea11a46165da0d978": [
+"r2-web-orgs-cnas-insights-trump-should-talk-to-xi-ab-a153af690bda-0-0#s1",
+"r2-eaf-sam-altman-says-openai-shares-anthropic-ky3ew8gukgej-0-0#s1"
+],
+"a25a5e378eacd739f2bd9f5c4754e4560cea2724": [
+"r2-eaf-shallow-evaluations-of-longtermist-organ-xmmqddgqnzq5-0-0#s2"
+],
+"402356e6c4a7fec1365c851123e9dd7c5b9291ad": [
+"r2-lw-how-emergency-medicine-solves-the-alignm-wrqjagpivxgf-0-1#s1"
+],
+"b57122679d0f92e61a9396d111d220f9b5bd022a": [
+"r2-eaf-lead-own-share-sovereign-wealth-funds-fo-fig4xvfzbupt-0-0#s2"
+],
+"309b3df4c386004df6890c0f3abcf57f84386bcc": [
+"r2-eaf-five-areas-i-wish-eas-gave-more-focus-ca9qleyu2brn-0-0#s1"
+],
+"4a6edc163898f77b67189d7b058c076a46008829": [
+"r2-lw-b-how-i-m-evaluating-corrigibility-grant-a-q2yl7qkigc9q-0-4#s2"
+],
+"1a6b117dd225380b4f823042325c3a15cb037497": [
+"fund-caif-2026-multi-agent-safety-call#s6",
+"r2-lw-b-gradual-disempowerment-concrete-research-gav4drgydhe2-0-13#s3"
+],
+"7ed3cc3eeb92971b1c1ccfb0b2ad3462b7b897ee": [
+"r2-arxiv-scaling-public-input-on-ai-policy-with-p-2611-16028-0-0#s1",
+"r2-eaf-have-your-say-on-the-australian-governme-ytv6q2fxdyzr-0-0#s3"
+],
+"42445de47d9184e5aead4d88d14241b984721859": [
+"r2-manifund-compassion-bench-dc5b99a1-b3f-0-0#s2"
+],
+"9ed9f47c4c2fc3a2c412d09790bad8890c436740": [
+"r2-eaf-discovering-alignment-windfalls-reduces-bqhnbcrmeddl-0-6#s1",
+"r2-lw-trying-to-deconfuse-some-core-ai-x-risk-k8jjpdfke3ra-0-9#s1"
+],
+"d522b6b4df033eb31d033ad0d1149255bd392665": [
+"r2-web-blogs-ai-24-week-of-the-podcast-by-zvi-mowshow-3053a2947edf-0-3#s1",
+"r2-web-blogs-ai-2027-c8fff640d674-1-10#s16"
+],
+"32babff1b11fc9cfa87d8021bbeead555e99b0de": [
+"eaf-ragoler-2023-automated-parliaments-toc#s3"
+],
+"f24590c626238487070f6576e2f315443b249cb5": [
+"r2-web-blogs-forecasting-research-and-implementation-36f3fe13bd14-0-0#s4"
+],
+"e313dc19154b89a56b6b794134a899757d1f32d8": [
+"r2-web-blogs-should-we-lock-in-post-agi-agreements-un-8afebfa05c48-0-0#s3"
+],
+"3cc820a7d7af835e6e648b2dd5d5f2e0c6cd3a5f": [
+"r2-eaf-nyu-cmep-call-for-eois-contract-technica-dijrdgppdjem-0-0#s2",
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-eaf-niceness-is-unnatural-frgn5qesfalw-0-0#s1"
+],
+"1b3a570239e3861b5fbe4222b020d911c8697eeb": [
+"r2-lw-medical-windfall-prizes-kjztmuhsz7uf-0-2#s1"
+],
+"dc415ddc3c9c989453983e210046567edfb19d46": [
+"r2-lw-ml-safety-at-neurips-paradigmatic-ai-saf-3cgevkqrajsp-0-6#s2",
+"r2-web-orgs-legal-alignment-for-safe-and-ethical-ai-0e50fa4f026a-0-0#s5"
+],
+"104811890a43093d3e135faddba74b832811e808": [
+"r2-eaf-the-intelligence-dividend-an-attempt-to-wnlyeyndbgxh-0-0#s2"
+],
+"68aa3cc706b295305b37071c9a6512b55653415e": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"a11c641febb9b783240fab1633687e60116cde11": [
+"r2-lw-ai-27-portents-of-gemini-wlvboc66rbcn-0-17#s2"
+],
+"35aa78685c5a0916ff23822c0d5f79c577f86a6a": [
+"r2-eaf-cost-effectiveness-of-foods-for-global-c-ccny4mrt5qst-0-0#s1"
+],
+"f8d3f248b027be458f6f8d1728cf174da2483496": [
+"r2-lw-ai-alignment-researchers-may-have-a-comp-hkhus8eqwofk-0-1#s4"
+],
+"28fc1d1342ca577e3cfee5e7cf035377d14b698f": [
+"r2-eaf-splitting-the-timeline-as-an-extinction-lkdwfsjxafkh-0-0#s2"
+],
+"86b78e1c2854321fc235c31894b87de8a9f3726c": [
+"r2-lw-b-clr-summer-research-fellowship-2026-aelwwmfcdama-0-1#s1"
+],
+"4c8aeffffc7ab6ccf04c8c03817b2a366ad86bb3": [
+"r2-eaf-nuclear-espionage-and-ai-governance-ckfhdw5lmoo6-0-4#s1"
+],
+"c5d6303bdfb31d84b63914bcce490a6b32e26f26": [
+"r2-lw-making-ais-less-likely-to-be-spiteful-92xkpvthdhoa-0-0#s1"
+],
+"302580660e98e66c2e24cf2b06e1d6d553d6c3f7": [
+"r2-web-orgs-the-evidence-for-ai-consciousness-today-90ab1b5b6190-0-1#s3",
+"r2-eaf-how-to-reduce-risks-related-to-conscious-deh6sgf2vmf3-0-0#s3"
+],
+"5f7e0430a7fca13dd5231e7cc7c6c924b6fb2aa9": [
+"r2-lw-b-the-world-s-first-frontier-ai-regulation-vo7oyd42w8je-0-7#s3",
+"r2-eaf-what-success-looks-like-aurbkfnjaba6-0-23#s2",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-web-blogs-ajeya-cotra-inside-the-openai-agent-swar-62936f3b4648-1-2#s4",
+"r2-eaf-the-end-of-openai-s-nonprofit-era-rrpgevvksqfq-0-1#s1"
+],
+"87bbe0e7716a900a06e6c9e4dafc6a035ce6018a": [
+"r2-eaf-the-flaws-that-make-today-s-ai-architect-kn3hgzdajbra-0-12#s6",
+"r2-web-orgs-ai-alignment-cannot-be-top-down-ai-front-ed4b5426c30e-0-3#s1"
+],
+"57a0d281d3922b0c5ffe5de0a0625be22a6ba4fb": [
+"r2-lw-b-ai-safety-is-testing-the-wrong-environme-smnnwxf3zeti-0-0#s1"
+],
+"e7a2e2e5c2c999f9ca5db85733ec74aa27c7e18a": [
+"r2-lw-b-a-research-agenda-for-secret-loyalties-ugboeexgyvnl-0-0#s4",
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7"
+],
+"85dd0f58c3eb8452e7b185828e1db3c76ccebb22": [
+"r2-arxiv-chain-of-thought-monitoring-can-be-unrel-2608-04735-0-1#s2",
+"r2-lw-why-ai-may-not-foom-77xlbxs6vyqu-0-0#s1",
+"r2-web-orgs-debate-chapter-8-ai-safety-atlas-dff20ed74489-0-0#s1",
+"r2-eaf-speed-arguments-against-scheming-section-kpoaeezdfhfw-0-1#s3",
+"r2-eaf-video-and-transcript-of-talk-on-automati-5zc7bfbpctpg-0-5#s2",
+"r2-lw-b-ai-safety-at-the-frontier-paper-highligh-anhoadhhfzim-0-2#s2",
+"r2-lw-b-automated-alignment-is-harder-than-you-t-gpuyfbmnh8pj-0-2#s1",
+"r2-web-orgs-training-a-misaligned-reward-seeker-ad4d7b02064b-1-0#s1"
+],
+"c4f0ec5e3ce1ec04c66911f9cbd8cf2389d35887": [
+"papers-gdm-2025-agi-safety-misalignment#s12",
+"r2-lw-b-theoretical-predictions-on-the-sample-ef-ohagt7cgmjh9-0-3#s2",
+"r2-lw-b-an-operationalization-of-opaque-serial-d-x8bvtwxtoajb-0-2#s1",
+"r2-lw-b-claude-gpt-and-gemini-all-struggle-to-ev-dwegsepxpkjz-0-0#s1",
+"r2-lw-b-how-hard-a-problem-is-alignment-my-opini-zzirrrwjaqtn-0-12#s5"
+],
+"5372418d9603be8c3234b6542a2387bc861ce328": [
+"r2-manifund-0-exit-auditing-irreversible-decisions-i-5561eb05-ae5-0-0#s2",
+"r2-web-orgs-agents-for-cyber-defense-frontier-model-9a36ec0edcbf-0-3#s9"
+],
+"1b3177c95deb9cc3bc8b41f52f7460a06f7c117e": [
+"plans-hendrycks-schmidt-wang-2025-superintelligence-strategy#s7",
+"r2-web-orgs-priorities-for-frontier-ai-policy-instit-3003f5d42106-0-6#s10"
+],
+"a5b3fe4dc8c75b863a0003c0444c81e95b2fa13f": [
+"r2-lw-on-the-uk-summit-zbrvxgu264u3-0-6#s4",
+"r2-lw-without-fundamental-advances-misalignmen-gfzfdhzhcuyw-0-9#s1",
+"r2-arxiv-military-ai-cyber-agents-maicas-constitu-2506-12094-0-2#s7"
+],
+"71de997145acc8ba70a6626e6eb5cf95f421115f": [
+"r2-lw-ai-learns-betrayal-and-how-to-avoid-it-oecxs2zcn4rp-0-0#s1",
+"r2-arxiv-artificial-organisations-2602-13275-0-0#s1"
+],
+"7f425f5e590aff88868af273a7a7a46a139fb2af": [
+"r2-lw-have-frontier-ai-systems-surpassed-the-s-n8vobiggrryj-0-0#s1"
+],
+"a998461b01c55725a98f2db545aebd78e5952cd4": [
+"r2-lw-b-notes-on-cooperating-with-unaligned-ais-olzoha9ztf2y-0-4#s1"
+],
+"df0708bb3a29feafd90170032bf3836970087b08": [
+"r2-lw-deep-forgetting-unlearning-for-safely-sc-mfavspg4sxkr-0-2#s2",
+"r2-lw-b-fable-6-the-return-of-the-king-r9hshhssfabh-0-1#s2",
+"r2-lw-red-teaming-challenges-and-research-dire-dapkk4coxx5x-0-3#s2",
+"r2-eaf-aixbio-safeguards-presentation-feel-free-zrhxtmpeutee-0-1#s1"
+],
+"de93ddeef10767ced89f2f6e552b826afb7348b0": [
+"r2-lw-b-ai-187-coming-into-play-o7pywzwwwgde-0-0#s1",
+"r2-lw-b-auditing-games-for-sandbagging-paper-qmlwkemqmdat-0-2#s2",
+"r2-arxiv-technical-requirements-for-halting-dange-2507-09801-0-4#s1",
+"eaf-robertson-2024-aigov-agendas-compute-governance#s3",
+"r2-lw-exploring-mild-behaviour-in-embedded-age-vns4vgkgd6yg-0-2#s1"
+],
+"3a12225eff0a3a53d38bb22388c110e80592f15c": [
+"r2-lw-to-open-source-or-to-not-open-source-tha-9hezjgpkqqjf-0-3#s1",
+"r2-lw-ai-11-in-search-of-a-moat-ywtjl6kpnlrx-0-6#s1",
+"r2-eaf-red-teaming-existential-risk-from-ai-cmcwchnkswqw-0-2#s2",
+"r2-arxiv-chain-of-thought-monitorability-a-new-an-2507-11473-0-3#s8"
+],
+"7bc3a1701de9e84716ac768416c1b86e74f1925b": [
+"r2-lw-learning-values-versus-indifference-5bd75cc58225-0-0#s1",
+"r2-lw-b-corrigibility-research-fund-grantees-rou-ckarj4gaqgfj-0-2#s1"
+],
+"c304e0d06561e462f2b4d585232e628cb8768beb": [
+"r2-arxiv-effective-mitigations-for-systemic-risks-2412-02145-0-15#s3"
+],
+"2eae2670cefdeeae8090731e67b33c8fec787b63": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"f7acaa7b3be93f63a6f6fc6c05875ccf58bec137": [
+"r2-web-orgs-building-effective-ai-agents-anthropic-deb334f0ed5b-0-0#s1"
+],
+"63357252857a46473994d685bcb20a2193727ca9": [
+"r2-eaf-president-biden-issues-executive-order-o-pcbsm45vlmhc-0-1#s5",
+"r2-lw-how-are-voluntary-commitments-on-vulnera-5mn3qd4jolsa-0-0#s3",
+"r2-manifund-agent-circuit-breaker-deterministic-safe-90c98b20-473-0-0#s2"
+],
+"99ad7734126ab2d7a0eda72944abf9decdcdae7a": [
+"r2-lw-categorizing-failures-as-outer-or-inner-jkwrdwsarisx-0-0#s4",
+"r2-lw-b-value-generalisation-2-the-missing-hole-tzgezuyjkfmq-0-1#s1"
+],
+"d5f9ff8953fa7a91d8bff244fc68a05314d324c8": [
+"r2-eaf-five-areas-i-wish-eas-gave-more-focus-ca9qleyu2brn-0-0#s1"
+],
+"55bcf35b6f54f0e2d1bd9178fe406c38a416f30b": [
+"r2-eaf-shallow-evaluations-of-longtermist-organ-xmmqddgqnzq5-0-0#s2"
+],
+"799afb391060c47bfbad1e382ca34aaab7e5b6b4": [
+"r2-lw-how-emergency-medicine-solves-the-alignm-wrqjagpivxgf-0-1#s1"
+],
+"db8cd9540876b768c80ad9605f98fc2acf23abd4": [
+"r2-lw-b-when-the-ai-dam-breaks-from-surveillance-8hffopmcpbbe-0-4#s1"
+],
+"5529335de416950292e93a19690b9f437fc06935": [
+"r2-eaf-lead-own-share-sovereign-wealth-funds-fo-fig4xvfzbupt-0-0#s2"
+],
+"9da07ef23ac555a9b241ba595ff1db5185dce22a": [
+"r2-web-orgs-preparing-for-the-intelligence-explosion-8fd0f59ab750-0-2#s1",
+"r2-web-orgs-report-from-our-global-civic-debate-on-g-019cc655a04a-0-0#s1"
+],
+"04afc5d263eba6855bd34efb1ef847c81b9ae96f": [
+"r2-web-blogs-forecasting-research-and-implementation-36f3fe13bd14-0-0#s4"
+],
+"1fa806a29d53759c714b0e428c3124c161a8df8a": [
+"r2-manifund-compassion-bench-dc5b99a1-b3f-0-0#s2"
+],
+"b87cc568ead275deffb14a0d0609ac2dd917b800": [
+"r2-eaf-discovering-alignment-windfalls-reduces-bqhnbcrmeddl-0-6#s1",
+"r2-manifund-phenogenesis-preserving-human-judgment-i-96abdf72-511-0-1#s1"
+],
+"130832250ef41f14caa7bb21fb9e2ee91843c43d": [
+"r2-lw-ai-institution-design-hackathon-eag-bay-jjfei7wxat8u-0-0#s4",
+"r2-web-blogs-ai-2027-c8fff640d674-1-10#s16"
+],
+"d98ea2afc135c510d841d470e3530e514778d7f5": [
+"r2-lw-b-gradual-disempowerment-concrete-research-gav4drgydhe2-0-13#s3",
+"r2-lw-ai-safety-at-the-frontier-paper-highligh-ya9rjlijz8c8-0-6#s1"
+],
+"8e2bbf669530778ec951836f5f2b70e5f727cadb": [
+"eaf-ragoler-2023-automated-parliaments-toc#s3"
+],
+"76a4223221b69ed1ddea6b24a0204d6b95613b3a": [
+"r2-web-orgs--fd519727a789-0-0#s2"
+],
+"04ca5ec879a14687464a5ea704cfb8f3736fbca9": [
+"r2-web-orgs-import-ai-181-welcome-to-the-era-of-chip-6dafbfa26ab1-0-0#s1"
+],
+"faf6d3ee71f80acdc75a931f5e76a0e0dc95330b": [
+"r2-web-orgs-legal-alignment-for-safe-and-ethical-ai-0e50fa4f026a-0-0#s5",
+"r2-lw-axrp-episode-26-ai-governance-with-eliza-rdm26xacb9rf-0-10#s1"
+],
+"8a79ffa886edb9065112587e3b4009a38bae320d": [
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-eaf-niceness-is-unnatural-frgn5qesfalw-0-0#s1",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"7971dc2f6b70b32f180532393428f4de57464baf": [
+"r2-eaf-cost-effectiveness-of-foods-for-global-c-ccny4mrt5qst-0-0#s1"
+],
+"ab9a6952f3105aca3348c85cff4efa919dbbccb1": [
+"r2-lw-medical-windfall-prizes-kjztmuhsz7uf-0-2#s1"
+],
+"360ceef4397834351eb4d51b65166130bd291217": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"2e1c9f0eff4ab293c1d87a3327d73d2fc125506a": [
+"r2-lw-ai-27-portents-of-gemini-wlvboc66rbcn-0-17#s2"
+],
+"5f0f9d5e92168e360ff9772adaf5a7f2da5fa0d3": [
+"r2-eaf-splitting-the-timeline-as-an-extinction-lkdwfsjxafkh-0-0#s2"
+],
+"c2a1c5f09f7a1222792c74e03ef7abd9f6e89e65": [
+"r2-eaf-what-is-malevolence-on-the-nature-measur-qmoqglthjatb-0-4#s1"
+],
+"e0294eb7bb1103ca0ef903558fe3d3e38349a68c": [
+"r2-eaf-how-to-reduce-risks-related-to-conscious-deh6sgf2vmf3-0-0#s3",
+"r2-lw-b-functional-emotions-and-the-pope-s-encyc-xddhrq2ejs5o-0-14#s1"
+],
+"2b37c8a308468d8f9309ad935203cf094c1d46df": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-1#s1"
+],
+"12afcdb22743fd9c1d5829f300a1f7a6c9f71801": [
+"r2-eaf-nuclear-espionage-and-ai-governance-ckfhdw5lmoo6-0-4#s1"
+],
+"0d79baae351fcba497780a47915e07ac40bc942d": [
+"r2-lw-b-clr-summer-research-fellowship-2026-aelwwmfcdama-0-1#s1"
+],
+"1e8cb0cb1b035f99d697f8a955f842b25340caf9": [
+"r2-lw-2-ais-as-economic-agents-frwhpxz5d5qh-0-1#s3",
+"r2-web-orgs-agents-for-cyber-defense-frontier-model-9a36ec0edcbf-0-3#s9"
+],
+"0839c231a02c948b975bdd1d53e22d35171e9be0": [
+"r2-arxiv-position-ai-lock-in-is-in-progress-and-w-2608-14565-0-2#s8"
+],
+"fac9f4c741c1e0cad8fe7819be5884feb2cdd8c5": [
+"plans-hendrycks-schmidt-wang-2025-superintelligence-strategy#s7",
+"r2-web-orgs-priorities-for-frontier-ai-policy-instit-3003f5d42106-0-6#s10"
+],
+"a4018c63558e66aa6d7df7c145fa563aa0f18996": [
+"r2-web-blogs-ai-2027-b5db06d75d6e-0-13#s1",
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7"
+],
+"648c9068afce6f0cb9cd4f5526e995fe67f98ec6": [
+"r2-web-blogs-scream-if-you-want-to-move-slower-a-nasc-2bf92028208b-0-1#s1"
+],
+"45c914ae1504d3a978314cfd4ad8851226a0ce94": [
+"r2-eaf-the-case-for-journalism-on-ai-byrh5cmhmgdo-0-3#s1",
+"r2-web-orgs-bare-minimum-mitigations-for-autonomous-48dbb9992611-0-3#s1",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-eaf-the-end-of-openai-s-nonprofit-era-rrpgevvksqfq-0-1#s1",
+"r2-web-orgs--d392af137376-1-1#s14"
+],
+"52366bc8b90554cc0b7c419e6f3452753b57e170": [
+"r2-lw-b-a-i-and-the-second-person-standpoint-keid8ecyir7j-0-1#s5",
+"r2-eaf-the-flaws-that-make-today-s-ai-architect-kn3hgzdajbra-0-12#s6"
+],
+"0bfe809c923e03e4c11c1070579051f3a179b854": [
+"r2-arxiv-chain-of-thought-monitoring-can-be-unrel-2608-04735-0-1#s2",
+"r2-lw-why-ai-may-not-foom-77xlbxs6vyqu-0-0#s1",
+"r2-web-orgs-debate-chapter-8-ai-safety-atlas-dff20ed74489-0-0#s1",
+"r2-arxiv-salmon-self-alignment-with-instructable-2310-05910-0-4#s1",
+"r2-lw-cirl-wireheading-5bd75cc58225-0-0#s1",
+"r2-eaf-video-and-transcript-of-talk-on-automati-5zc7bfbpctpg-0-5#s2",
+"r2-lw-b-automated-alignment-is-harder-than-you-t-gpuyfbmnh8pj-0-2#s1",
+"r2-web-orgs-training-a-misaligned-reward-seeker-ad4d7b02064b-1-0#s1"
+],
+"f06536c3bc5c5115e21ba7d84b4d104ed1710761": [
+"papers-gdm-2025-agi-safety-misalignment#s12",
+"r2-lw-b-alignment-is-missing-a-causal-account-ccfentuzyhtz-0-3#s2",
+"r2-lw-b-an-operationalization-of-opaque-serial-d-x8bvtwxtoajb-0-2#s1",
+"r2-lw-b-claude-gpt-and-gemini-all-struggle-to-ev-dwegsepxpkjz-0-0#s1",
+"r2-lw-b-how-hard-a-problem-is-alignment-my-opini-zzirrrwjaqtn-0-12#s5"
+],
+"1a6bc792b9beef43234861f46095e4735ed0caa7": [
+"r2-lw-b-ai-187-coming-into-play-o7pywzwwwgde-0-0#s1",
+"r2-lw-b-auditing-games-for-sandbagging-paper-qmlwkemqmdat-0-2#s2",
+"eaf-robertson-2024-aigov-agendas-compute-governance#s3",
+"r2-web-orgs--f0d09db91755-0-0#s1",
+"r2-eaf-incident-reporting-for-ai-safety-qkk5ejystp8g-0-8#s3"
+],
+"d279514ec09163891a56a902840c06d0b6d05226": [
+"r2-lw-4-existing-writing-on-corrigibility-d7jsrbalzflv-1-0#s3",
+"r2-lw-b-corrigibility-research-fund-grantees-rou-ckarj4gaqgfj-0-2#s1"
+],
+"35b73235fcd1f0e18cbdad690ae2db3c9ed54b47": [
+"r2-lw-ai-learns-betrayal-and-how-to-avoid-it-oecxs2zcn4rp-0-0#s1",
+"r2-arxiv-artificial-organisations-2602-13275-0-0#s1"
+],
+"5ad13c3bee518a37c418402ebe96b4212468f4d8": [
+"r2-lw-without-fundamental-advances-misalignmen-gfzfdhzhcuyw-0-9#s1",
+"r2-arxiv-military-ai-cyber-agents-maicas-constitu-2506-12094-0-2#s7",
+"r2-lw-b-ai-137-an-openai-app-for-that-yfvqlidw5bgp-0-18#s2"
+],
+"ddba0cc7cb5ac924a13fdc03eca2ce3d2ad799f4": [
+"r2-web-orgs-a-taxonomy-of-barriers-to-trading-with-e-5990aa962f94-0-6#s1"
+],
+"c9ce96df93a972c2c534d66eb631143f8e25d9c3": [
+"r2-lw-aisn-12-policy-proposals-from-ntia-s-req-wgswtjebzspe-0-0#s4",
+"r2-lw-deep-forgetting-unlearning-for-safely-sc-mfavspg4sxkr-0-2#s2",
+"r2-lw-red-teaming-challenges-and-research-dire-dapkk4coxx5x-0-3#s2",
+"r2-arxiv-structural-role-injection-in-handlebars-2606-18120-0-0#s2"
+],
+"4a2f2400d5dd7d042d76054c60fdc5522783eecf": [
+"r2-lw-to-open-source-or-to-not-open-source-tha-9hezjgpkqqjf-0-3#s1",
+"r2-lw-ai-11-in-search-of-a-moat-ywtjl6kpnlrx-0-6#s1",
+"r2-eaf-red-teaming-existential-risk-from-ai-cmcwchnkswqw-0-2#s2",
+"r2-lw-red-teaming-challenges-and-research-dire-dapkk4coxx5x-0-1#s9"
+],
+"27372d1880196a488e3588262e65b0d75e4053a8": [
+"r2-arxiv-effective-mitigations-for-systemic-risks-2412-02145-0-15#s3"
+],
+"c5ee5ca35a5398fb67a9c58472bdd935d235e077": [
+"r2-eaf-president-biden-issues-executive-order-o-pcbsm45vlmhc-0-1#s5",
+"r2-manifund-agent-circuit-breaker-deterministic-safe-90c98b20-473-0-0#s2",
+"r2-lw-the-misconception-of-agi-as-an-existenti-xvn4rif3xnp3-0-2#s1"
+],
+"f41507d7640f962a697505542999272ce63ca577": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"cdad202804849ce7677aaa7cb72487ff7e33ae2e": [
+"r2-lw-how-emergency-medicine-solves-the-alignm-wrqjagpivxgf-0-1#s1"
+],
+"f87510032dda279ba40f4dd1a53e274e37f43e31": [
+"r2-web-orgs-building-effective-ai-agents-anthropic-deb334f0ed5b-0-0#s1"
+],
+"9f78d81ac4b4b7d08f67efc1ca3759d98653e3fb": [
+"r2-eaf-shallow-evaluations-of-longtermist-organ-xmmqddgqnzq5-0-0#s2"
+],
+"baad8712003c8ad3fbebc030ac46528283b10d76": [
+"r2-arxiv-ai-governance-control-stack-for-operatio-2604-03262-0-0#s6",
+"r2-arxiv-the-structural-safety-generalization-pro-2504-09712-0-2#s3"
+],
+"760dd770c97c0821b5d2c949a98f21f916c4cb95": [
+"r2-arxiv-scaling-public-input-on-ai-policy-with-p-2611-16028-0-0#s1",
+"r2-web-orgs-report-from-our-global-civic-debate-on-g-019cc655a04a-0-0#s1"
+],
+"9fdbce9acdbca1d27af7a987477a55953e343954": [
+"r2-eaf-lead-own-share-sovereign-wealth-funds-fo-fig4xvfzbupt-0-0#s2"
+],
+"300eccf5567c0a8d10097e8d8c20695a054e569c": [
+"r2-lw-b-when-the-ai-dam-breaks-from-surveillance-8hffopmcpbbe-0-4#s1"
+],
+"cf04cbd0eb5505d52e0653662448ba9e54226bcc": [
+"r2-web-blogs-moral-public-goods-are-a-big-deal-for-wh-b34bd7986b4a-0-1#s1"
+],
+"6070c4351d824ee268de09c1d05eef0509c7ada6": [
+"r2-web-blogs-forecasting-research-and-implementation-36f3fe13bd14-0-0#s4"
+],
+"92ec7fa71608a8425bbf0701e1956d9cac6f6a34": [
+"r2-web-blogs-ai-2027-c8fff640d674-1-10#s16",
+"r2-eaf-what-should-the-average-ea-do-about-ai-a-dkqajwymksfn-0-4#s1"
+],
+"889234e983c34919ccdf92d9e4045524b64a45c1": [
+"r2-eaf-discovering-alignment-windfalls-reduces-bqhnbcrmeddl-0-6#s1",
+"r2-lw-trying-to-deconfuse-some-core-ai-x-risk-k8jjpdfke3ra-0-9#s1"
+],
+"c158cb51c34b5ff206443e083107aaabd0cc77cf": [
+"fund-caif-2026-multi-agent-safety-call#s6",
+"r2-lw-b-gradual-disempowerment-concrete-research-gav4drgydhe2-0-13#s3"
+],
+"8fb8ffbd2dfd390b700a18d7bbef7bfdd14de7bd": [
+"r2-web-blogs-dario-amodei-anthropic-ceo-10-billion-mo-62c2f4cbdba6-0-10#s1"
+],
+"744e6d4353939e2b01618c2284c9f20c53bc31e5": [
+"r2-web-blogs-how-to-make-the-future-better-b428e5c7c294-0-9#s1"
+],
+"245c1cada7e0783bdf7d0f7aefdb106ffb356290": [
+"r2-web-blogs-import-ai-451-political-superintelligenc-f793e3359e59-0-1#s4",
+"r2-eaf-video-and-transcript-of-talk-on-writing-abhsvw7rqzka-0-8#s2"
+],
+"958d987ed0044c0a40a5268870394d7b10ba2a39": [
+"r2-eaf-nyu-cmep-call-for-eois-contract-technica-dijrdgppdjem-0-0#s2",
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"bf8ddae3a31536b26cc6610b6fe27658689e96f5": [
+"r2-lw-medical-windfall-prizes-kjztmuhsz7uf-0-2#s1"
+],
+"7f9e4bfa5ece3b7887737784856f06beda704156": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"c0c65f9542af30f7cd05471113e91dddac738351": [
+"r2-eaf-cost-effectiveness-of-foods-for-global-c-ccny4mrt5qst-0-0#s1"
+],
+"25b43dfe308065c494139a5a8b67a1007819fdb4": [
+"r2-lw-something-unfathomable-unaligned-humanit-aehjhksokzpv-0-0#s2"
+],
+"5e36f5f1de8f0f7022e760eaf445ec592163baa5": [
+"r2-lw-ai-12-the-quest-for-sane-regulations-5ndxmavz9w5c-0-15#s2"
+],
+"1d421de496953f01e4f0266063f2194ca894ec32": [
+"r2-lw-preserving-and-continuing-alignment-rese-xrxh3usuoymc-0-1#s2"
+],
+"4869bc7e9b4158eeaeec69928192e3057af67243": [
+"r2-lw-b-clr-summer-research-fellowship-2026-aelwwmfcdama-0-1#s1"
+],
+"d2ba630c04c4fa88ed974fb905a73d934cf5eb6a": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-1#s1"
+],
+"b568e0bf666c5eb362e809e40457f3b511d62e97": [
+"r2-lw-making-ais-less-likely-to-be-spiteful-92xkpvthdhoa-0-0#s1"
+],
+"41cb5a8d5e88fcd72da3187e825e0acd66cc5a20": [
+"r2-eaf-reasons-for-optimism-about-measuring-mal-sfkrrs2bca5i-0-0#s2"
+],
+"59553cba144a1e8ffebc4e23049ccfe7e7525f21": [
+"r2-arxiv-an-affective-taxis-hypothesis-for-alignm-2505-17024-0-0#s1",
+"prog-spar-f26-emotional-expression-representation-in-language-models#s1"
+],
+"6c248d721270e092eeb9396dcab087659679f7ef": [
+"r2-lw-2-ais-as-economic-agents-frwhpxz5d5qh-0-1#s3",
+"r2-web-orgs-agents-for-cyber-defense-frontier-model-9a36ec0edcbf-0-3#s9"
+],
+"410eabb82f70621f99c0b08fb7413bf2ad457a0c": [
+"r2-web-blogs-scream-if-you-want-to-move-slower-a-nasc-2bf92028208b-0-1#s1"
+],
+"b492d5bea64e818549904c6ca9016c7583845cd8": [
+"r2-eaf-the-flaws-that-make-today-s-ai-architect-kn3hgzdajbra-0-12#s6",
+"r2-eaf-disinformation-as-a-gcr-threat-multiplie-eqxanmweqbne-0-0#s1"
+],
+"430e76a57908a2134a44dacfea6a67749eee964d": [
+"r2-arxiv-who-should-run-advanced-ai-evaluations-a-2407-20847-0-0#s7",
+"r2-lw-b-the-world-s-first-frontier-ai-regulation-vo7oyd42w8je-0-7#s3",
+"r2-arxiv-how-frontier-ai-companies-could-implemen-2512-14902-0-0#s8",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-eaf-the-end-of-openai-s-nonprofit-era-rrpgevvksqfq-0-1#s1"
+],
+"930a1b6c8beb0f630af135ca6faaba461a265e12": [
+"plans-hendrycks-schmidt-wang-2025-superintelligence-strategy#s7",
+"r2-eaf-eric-schmidt-s-blueprint-for-us-technolo-tnygqjpoesrg-0-0#s3"
+],
+"42c4577ef0bea32b722652466c8b377ac3b19531": [
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7",
+"r2-eaf-catastrophe-without-agency-butcaqi2knmg-0-1#s2"
+],
+"fdfa075bf6eb859da067f0066d9bdf8a04d2c43e": [
+"papers-gdm-2025-agi-safety-misalignment#s12",
+"r2-lw-b-alignment-is-missing-a-causal-account-ccfentuzyhtz-0-3#s2",
+"r2-lw-b-an-operationalization-of-opaque-serial-d-x8bvtwxtoajb-0-2#s1",
+"r2-lw-b-claude-gpt-and-gemini-all-struggle-to-ev-dwegsepxpkjz-0-0#s1",
+"r2-lw-b-models-trained-to-evade-topic-probes-str-2qnltnibph5e-0-0#s1"
+],
+"4d76f9b7eba41e068ccbb1ba362a80f924005919": [
+"r2-arxiv-chain-of-thought-monitoring-can-be-unrel-2608-04735-0-1#s2",
+"r2-lw-why-ai-may-not-foom-77xlbxs6vyqu-0-0#s1",
+"r2-web-orgs-debate-chapter-8-ai-safety-atlas-dff20ed74489-0-0#s1",
+"r2-arxiv-salmon-self-alignment-with-instructable-2310-05910-0-4#s1",
+"r2-lw-cirl-wireheading-5bd75cc58225-0-0#s1",
+"r2-eaf-video-and-transcript-of-talk-on-automati-5zc7bfbpctpg-0-5#s2",
+"r2-lw-b-automated-alignment-is-harder-than-you-t-gpuyfbmnh8pj-0-2#s1",
+"r2-web-orgs-training-a-misaligned-reward-seeker-ad4d7b02064b-1-0#s1"
+],
+"02989bee63586112d28a7e73596510b5a69718d6": [
+"r2-web-orgs-a-taxonomy-of-barriers-to-trading-with-e-5990aa962f94-0-6#s1"
+],
+"f5ca02e0fb5833bd860a519c90e4ec8fc81056e4": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"a44bbcc920ebb0d0d02327c530065df7626d0e6c": [
+"r2-arxiv-effective-mitigations-for-systemic-risks-2412-02145-0-15#s3"
+],
+"1e82926a75be3c467b74b56a683a7a890178518f": [
+"meta-larsen-2022-center-for-human-compatible-ai-chai#s1",
+"r2-lw-b-corrigibility-research-fund-grantees-rou-ckarj4gaqgfj-0-2#s1"
+],
+"349cf0b87339c265b8b67f1cb1fa4cfd58636c66": [
+"r2-lw-without-fundamental-advances-misalignmen-gfzfdhzhcuyw-0-9#s1",
+"r2-arxiv-military-ai-cyber-agents-maicas-constitu-2506-12094-0-2#s7",
+"r2-lw-b-ai-137-an-openai-app-for-that-yfvqlidw5bgp-0-18#s2"
+],
+"583400afa24f8e97432711842b5d96076ae64fcf": [
+"r2-lw-deep-forgetting-unlearning-for-safely-sc-mfavspg4sxkr-0-2#s2",
+"r2-lw-b-fable-6-the-return-of-the-king-r9hshhssfabh-0-1#s2",
+"r2-lw-red-teaming-challenges-and-research-dire-dapkk4coxx5x-0-3#s2",
+"r2-eaf-aixbio-safeguards-presentation-feel-free-zrhxtmpeutee-0-1#s1"
+],
+"c506a368ba62877acece79aa4f905efa102ea08a": [
+"r2-lw-have-frontier-ai-systems-surpassed-the-s-n8vobiggrryj-0-0#s1"
+],
+"5653f4608e48f72712c65a3a2f0bec021e4be41d": [
+"r2-lw-to-open-source-or-to-not-open-source-tha-9hezjgpkqqjf-0-3#s1",
+"r2-lw-ai-11-in-search-of-a-moat-ywtjl6kpnlrx-0-6#s1",
+"r2-eaf-red-teaming-existential-risk-from-ai-cmcwchnkswqw-0-2#s2",
+"r2-arxiv-chain-of-thought-monitorability-a-new-an-2507-11473-0-3#s8"
+],
+"45cd25a924dbb28e90a61f1b64687dcccff86540": [
+"r2-arxiv-red-teaming-ai-red-teaming-2507-05538-0-1#s3",
+"r2-manifund-agent-circuit-breaker-deterministic-safe-90c98b20-473-0-0#s2",
+"r2-lw-the-misconception-of-agi-as-an-existenti-xvn4rif3xnp3-0-2#s1"
+],
+"cc3f7c8237f5b010ce48642fab91e549597320b7": [
+"r2-web-orgs-building-effective-ai-agents-anthropic-deb334f0ed5b-0-0#s1"
+],
+"12272c564d2d754b060fbc20ec9531b2aa9b03ab": [
+"r2-lw-how-emergency-medicine-solves-the-alignm-wrqjagpivxgf-0-1#s1"
+],
+"8ee62b60dc462874e229202e0198c847a43ed383": [
+"r2-eaf-shallow-evaluations-of-longtermist-organ-xmmqddgqnzq5-0-0#s2"
+],
+"3a020233477b60180248579b2f03b78a024a6270": [
+"r2-eaf-five-areas-i-wish-eas-gave-more-focus-ca9qleyu2brn-0-0#s1"
+],
+"32e8f5f0a2569f673fb92a69808865261c739c63": [
+"r2-lw-categorizing-failures-as-outer-or-inner-jkwrdwsarisx-0-0#s4",
+"r2-arxiv-ai-governance-control-stack-for-operatio-2604-03262-0-0#s6"
+],
+"b3795e965a92cfe2014e6003a26edc5f8d742c97": [
+"r2-web-orgs-what-s-in-the-european-union-s-codes-of-16f81f3d18ca-0-10#s2",
+"r2-web-orgs-an-odyssey-launched-update-on-the-first-06aec15acbe2-0-1#s3"
+],
+"bbded3d01adfa4616cf13eb72514ed8ff118c01b": [
+"r2-eaf-lead-own-share-sovereign-wealth-funds-fo-fig4xvfzbupt-0-0#s2"
+],
+"ab4f09f342b7d2d36cc4e06b8d9a98f6eb7c86be": [
+"r2-lw-b-when-the-ai-dam-breaks-from-surveillance-8hffopmcpbbe-0-4#s1"
+],
+"3813e7814736f4df5f84112988ce92e4c2e663b7": [
+"r2-eaf-ai-should-be-a-good-citizen-not-just-a-g-awhmnlxxjon6-0-3#s6",
+"r2-lw-the-ai-alignment-problem-in-socio-techni-ky3n3cm45tpp-0-2#s1"
+],
+"518fb8d6533dd7f3071e0894c20ab53b62a3f5f2": [
+"r2-lw-ai-institution-design-hackathon-eag-bay-jjfei7wxat8u-0-0#s4",
+"r2-web-blogs-ai-2027-c8fff640d674-1-10#s16"
+],
+"749d0d7bf3748dc8231eb984068ee05deea78138": [
+"r2-eaf-discovering-alignment-windfalls-reduces-bqhnbcrmeddl-0-6#s1",
+"r2-lw-trying-to-deconfuse-some-core-ai-x-risk-k8jjpdfke3ra-0-9#s1"
+],
+"5e0b8560c0d3c3a550b98e6ac7e71f2cb6cbdfdd": [
+"r2-web-blogs-forecasting-research-and-implementation-36f3fe13bd14-0-0#s4"
+],
+"92ba7197ac969168f3ef03c7f23d8f49c6a042d1": [
+"r2-lw-ai-58-stargate-agi-qqmwvm68gsxj-1-0#s1"
+],
+"8bfd7522a67f401bd4042b42b026b50a38891832": [
+"prog-spar-f26-emergent-alignment-does-training-on-nonhuman-welfare-tr#s1"
+],
+"b9aeb99a8b0ea9680dc12255b93068cb017eed6c": [
+"r2-web-blogs-should-we-lock-in-post-agi-agreements-un-8afebfa05c48-0-0#s3"
+],
+"cbc5b8a0eabc99eeffc5688f0836897356483b38": [
+"r2-web-blogs-import-ai-451-political-superintelligenc-f793e3359e59-0-1#s4",
+"r2-eaf-we-need-more-diversity-in-epistemics-wor-v7vlyfgxc3co-0-5#s1"
+],
+"ac160cc802cb57c8c6492e03d2d759f2868bf7b2": [
+"r2-lw-medical-windfall-prizes-kjztmuhsz7uf-0-2#s1"
+],
+"6c25adf8a0a1980d4dd36bc72b59fa9d47c84395": [
+"r2-eaf-nyu-cmep-call-for-eois-contract-technica-dijrdgppdjem-0-0#s2",
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"2d840b9b20d0f16506f641dcd89331119618628a": [
+"r2-lw-ai-12-the-quest-for-sane-regulations-5ndxmavz9w5c-0-15#s2"
+],
+"c035b527c5f049403efe95880fdc64cd4d657e2e": [
+"r2-lw-something-unfathomable-unaligned-humanit-aehjhksokzpv-0-0#s2"
+],
+"dfc906048511f5741d6e809d37b755663c554456": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"29c8ed57808dba053d9726064d6af35ac7784997": [
+"r2-eaf-cost-effectiveness-of-foods-for-global-c-ccny4mrt5qst-0-0#s1"
+],
+"3f737a5d38f9122511f836fdbbc50b2cd0d504d1": [
+"r2-web-orgs-humans-on-ai-september-18th-2026-paradig-837652356b30-0-4#s1"
+],
+"05950c80841c8fb5f8f8bde684f512ac82ace0ce": [
+"r2-web-orgs-coordination-challenges-for-preventing-a-a1a1ca82751b-0-0#s4"
+],
+"970a917a3d4d90ab8212507feff1cfa06e8d54b3": [
+"r2-lw-making-ais-less-likely-to-be-spiteful-92xkpvthdhoa-0-0#s1"
+],
+"7c41e4243529bd4a80eab131b60f577509cee670": [
+"r2-eaf-center-on-long-term-risk-annual-review-f-jqftkbzci6ct-0-4#s1"
+],
+"17988cd81c8e54fe20b281eac26ec768512fd627": [
+"r2-eaf-nuclear-espionage-and-ai-governance-ckfhdw5lmoo6-0-4#s1"
+],
+"ff7ca56a7b44e114d1c925f7f0c58a1904c91640": [
+"r2-lw-b-functional-emotions-and-the-pope-s-encyc-xddhrq2ejs5o-0-14#s1",
+"r2-web-orgs-humans-on-ai-november-13th-2026-paradigm-fbb750dd7069-0-4#s4"
+],
+"8496428c32624abb53712a2b25d9db610201eced": [
+"r2-lw-b-a-i-and-the-second-person-standpoint-keid8ecyir7j-0-1#s5",
+"r2-eaf-the-flaws-that-make-today-s-ai-architect-kn3hgzdajbra-0-12#s6"
+],
+"ff7a23dc63122f5338893a923447af604efeb855": [
+"r2-lw-b-a-research-agenda-for-secret-loyalties-ugboeexgyvnl-0-0#s4",
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7"
+],
+"421306030c4edbdc2233b80d36552d48e2d8efce": [
+"r2-manifund-the-odyssean-process-for-ai-c338099f-ab1-0-3#s1"
+],
+"3d69a6ec85334de094b636596ca2725835ce8809": [
+"r2-lw-2-ais-as-economic-agents-frwhpxz5d5qh-0-1#s3",
+"r2-web-orgs-agents-for-cyber-defense-frontier-model-9a36ec0edcbf-0-3#s9"
+],
+"307cea14d1216aae559606377bfd73b9297348d4": [
+"r2-arxiv-position-ai-lock-in-is-in-progress-and-w-2608-14565-0-2#s8"
+],
+"b8503d5c3f638d0e6583079a3fc6a72673d80b03": [
+"r2-arxiv-chain-of-thought-monitoring-can-be-unrel-2608-04735-0-1#s2",
+"r2-lw-why-ai-may-not-foom-77xlbxs6vyqu-0-0#s1",
+"r2-web-orgs-debate-chapter-8-ai-safety-atlas-dff20ed74489-0-0#s1",
+"r2-arxiv-salmon-self-alignment-with-instructable-2310-05910-0-4#s1",
+"r2-lw-cirl-wireheading-5bd75cc58225-0-0#s1",
+"r2-eaf-video-and-transcript-of-talk-on-automati-5zc7bfbpctpg-0-5#s2",
+"r2-lw-b-automated-alignment-is-harder-than-you-t-gpuyfbmnh8pj-0-2#s1",
+"r2-arxiv-understanding-ai-from-the-inside-the-sta-2611-08438-0-1#s2"
+],
+"2bdd2a441a9515f2d0e6192d77db462295d05562": [
+"plans-hendrycks-schmidt-wang-2025-superintelligence-strategy#s7",
+"r2-web-orgs-priorities-for-frontier-ai-policy-instit-3003f5d42106-0-6#s10"
+],
+"76258e8c713525760957d412257a0bdd49f6064e": [
+"meta-larsen-2022-center-for-human-compatible-ai-chai#s1",
+"r2-lw-b-corrigibility-research-fund-grantees-rou-ckarj4gaqgfj-0-2#s1"
+],
+"1af4e00c77d4e09488afdb6717b77a6b77d2152b": [
+"r2-web-orgs-introducing-the-anthropic-cyber-mission-db9c355075ab-0-1#s3",
+"eaf-cotra-2026-use-early-tai-plan#s14",
+"r2-arxiv-military-ai-cyber-agents-maicas-constitu-2506-12094-0-2#s7"
+],
+"e2199b4f80c2aa28a1f50baaa13d404cb41cb9be": [
+"papers-gdm-2025-agi-safety-misalignment#s12",
+"r2-lw-b-theoretical-predictions-on-the-sample-ef-ohagt7cgmjh9-0-3#s2",
+"r2-web-blogs-faq-on-catastrophic-ai-risks-yoshua-beng-bf465a7335de-0-3#s3",
+"r2-lw-b-an-operationalization-of-opaque-serial-d-x8bvtwxtoajb-0-2#s1",
+"r2-lw-b-claude-gpt-and-gemini-all-struggle-to-ev-dwegsepxpkjz-0-0#s1"
+],
+"5ebab6f7eb4e83d42d70943e79321e67ef518c87": [
+"r2-lw-ai-learns-betrayal-and-how-to-avoid-it-oecxs2zcn4rp-0-0#s1",
+"r2-arxiv-artificial-organisations-2602-13275-0-0#s1"
+],
+"7c3ac26dafc34e8058587e4517a2c353f56530db": [
+"r2-lw-b-ai-187-coming-into-play-o7pywzwwwgde-0-0#s1",
+"r2-eaf-how-effective-is-controlai-s-parliamenta-hyjsycsfe3ro-0-0#s3",
+"r2-lw-b-auditing-games-for-sandbagging-paper-qmlwkemqmdat-0-2#s2",
+"eaf-robertson-2024-aigov-agendas-compute-governance#s3",
+"r2-eaf-list-of-projects-that-seem-impactful-for-mwlyqxbaup2j-0-13#s1"
+],
+"ea428f3cd4d8acbc9880d9ef7c141b819b887d82": [
+"r2-lw-b-a-taxonomy-of-barriers-to-trading-with-e-whc2w6wuhev4-0-1#s2"
+],
+"33df1d466b47c507b4075a56d3356c4288091eee": [
+"r2-lw-have-frontier-ai-systems-surpassed-the-s-n8vobiggrryj-0-0#s1"
+],
+"194e6250794425c60c751e69f3efc2df49e05148": [
+"r2-lw-b-the-world-s-first-frontier-ai-regulation-vo7oyd42w8je-0-7#s3",
+"papers-anthropic-2025-recommended-directions-evaluating-capabilities#s1",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-eaf-the-end-of-openai-s-nonprofit-era-rrpgevvksqfq-0-1#s1",
+"r2-web-orgs-humans-on-ai-november-10th-2026-paradigm-ab6bc4a22e72-0-6#s2"
+],
+"aacb5887a33a97ea671759818b8b5a6c8f78ebdf": [
+"r2-lw-deep-forgetting-unlearning-for-safely-sc-mfavspg4sxkr-0-2#s2",
+"r2-web-orgs-agentharm-a-benchmark-for-measuring-harm-05e697fe678d-0-0#s2",
+"r2-lw-b-fable-6-the-return-of-the-king-r9hshhssfabh-0-1#s2",
+"r2-lw-red-teaming-challenges-and-research-dire-dapkk4coxx5x-0-3#s2"
+],
+"55478cc06f07e2ab377dc166ac0098a981a67379": [
+"r2-arxiv-effective-mitigations-for-systemic-risks-2412-02145-0-15#s3"
+],
+"b2ccb6d7260b03cdb114de11a37b70fe95a7e6d9": [
+"r2-lw-to-open-source-or-to-not-open-source-tha-9hezjgpkqqjf-0-3#s1",
+"r2-lw-ai-11-in-search-of-a-moat-ywtjl6kpnlrx-0-6#s1",
+"r2-eaf-red-teaming-existential-risk-from-ai-cmcwchnkswqw-0-2#s2",
+"r2-arxiv-chain-of-thought-monitorability-a-new-an-2507-11473-0-3#s8"
+],
+"a1d8fd08cd7d631b0de0eee3eef8aa2565bc2ada": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"5aa87086c9e3791a2d4438cd53f9608cb4afd516": [
+"r2-eaf-president-biden-issues-executive-order-o-pcbsm45vlmhc-0-1#s5",
+"r2-manifund-agent-circuit-breaker-deterministic-safe-90c98b20-473-0-0#s2",
+"r2-lw-the-misconception-of-agi-as-an-existenti-xvn4rif3xnp3-0-2#s1"
+],
+"7df7fe6b9eb9b672bf86d89517dcd2e013a1fdd3": [
+"r2-web-orgs-building-effective-ai-agents-anthropic-deb334f0ed5b-0-0#s1"
+],
+"5ccd8e4b5df5b95487a5c84456185ba8938c0ff1": [
+"r2-web-orgs--e6a9679aefae-1-10#s3",
+"r2-lw-understanding-mesa-optimization-using-to-svuawhk64ef8-0-0#s6"
+],
+"60f3496796c435fd95781418f1aad86451c0b8c3": [
+"r2-web-orgs-ai-and-robotics-researchers-boycott-sout-25d119c47499-0-1#s2"
+],
+"660c03eb2664024665712175ff52c4d73646d337": [
+"r2-eaf-five-areas-i-wish-eas-gave-more-focus-ca9qleyu2brn-0-0#s1"
+],
+"075d8d2dd18e031ec53aa499cdf1a5c95ee782b7": [
+"r2-lw-how-emergency-medicine-solves-the-alignm-wrqjagpivxgf-0-1#s1"
+],
+"1cfb8306994d57335cb153be470bdf14644435cd": [
+"r2-eaf-lead-own-share-sovereign-wealth-funds-fo-fig4xvfzbupt-0-0#s2"
+],
+"bca321a12c79081cd902881c9d7f60a9594b9bad": [
+"r2-eaf-ai-should-be-a-good-citizen-not-just-a-g-awhmnlxxjon6-0-3#s6",
+"r2-lw-b-gradual-disempowerment-concrete-research-gav4drgydhe2-0-13#s3"
+],
+"916eeb515e4d2f64f099c17ebb4ffba8ce422923": [
+"r2-arxiv-scaling-public-input-on-ai-policy-with-p-2611-16028-0-0#s1",
+"r2-arxiv-democratic-ai-is-possible-the-democracy-2411-09222-0-0#s3"
+],
+"f6cf322a632edc6b1fce13350a4bfa84f6b9be27": [
+"r2-lw-b-when-the-ai-dam-breaks-from-surveillance-8hffopmcpbbe-0-4#s1"
+],
+"65605e2e79f406b6f46ca9e4370908e690432f22": [
+"r2-eaf-discovering-alignment-windfalls-reduces-bqhnbcrmeddl-0-6#s1",
+"r2-arxiv-training-language-models-for-introspecti-2611-23365-0-2#s2"
+],
+"fea5077b339cc95a39cb09ee8a855bb344b76164": [
+"prog-spar-f26-emergent-alignment-does-training-on-nonhuman-welfare-tr#s1"
+],
+"125c646a353e1f60d7e451bd42d4fca1c4e7d484": [
+"r2-lw-ai-institution-design-hackathon-eag-bay-jjfei7wxat8u-0-0#s4",
+"r2-eaf-linkpost-imagining-and-building-wise-mac-rhdkqjpmt3sc-0-0#s1"
+],
+"e9dd7f9f6e6d01142c1a72e3440daa2b4a811b58": [
+"r2-web-orgs-recursive-forecasting-redwood-research-82b244a094fe-0-0#s2"
+],
+"d74ea51c8d0557bd0227383b9c9618c8dd2604e9": [
+"r2-eaf-benchmoral-a-benchmarking-to-assess-the-etetmc2d38gd-0-0#s4"
+],
+"a237a9a3fb1da7f06f05902ff76a78d7749e41c4": [
+"r2-web-blogs-how-to-make-the-future-better-b428e5c7c294-0-9#s1"
+],
+"49bdb138f26861b117fad77db06b0b16950ca70d": [
+"r2-eaf-video-and-transcript-of-talk-on-writing-abhsvw7rqzka-0-8#s2",
+"r2-eaf-we-need-more-diversity-in-epistemics-wor-v7vlyfgxc3co-0-5#s1"
+],
+"62536fe79441252ced8bbea8a9f028439443859e": [
+"r2-eaf-nyu-cmep-call-for-eois-contract-technica-dijrdgppdjem-0-0#s2",
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-eaf-beyond-catastrophe-why-ai-longtermism-mu-53xevtcicdip-0-0#s2"
+],
+"35a239dd3545e709e592d45f9a89b3315944b7d2": [
+"r2-eaf-the-intelligence-dividend-an-attempt-to-wnlyeyndbgxh-0-0#s2"
+],
+"b5ba2f1ba94cc0e0b4c0e2e64b7444aa9950ca56": [
+"r2-eaf-the-neglected-approaches-approach-ae-stu-cygdefogkexs-0-12#s3"
+],
+"ced2b6ec50a8d906b251fa64543add7fa09171bd": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"c83b2857815a5e8c896ab341c8d151cfb835b5c7": [
+"r2-lw-b-will-agi-arrive-before-the-worst-climate-kbk8wr2pxtu4-0-2#s1"
+],
+"4e1ad5f22a4f2d3edd7a5ebf44d9ed03bd687092": [
+"r2-lw-ai-alignment-incremental-progress-units-2tbtjychcgn2-0-0#s1"
+],
+"dcebcef06477fcd63fee4a8ffe0a989775547d9c": [
+"r2-eaf-cost-effectiveness-of-foods-for-global-c-ccny4mrt5qst-0-0#s1"
+],
+"c8fbaa2832ba0eb0752103fb097f6bbe38d7743c": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-2#s1"
+],
+"84d54c8a20ffeb823fcc0e9f147020977db0f86f": [
+"r2-lw-equilibrium-and-prior-selection-problems-tdu3tgt4i24q-0-2#s1"
+],
+"dfadb314c1cee7bc38b7d73c49ceb055307952cf": [
+"r2-lw-making-ais-less-likely-to-be-spiteful-92xkpvthdhoa-0-0#s2"
+],
+"3db5d30cbebb47964ad2ef200c33f1b6ee95722b": [
+"r2-web-orgs-reducing-risks-from-malevolent-actors-ef-39656ae3daac-0-0#s3"
+],
+"dacd3b69fdf41cbb9870ddfd2c766c7c9854476f": [
+"r2-eaf-how-to-reduce-risks-related-to-conscious-deh6sgf2vmf3-0-0#s3",
+"r2-web-orgs-what-s-consciousness-ae-studio-2660cc683dc8-0-0#s2"
+],
+"9ff52e094d155702140711feb3f69912d312c330": [
+"r2-lw-b-a-i-and-the-second-person-standpoint-keid8ecyir7j-0-1#s5",
+"r2-lw-b-applying-right-wing-frames-to-agi-geo-po-onsz4jea8emx-0-1#s1"
+],
+"ec51cbcbc334f55e440d4c384f8b06b5df69605a": [
+"r2-lw-2-ais-as-economic-agents-frwhpxz5d5qh-0-1#s3",
+"r2-web-orgs-agents-for-cyber-defense-frontier-model-9a36ec0edcbf-0-3#s9"
+],
+"1ecf56be9f40b2c184b514ead80a281195788afe": [
+"r2-manifund-protocol-of-care-more-than-human-ai-277883da-824-0-1#s2"
+],
+"a64893d8eadd8138a1ba8667d93ad32d8a9f58cd": [
+"r2-lw-b-a-research-agenda-for-secret-loyalties-ugboeexgyvnl-0-0#s4",
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7"
+],
+"e80240bdea5541160f8c31b2e2865fa69ada8a67": [
+"r2-lw-b-the-world-s-first-frontier-ai-regulation-vo7oyd42w8je-0-7#s3",
+"r2-eaf-evolving-openai-s-structure-3rot9iisssg8-0-0#s1",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-eaf-the-end-of-openai-s-nonprofit-era-rrpgevvksqfq-0-1#s1",
+"r2-web-orgs-humans-on-ai-november-10th-2026-paradigm-ab6bc4a22e72-0-6#s2"
+],
+"ccb191acf7b5fb106f90c2784c24e58621e51cf9": [
+"papers-gdm-2025-agi-safety-misalignment#s12",
+"r2-web-blogs-faq-on-catastrophic-ai-risks-yoshua-beng-bf465a7335de-0-3#s3",
+"r2-lw-b-alignment-is-missing-a-causal-account-ccfentuzyhtz-0-3#s2",
+"r2-lw-b-an-operationalization-of-opaque-serial-d-x8bvtwxtoajb-0-2#s1",
+"r2-lw-b-claude-gpt-and-gemini-all-struggle-to-ev-dwegsepxpkjz-0-0#s1"
+],
+"3e3c7274fde0927fde07aff16d32cfc191fd4ec0": [
+"r2-arxiv-chain-of-thought-monitoring-can-be-unrel-2608-04735-0-1#s2",
+"r2-web-orgs-debate-chapter-8-ai-safety-atlas-dff20ed74489-0-0#s1",
+"r2-eaf-speed-arguments-against-scheming-section-kpoaeezdfhfw-0-1#s3",
+"r2-arxiv-salmon-self-alignment-with-instructable-2310-05910-0-4#s1",
+"r2-lw-cirl-wireheading-5bd75cc58225-0-0#s1",
+"r2-eaf-video-and-transcript-of-talk-on-automati-5zc7bfbpctpg-0-5#s2",
+"r2-lw-b-ai-safety-at-the-frontier-paper-highligh-anhoadhhfzim-0-2#s2",
+"r2-lw-b-automated-alignment-is-harder-than-you-t-gpuyfbmnh8pj-0-2#s1"
+],
+"cca99900f28ef0af2fd709313568b99e4532f0c2": [
+"plans-hendrycks-schmidt-wang-2025-superintelligence-strategy#s7",
+"r2-web-orgs-priorities-for-frontier-ai-policy-instit-3003f5d42106-0-6#s10"
+],
+"f45a23689b20619fbd41fd1ce611180c1e1fa74a": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"c48a9e342d5d66587b8116f845e4b893aaa3152c": [
+"r2-web-orgs-a-taxonomy-of-barriers-to-trading-with-e-5990aa962f94-0-6#s1"
+],
+"8d32de7182c9bee87f750109c3d14a01d85dfef2": [
+"r2-web-orgs-introducing-the-anthropic-cyber-mission-db9c355075ab-0-1#s3",
+"r2-arxiv-military-ai-cyber-agents-maicas-constitu-2506-12094-0-2#s7",
+"r2-lw-b-ai-137-an-openai-app-for-that-yfvqlidw5bgp-0-18#s2"
+],
+"927084cdb0db42c366aee61cce0fdd0fce714d99": [
+"r2-lw-b-ai-187-coming-into-play-o7pywzwwwgde-0-0#s1",
+"r2-eaf-how-effective-is-controlai-s-parliamenta-hyjsycsfe3ro-0-0#s3",
+"r2-lw-b-auditing-games-for-sandbagging-paper-qmlwkemqmdat-0-2#s2",
+"eaf-robertson-2024-aigov-agendas-compute-governance#s3",
+"r2-lw-exploring-mild-behaviour-in-embedded-age-vns4vgkgd6yg-0-2#s1"
+],
+"041ef51fd460b5492d3ffb47c77bda4faa949b25": [
+"r2-lw-have-frontier-ai-systems-surpassed-the-s-n8vobiggrryj-0-0#s1"
+],
+"a36000dc38ed40ca6fd8e1a91e8ddd8a46d5039c": [
+"r2-arxiv-effective-mitigations-for-systemic-risks-2412-02145-0-15#s3"
+],
+"d075955a78659e0882f84ae61e3fbed28d73d40e": [
+"r2-lw-categorizing-failures-as-outer-or-inner-jkwrdwsarisx-0-0#s4",
+"r2-lw-b-value-generalisation-2-the-missing-hole-tzgezuyjkfmq-0-1#s1"
+],
+"d4f6a7b9894ae51a00ae4eb2f753b103d32a9eda": [
+"r2-eaf-shallow-evaluations-of-longtermist-organ-xmmqddgqnzq5-0-0#s2"
+],
+"1ca100481ed7b801d03114c608960fc14c5aabc4": [
+"r2-lw-how-emergency-medicine-solves-the-alignm-wrqjagpivxgf-0-1#s1"
+],
+"d8b86628f2a4244755f12e9814ad64769f3722a7": [
+"r2-arxiv-scaling-public-input-on-ai-policy-with-p-2611-16028-0-0#s1",
+"r2-web-orgs-report-from-our-global-civic-debate-on-g-019cc655a04a-0-0#s1"
+],
+"ef059c0683e53949fb7f36338372f2c9013b5635": [
+"r2-eaf-lead-own-share-sovereign-wealth-funds-fo-fig4xvfzbupt-0-0#s2"
+],
+"fdd9a25df9402212879505c7b4652062162e2abf": [
+"r2-lw-the-ai-alignment-problem-in-socio-techni-ky3n3cm45tpp-0-2#s1",
+"r2-lw-b-gradual-disempowerment-concrete-research-gav4drgydhe2-0-13#s3"
+],
+"3a07e0bfcae16ea10b0d302e28f2d9c422103223": [
+"r2-eaf-list-of-ideas-for-improving-animal-welfa-d3gamea82dwc-0-3#s1"
+],
+"ad17fdccfd762e9705ad8f971098d200335f49ee": [
+"r2-eaf-discovering-alignment-windfalls-reduces-bqhnbcrmeddl-0-6#s1",
+"r2-lw-trying-to-deconfuse-some-core-ai-x-risk-k8jjpdfke3ra-0-9#s1"
+],
+"ac5b3592c4c93fb5765bff3a3224f7e1a5c151c7": [
+"r2-lw-ai-institution-design-hackathon-eag-bay-jjfei7wxat8u-0-0#s4",
+"r2-web-blogs-ai-2027-c8fff640d674-1-10#s16"
+],
+"451a7a62aff6ed9b0aab92abbab6b642ee684216": [
+"r2-web-blogs-forecasting-research-and-implementation-36f3fe13bd14-0-0#s4"
+],
+"b245d8fb18a31b1f9fe7935af0d14a2b1756ef78": [
+"r2-web-blogs-how-to-make-the-future-better-b428e5c7c294-0-9#s1"
+],
+"00e50c6705f9f29135122386b4a99f135fb9e66d": [
+"r2-lw-b-when-the-ai-dam-breaks-from-surveillance-8hffopmcpbbe-0-4#s1"
+],
+"0de4073fc5002f2ab13d5774b4fa73ba5d7ee14f": [
+"r2-lw-ai-58-stargate-agi-qqmwvm68gsxj-1-0#s1"
+],
+"ac6b9d53cf65943736546a30dd6d1f2fa5ff7f19": [
+"r2-eaf-nyu-cmep-call-for-eois-contract-technica-dijrdgppdjem-0-0#s2",
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"024abc979dff6e4d0d5073734c147094017d9e6d": [
+"r2-lw-axrp-episode-26-ai-governance-with-eliza-rdm26xacb9rf-0-10#s1",
+"r2-eaf-video-and-transcript-of-talk-on-writing-abhsvw7rqzka-0-8#s2"
+],
+"3b0be9ecb0496df50857595509a200a889785748": [
+"prog-mats-stream-oehm-therapeutics-biodefense#s4"
+],
+"38af94ef35a45259fb50b17947e5230977f0ea70": [
+"r2-lw-something-unfathomable-unaligned-humanit-aehjhksokzpv-0-0#s2"
+],
+"748ce1c644de02dd547a3b9d1bed7757e5b03472": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"681b9449342be2263e4eb89541b40ae6c206ec16": [
+"r2-eaf-cost-effectiveness-of-foods-for-global-c-ccny4mrt5qst-0-0#s1"
+],
+"3001d3172cae98a7159d4e77a52d5582230f011f": [
+"r2-eaf-safe-for-what-world-why-the-ai-safety-fi-dcrnvzrigmmi-0-1#s1"
+],
+"b73a2b90d0905061fe57ee088ff6d93705f08782": [
+"r2-web-orgs-coordination-challenges-for-preventing-a-a1a1ca82751b-0-0#s4"
+],
+"b1acbc7345d911af4c11dc9d17e8b6d23fe10fbb": [
+"r2-lw-preserving-and-continuing-alignment-rese-xrxh3usuoymc-0-1#s2"
+],
+"7426fcf4e0d5cacc556c71e0b8d3a6052aa80fc1": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-1#s1"
+],
+"9d8cef1f081e4526d15022114462036a076af19b": [
+"r2-lw-making-ais-less-likely-to-be-spiteful-92xkpvthdhoa-0-0#s1"
+],
+"91522116101f9455483b7b7641793b16edb80b4a": [
+"r2-eaf-long-term-risks-from-ideological-fanatic-edbqpt65xjsg-1-15#s4"
+],
+"6785c8d86c17d39c92cc30a8601e1750ef3d37fd": [
+"r2-lw-b-functional-emotions-and-the-pope-s-encyc-xddhrq2ejs5o-0-14#s1",
+"r2-web-orgs-humans-on-ai-november-13th-2026-paradigm-fbb750dd7069-0-4#s4"
+],
+"d37b6f646f26157274a1fd33ae9a47a573b82aea": [
+"r2-lw-2-ais-as-economic-agents-frwhpxz5d5qh-0-1#s3",
+"r2-manifund-0-exit-auditing-irreversible-decisions-i-5561eb05-ae5-0-0#s2"
+],
+"7fa239da1c28242c13d20ec6cf00134bdd890432": [
+"r2-web-blogs-scream-if-you-want-to-move-slower-a-nasc-2bf92028208b-0-1#s1"
+],
+"9e253d5b786d2e4a7b42c6dd9d638320b1238d26": [
+"papers-gdm-2025-agi-safety-misalignment#s12",
+"r2-lw-b-alignment-is-missing-a-causal-account-ccfentuzyhtz-0-3#s2",
+"r2-lw-b-an-operationalization-of-opaque-serial-d-x8bvtwxtoajb-0-2#s1",
+"r2-lw-b-claude-gpt-and-gemini-all-struggle-to-ev-dwegsepxpkjz-0-0#s1",
+"r2-lw-b-how-hard-a-problem-is-alignment-my-opini-zzirrrwjaqtn-0-12#s5"
+],
+"a5113f577cd59bf5c03b6a2b6a34bc9a7820380b": [
+"r2-eaf-the-case-for-journalism-on-ai-byrh5cmhmgdo-0-3#s1",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-web-blogs-ajeya-cotra-inside-the-openai-agent-swar-62936f3b4648-1-2#s4",
+"r2-eaf-the-end-of-openai-s-nonprofit-era-rrpgevvksqfq-0-1#s1",
+"r2-lw-b-extinction-risk-is-not-the-right-first-s-xsagzeg8ce3a-0-2#s8"
+],
+"c38fbcf711d396bc36d042d743b018eab613c47e": [
+"r2-eaf-the-flaws-that-make-today-s-ai-architect-kn3hgzdajbra-0-12#s6",
+"r2-lw-b-applying-right-wing-frames-to-agi-geo-po-onsz4jea8emx-0-1#s1"
+],
+"a657c3e19ddfd2bea98ebeb60b6d07b31f2b432d": [
+"r2-eaf-eric-schmidt-s-blueprint-for-us-technolo-tnygqjpoesrg-0-0#s3",
+"r2-web-orgs-priorities-for-frontier-ai-policy-instit-3003f5d42106-0-6#s10"
+],
+"a91e037902a3a17ce7e2887560a4d2274c8f0f47": [
+"r2-arxiv-chain-of-thought-monitoring-can-be-unrel-2608-04735-0-1#s2",
+"r2-arxiv-towards-worst-case-guarantees-with-scale-2602-05184-0-1#s1",
+"r2-web-orgs-debate-chapter-8-ai-safety-atlas-dff20ed74489-0-0#s1",
+"r2-arxiv-salmon-self-alignment-with-instructable-2310-05910-0-4#s1",
+"r2-lw-cirl-wireheading-5bd75cc58225-0-0#s1",
+"r2-eaf-video-and-transcript-of-talk-on-automati-5zc7bfbpctpg-0-5#s2",
+"r2-lw-b-automated-alignment-is-harder-than-you-t-gpuyfbmnh8pj-0-2#s1",
+"r2-web-orgs-training-a-misaligned-reward-seeker-ad4d7b02064b-1-0#s1"
+],
+"588767a62a60e0b9d446cdf7ba8f8ab0861e9bb3": [
+"r2-lw-b-a-research-agenda-for-secret-loyalties-ugboeexgyvnl-0-0#s4",
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7"
+],
+"51a0af276335fabed5b227a2dbd531c500f1cc72": [
+"meta-larsen-2022-center-for-human-compatible-ai-chai#s1",
+"r2-lw-b-corrigibility-research-fund-grantees-rou-ckarj4gaqgfj-0-2#s1"
+],
+"0694438d0527d996260c842d470a66c08653f6e6": [
+"r2-lw-to-open-source-or-to-not-open-source-tha-9hezjgpkqqjf-0-3#s1",
+"r2-lw-ai-11-in-search-of-a-moat-ywtjl6kpnlrx-0-6#s1",
+"r2-eaf-red-teaming-existential-risk-from-ai-cmcwchnkswqw-0-2#s2",
+"r2-arxiv-chain-of-thought-monitorability-a-new-an-2507-11473-0-3#s8"
+],
+"d1d706b5cf8d30a97c8421d4b34f8db883e638ba": [
+"meta-katz-2025-map-of-work-needed-safe-ai#s11",
+"r2-lw-deep-forgetting-unlearning-for-safely-sc-mfavspg4sxkr-0-2#s2",
+"r2-lw-b-fable-6-the-return-of-the-king-r9hshhssfabh-0-1#s2",
+"r2-arxiv-structural-role-injection-in-handlebars-2606-18120-0-0#s2"
+],
+"a7d6a982425a2ef90f78fe87ab4538b74eaf86d8": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"f1478f472e6a4f3579f8fe48c1cec5f6be4f7954": [
+"r2-lw-b-ai-187-coming-into-play-o7pywzwwwgde-0-0#s1",
+"r2-eaf-how-effective-is-controlai-s-parliamenta-hyjsycsfe3ro-0-0#s3",
+"r2-lw-b-auditing-games-for-sandbagging-paper-qmlwkemqmdat-0-2#s2",
+"eaf-robertson-2024-aigov-agendas-compute-governance#s3",
+"r2-lw-exploring-mild-behaviour-in-embedded-age-vns4vgkgd6yg-0-2#s1"
+],
+"c7010173e1ab1e8147db22497dbb12e4ae72f43f": [
+"r2-web-orgs-building-effective-ai-agents-anthropic-deb334f0ed5b-0-0#s1"
+],
+"c286b6b797601204f9a918086e405fee94cf0986": [
+"r2-lw-categorizing-failures-as-outer-or-inner-jkwrdwsarisx-0-0#s4",
+"r2-arxiv-ai-governance-control-stack-for-operatio-2604-03262-0-0#s6"
+],
+"06204de233813a2ebeafbdbe126c6dd080e305b2": [
+"r2-eaf-shallow-evaluations-of-longtermist-organ-xmmqddgqnzq5-0-0#s2"
+],
+"e5cde247ad7b12bd9d87259d5144b045c8726b47": [
+"r2-web-orgs-a-taxonomy-of-barriers-to-trading-with-e-5990aa962f94-0-6#s1"
+],
+"e3ff16d13382852a25af4b93db183204b34cf47e": [
+"r2-lw-how-emergency-medicine-solves-the-alignm-wrqjagpivxgf-0-1#s1"
+],
+"45933719c567890a68ffc33a1a1a88fc1d9e29d9": [
+"r2-arxiv-scaling-public-input-on-ai-policy-with-p-2611-16028-0-0#s1",
+"r2-web-orgs-report-from-our-global-civic-debate-on-g-019cc655a04a-0-0#s1"
+],
+"12f1aecdb24c681b6b06349cd62591f6149ea962": [
+"r2-eaf-lead-own-share-sovereign-wealth-funds-fo-fig4xvfzbupt-0-0#s2"
+],
+"a20d167fb30d5417f9873d137841276f8984ca9f": [
+"r2-lw-b-when-the-ai-dam-breaks-from-surveillance-8hffopmcpbbe-0-4#s1"
+],
+"b42c2ce9eabce149b523a9030bc7235e477bcc1c": [
+"prog-spar-f26-emergent-alignment-does-training-on-nonhuman-welfare-tr#s1"
+],
+"5e2cb8e0166c304549da9a31af8402d6b356b25d": [
+"r2-lw-b-gradual-disempowerment-concrete-research-gav4drgydhe2-0-13#s3",
+"r2-web-orgs-you-won-t-believe-these-11-safe-ai-propo-c2a87917f2fe-0-6#s1"
+],
+"a54b320ae626c976042ad46414795a4b18861e23": [
+"r2-web-blogs-forecasting-research-and-implementation-36f3fe13bd14-0-0#s4"
+],
+"c18e6883a51ad12eae8c53727517c6906de856fa": [
+"r2-lw-ai-institution-design-hackathon-eag-bay-jjfei7wxat8u-0-0#s4",
+"r2-web-blogs-ai-2027-c8fff640d674-1-10#s16"
+],
+"3b3bbaffd09f5ce255d2297bae1933c0806c8e49": [
+"r2-eaf-discovering-alignment-windfalls-reduces-bqhnbcrmeddl-0-6#s1",
+"r2-lw-b-research-note-on-window-shifting-trainin-efzkivcbdrer-0-0#s5"
+],
+"e0acab66532bf3d599860d44c06816598439d7e5": [
+"r2-web-blogs-dario-amodei-anthropic-ceo-10-billion-mo-62c2f4cbdba6-0-10#s1"
+],
+"4625654c55da9c695249c831feb6c85df9ec1a70": [
+"r2-eaf-nyu-cmep-call-for-eois-contract-technica-dijrdgppdjem-0-0#s2",
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"335c352c1015344a69d9f56d24dfcf1d8ae9ddc2": [
+"r2-web-blogs-should-we-lock-in-post-agi-agreements-un-8afebfa05c48-0-0#s3"
+],
+"536907e05570cc11b33979e8aaae1229227e9acd": [
+"r2-lw-medical-windfall-prizes-kjztmuhsz7uf-0-2#s1"
+],
+"e2cb4718ba36e51efeb646549f3b16e3e4acd116": [
+"r2-web-blogs-import-ai-451-political-superintelligenc-f793e3359e59-0-1#s4",
+"r2-eaf-video-and-transcript-of-talk-on-writing-abhsvw7rqzka-0-8#s2"
+],
+"a20c4d52c94c73713d804ffbceb636bffe776756": [
+"r2-lw-ai-12-the-quest-for-sane-regulations-5ndxmavz9w5c-0-15#s2"
+],
+"010a5fccea55d22c9c363c15bafb8df290a91d7f": [
+"r2-web-orgs-import-ai-181-welcome-to-the-era-of-chip-6dafbfa26ab1-0-0#s1"
+],
+"b0e70e6dd5f211a180ece6c7035afc3b1bd8575f": [
+"r2-lw-ai-43-functional-discoveries-wadfcrd6kewo-0-2#s1"
+],
+"e6f27ba69516982508c537e0c194be0ff5e8ca72": [
+"r2-lw-making-ais-less-likely-to-be-spiteful-92xkpvthdhoa-0-0#s1"
+],
+"309224847b7f3edf6f5eb15520214a5746af65f0": [
+"r2-web-orgs-25-cooperative-ai-with-caspar-oesterheld-26f570652e47-1-0#s2"
+],
+"21c0a77597566c64c9bd57da01abe44e1a64456c": [
+"r2-eaf-nuclear-espionage-and-ai-governance-ckfhdw5lmoo6-0-4#s1"
+],
+"38419c2aae5f917cbfba4dc75627f05d47d31073": [
+"r2-eaf-the-moral-blind-spot-in-ai-governance-ri-j8rpmvaox4gg-0-0#s4"
+],
+"422ab1a896fa6a691f9be3e8231f33d12e2a1588": [
+"r2-arxiv-an-affective-taxis-hypothesis-for-alignm-2505-17024-0-0#s1",
+"prog-spar-f26-emotional-expression-representation-in-language-models#s1"
+],
+"dbb160308fc576b6a74511c785e7cd6537741b7e": [
+"r2-lw-2-ais-as-economic-agents-frwhpxz5d5qh-0-1#s3",
+"r2-web-orgs-agents-for-cyber-defense-frontier-model-9a36ec0edcbf-0-3#s9"
+],
+"25317eaa5a100b4ef0ce9a408c96c1f53690ea67": [
+"r2-arxiv-who-should-run-advanced-ai-evaluations-a-2407-20847-0-0#s7",
+"r2-lw-b-the-world-s-first-frontier-ai-regulation-vo7oyd42w8je-0-7#s3",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-eaf-the-end-of-openai-s-nonprofit-era-rrpgevvksqfq-0-1#s1",
+"r2-lw-b-extinction-risk-is-not-the-right-first-s-xsagzeg8ce3a-0-2#s8"
+],
+"1c9d03e21404ea8488175b8dc66d7cb2142cd9be": [
+"r2-web-orgs-introducing-the-anthropic-cyber-mission-db9c355075ab-0-1#s3",
+"r2-lw-without-fundamental-advances-misalignmen-gfzfdhzhcuyw-0-9#s1",
+"r2-arxiv-military-ai-cyber-agents-maicas-constitu-2506-12094-0-2#s7"
+],
+"c13f2fcf8854c8391f6c396376796feb8c23cd40": [
+"r2-web-blogs-scream-if-you-want-to-move-slower-a-nasc-2bf92028208b-0-1#s1"
+],
+"79251b3e04d5fe4269c266b63a5e79abc81e688c": [
+"plans-hendrycks-schmidt-wang-2025-superintelligence-strategy#s7",
+"r2-eaf-eric-schmidt-s-blueprint-for-us-technolo-tnygqjpoesrg-0-0#s3"
+],
+"52efe3df450e9dc458305e182f5a9906bdbc95db": [
+"r2-arxiv-chain-of-thought-monitoring-can-be-unrel-2608-04735-0-1#s2",
+"r2-lw-why-ai-may-not-foom-77xlbxs6vyqu-0-0#s1",
+"r2-web-orgs-debate-chapter-8-ai-safety-atlas-dff20ed74489-0-0#s1",
+"r2-arxiv-salmon-self-alignment-with-instructable-2310-05910-0-4#s1",
+"r2-eaf-video-and-transcript-of-talk-on-automati-5zc7bfbpctpg-0-5#s2",
+"r2-lw-b-ai-safety-at-the-frontier-paper-highligh-anhoadhhfzim-0-2#s2",
+"r2-lw-b-automated-alignment-is-harder-than-you-t-gpuyfbmnh8pj-0-2#s1",
+"r2-arxiv-understanding-ai-from-the-inside-the-sta-2611-08438-0-1#s2"
+],
+"407ce91ab6c77d08225f4dd68adeed9db833ebe3": [
+"r2-web-orgs-a-taxonomy-of-barriers-to-trading-with-e-5990aa962f94-0-6#s1"
+],
+"588f0bf2ab7a1c597c8ede053f3ccb6b1a8c6ff9": [
+"r2-lw-b-a-research-agenda-for-secret-loyalties-ugboeexgyvnl-0-0#s4",
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7"
+],
+"f2174bdbe72fb413952e1d6182879cb402c551e2": [
+"r2-lw-have-frontier-ai-systems-surpassed-the-s-n8vobiggrryj-0-0#s1"
+],
+"a333346c189851701745d9e1f701a88e2d0ebb91": [
+"r2-arxiv-effective-mitigations-for-systemic-risks-2412-02145-0-15#s3"
+],
+"1c34ccfd4d127934ad36c3c49845016aca65ac40": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"ef31c6e1e8620dde7e6da29a31b1c58a3fe4da14": [
+"r2-eaf-president-biden-issues-executive-order-o-pcbsm45vlmhc-0-1#s5",
+"r2-web-orgs-part-3-the-proposed-solutions-4e03bab42e1b-0-0#s1",
+"r2-manifund-agent-circuit-breaker-deterministic-safe-90c98b20-473-0-0#s2"
+],
+"5f690b5a784cf56ba263a900d27cd336dc0ea204": [
+"r2-eaf-five-areas-i-wish-eas-gave-more-focus-ca9qleyu2brn-0-0#s1"
+],
+"1843457dcf8c2ea48854fb22c55158779f0436cd": [
+"r2-eaf-shallow-evaluations-of-longtermist-organ-xmmqddgqnzq5-0-0#s2"
+],
+"24f5199f8c3ec300413813eca722da84ab1d75f4": [
+"r2-lw-how-emergency-medicine-solves-the-alignm-wrqjagpivxgf-0-1#s1"
+],
+"2007c711cca18f3bb90fafe414ea3a39c31aaa40": [
+"r2-arxiv-scaling-public-input-on-ai-policy-with-p-2611-16028-0-0#s1",
+"r2-eaf-have-your-say-on-the-australian-governme-ytv6q2fxdyzr-0-0#s3"
+],
+"446e55ac4b1e54c6a0fd6711c62b3de3263a9876": [
+"r2-lw-b-when-the-ai-dam-breaks-from-surveillance-8hffopmcpbbe-0-4#s1"
+],
+"c4cc1190b08c36e0d485d6d5b4bab8f4a4e745f7": [
+"prog-spar-f26-emergent-alignment-does-training-on-nonhuman-welfare-tr#s1"
+],
+"da09c5889eb272735e88be6fbd50c7bad55aa220": [
+"r2-arxiv-co-creative-learning-via-metropolis-hast-2506-15468-0-0#s1",
+"r2-lw-ai-safety-at-the-frontier-paper-highligh-ya9rjlijz8c8-0-6#s1"
+],
+"3d5150328d63c975f717d3b6b9b514b571053111": [
+"r2-web-blogs-ai-2027-c8fff640d674-1-10#s16",
+"r2-lw-b-how-much-might-ai-legislation-cost-in-th-4aprystfzlhs-0-0#s1"
+],
+"8b39a51ae967e7833d2d78ef8c97f709854ea0e9": [
+"r2-eaf-nyu-cmep-call-for-eois-contract-technica-dijrdgppdjem-0-0#s2",
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"25fcf82d6c3f5a80a581f4bff2243e2f4980509f": [
+"r2-web-blogs-dario-amodei-anthropic-ceo-10-billion-mo-62c2f4cbdba6-0-10#s1"
+],
+"d1b61fec7d4103b51c4266eadb93b22e56b7cd1c": [
+"r2-eaf-what-would-adults-in-the-room-know-about-ffdnwncfivy8-0-5#s1"
+],
+"76306b7d965dd76ba7ae518bb01d6ca0e21fd2ed": [
+"r2-eaf-video-and-transcript-of-talk-on-writing-abhsvw7rqzka-0-8#s2",
+"r2-eaf-we-need-more-diversity-in-epistemics-wor-v7vlyfgxc3co-0-5#s1"
+],
+"bede1299b960792506cd4475d023e8fde0c51fb0": [
+"r2-lw-medical-windfall-prizes-kjztmuhsz7uf-0-2#s1"
+],
+"07f803ef6562943c3e0bc1590b63c78d7acf9421": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"f2123e6dd0159890725a0beffc599fd0911a17b5": [
+"r2-eaf-cost-effectiveness-of-foods-for-global-c-ccny4mrt5qst-0-0#s1"
+],
+"a06c51af17e0bf76dde3252e340ce4147cfb6859": [
+"r2-eaf-the-intelligence-dividend-an-attempt-to-wnlyeyndbgxh-0-0#s2"
+],
+"68370500d5b4500591ad0ea1ad5e316235bfdb72": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-1#s1"
+],
+"fec37cbd4ded61f6a23b8932469f57621f4fa4d5": [
+"r2-lw-b-should-ai-developers-remove-discussion-o-6dfwftl7mcs3-0-0#s1"
+],
+"68135ed1b59274ec51e4a7cb045e3accdc74ada8": [
+"r2-eaf-nuclear-espionage-and-ai-governance-ckfhdw5lmoo6-0-4#s1"
+],
+"ab54362f490434af6a1d5fb83e3468df6c956f49": [
+"r2-lw-ai-12-the-quest-for-sane-regulations-5ndxmavz9w5c-0-15#s2"
+],
+"7fc7f093ca2716273fed268b6ede2c226de67f44": [
+"prog-spar-f26-emotional-expression-representation-in-language-models#s1",
+"r2-web-orgs-humans-on-ai-november-13th-2026-paradigm-fbb750dd7069-0-4#s4"
+],
+"751a6bfe0c1189f7be0352cdbc9bcb2b05e0a0a6": [
+"r2-web-blogs-scream-if-you-want-to-move-slower-a-nasc-2bf92028208b-0-1#s1"
+],
+"6519bca3b65e1039bdc08452f009cfe256ac020a": [
+"r2-eaf-catastrophic-risks-from-ai-2-malicious-u-sjje83xh7nxr-0-3#s1",
+"r2-arxiv-military-ai-cyber-agents-maicas-constitu-2506-12094-0-2#s7",
+"r2-lw-on-the-uk-summit-zbrvxgu264u3-0-6#s4"
+],
+"d7f934f10047ffb50c21b1ae284a7d7792ec21c0": [
+"meta-larsen-2022-center-for-human-compatible-ai-chai#s1",
+"r2-lw-b-corrigibility-research-fund-grantees-rou-ckarj4gaqgfj-0-2#s1"
+],
+"aa88b4c63b13f7f7939d896f33c0f7b9d8610abe": [
+"r2-lw-b-ai-187-coming-into-play-o7pywzwwwgde-0-0#s1",
+"r2-lw-b-auditing-games-for-sandbagging-paper-qmlwkemqmdat-0-2#s2",
+"eaf-robertson-2024-aigov-agendas-compute-governance#s3",
+"r2-lw-exploring-mild-behaviour-in-embedded-age-vns4vgkgd6yg-0-2#s1",
+"r2-web-orgs-the-rogue-replication-threat-model-metr-3bbccc042d37-0-0#s2"
+],
+"0fb773861da6bb6f7510b622e19df997ea69b14e": [
+"r2-lw-b-a-research-agenda-for-secret-loyalties-ugboeexgyvnl-0-0#s4",
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7"
+],
+"f5ea28d92ac9e43fa39dea707970acb1dd2c1bed": [
+"r2-lw-2-ais-as-economic-agents-frwhpxz5d5qh-0-1#s3",
+"r2-web-orgs-agents-for-cyber-defense-frontier-model-9a36ec0edcbf-0-3#s9"
+],
+"577451ffc71924c478517d6d01f39bc781355c8b": [
+"r2-arxiv-who-should-run-advanced-ai-evaluations-a-2407-20847-0-0#s7",
+"r2-eaf-evolving-openai-s-structure-3rot9iisssg8-0-0#s1",
+"r2-eaf-the-case-for-journalism-on-ai-byrh5cmhmgdo-0-3#s1",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-eaf-the-end-of-openai-s-nonprofit-era-rrpgevvksqfq-0-1#s1"
+],
+"6642da3794dd8ab958304a30819fa48777061134": [
+"plans-hendrycks-schmidt-wang-2025-superintelligence-strategy#s7",
+"r2-eaf-eric-schmidt-s-blueprint-for-us-technolo-tnygqjpoesrg-0-0#s3"
+],
+"b9a11b386a7f787e97701a2e5068786bc755c953": [
+"r2-arxiv-effective-mitigations-for-systemic-risks-2412-02145-0-15#s3"
+],
+"beca897c9af164552a5ba8a22af65b30c2a66206": [
+"r2-lw-deep-forgetting-unlearning-for-safely-sc-mfavspg4sxkr-0-2#s2",
+"r2-web-orgs-agentharm-a-benchmark-for-measuring-harm-05e697fe678d-0-0#s2",
+"r2-lw-b-fable-6-the-return-of-the-king-r9hshhssfabh-0-1#s2",
+"r2-lw-red-teaming-challenges-and-research-dire-dapkk4coxx5x-0-3#s2"
+],
+"196b5dcdb77a3d48d2473a866f4f3098592f6a4f": [
+"r2-web-orgs-building-effective-ai-agents-anthropic-deb334f0ed5b-0-0#s1"
+],
+"7fb256a1901d4e05b2c73407a8a32b64a418cf3c": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"2b8624b8dddadceb54451c2a629dcd06e798f384": [
+"r2-lw-how-emergency-medicine-solves-the-alignm-wrqjagpivxgf-0-1#s1"
+],
+"766f2d7bc473a453e3cae86b863e023426805b31": [
+"r2-eaf-shallow-evaluations-of-longtermist-organ-xmmqddgqnzq5-0-0#s2"
+],
+"eefed8aae8928ba5d91dbfd86583f03f9e0bd868": [
+"r2-eaf-five-areas-i-wish-eas-gave-more-focus-ca9qleyu2brn-0-0#s1"
+],
+"82b88b76c966917329ac2a5d8ebad948c4bd2e58": [
+"r2-arxiv-red-teaming-ai-red-teaming-2507-05538-0-1#s3",
+"r2-manifund-agent-circuit-breaker-deterministic-safe-90c98b20-473-0-0#s2",
+"r2-web-orgs-part-3-the-proposed-solutions-4e03bab42e1b-0-0#s1"
+],
+"09ab6c2dd3f678f6153ae1437508625bb53a0aec": [
+"r2-lw-b-when-the-ai-dam-breaks-from-surveillance-8hffopmcpbbe-0-4#s1"
+],
+"f1dbc81da05694514d968977014dd5c8e0179af4": [
+"r2-eaf-dataset-poisoning-and-ai-alignment-vulne-7neu7dtzkvez-0-0#s4",
+"r2-web-orgs-an-odyssey-launched-update-on-the-first-06aec15acbe2-0-1#s3"
+],
+"8cee68840c0a2fbba17bf801053c28a428193b34": [
+"r2-lw-the-ai-alignment-problem-in-socio-techni-ky3n3cm45tpp-0-2#s1",
+"r2-lw-b-gradual-disempowerment-concrete-research-gav4drgydhe2-0-13#s3"
+],
+"9b166403283fc12d0ba11c724b605465979db905": [
+"r2-web-blogs-ai-2027-c8fff640d674-1-10#s16",
+"r2-lw-b-how-much-might-ai-legislation-cost-in-th-4aprystfzlhs-0-0#s1"
+],
+"98cd55383bf722623cedb219584e848d31dfed93": [
+"r2-eaf-discovering-alignment-windfalls-reduces-bqhnbcrmeddl-0-6#s1",
+"r2-manifund-phenogenesis-preserving-human-judgment-i-96abdf72-511-0-1#s2"
+],
+"9f0d1ded624796360b17aca1c3a8881532df605a": [
+"r2-web-orgs-incentivizing-forecasting-via-social-med-2daa48a51c88-0-0#s2"
+],
+"1dcd2fca254cd93c15c21abff8a24813d45bb9f0": [
+"prog-spar-f26-emergent-alignment-does-training-on-nonhuman-welfare-tr#s1"
+],
+"4eef5fb9311e1e84ebcd4c37dddddf2661e0c3b3": [
+"r2-lw-ai-58-stargate-agi-qqmwvm68gsxj-1-0#s1"
+],
+"ffd6f72013764aad45d2ca0568d16f89d8e51bdf": [
+"r2-eaf-video-and-transcript-of-talk-on-writing-abhsvw7rqzka-0-8#s2",
+"r2-eaf-we-need-more-diversity-in-epistemics-wor-v7vlyfgxc3co-0-5#s1"
+],
+"216bb8675553486ddb2160daeaa8094e3a377127": [
+"r2-eaf-what-would-adults-in-the-room-know-about-ffdnwncfivy8-0-5#s1"
+],
+"c35727d3b8e5929f74ba98428f67c67db0090317": [
+"r2-lw-something-unfathomable-unaligned-humanit-aehjhksokzpv-0-0#s2"
+],
+"cdd2bd59d0b61484e4c87addeafa674e72c0bd38": [
+"r2-lw-medical-windfall-prizes-kjztmuhsz7uf-0-2#s1"
+],
+"dbfa49708440b3a3f8a5220a2e1a10398ded4ce9": [
+"r2-eaf-nyu-cmep-call-for-eois-contract-technica-dijrdgppdjem-0-0#s2",
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"ef95dae91821e066253cb40eb4ebd73a019e18f6": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"6abca3124224f590d3c4d05c98af6b4655e9f389": [
+"r2-lw-ai-27-portents-of-gemini-wlvboc66rbcn-0-17#s2"
+],
+"dcf7b7da875c0ad6aebfa801b01ed3429599e75c": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-1#s1"
+],
+"52948537245a5c94b4576c8bee758e02e4a90614": [
+"r2-lw-equilibrium-and-prior-selection-problems-tdu3tgt4i24q-0-2#s1"
+],
+"3492f18a17dd9c7423da39f0a5b9acaeb433bb1a": [
+"r2-eaf-nuclear-espionage-and-ai-governance-ckfhdw5lmoo6-0-4#s1"
+],
+"e3d9982c6f7a75aee7a78ef2fe2eae8d8778e884": [
+"r2-lw-making-ais-less-likely-to-be-spiteful-92xkpvthdhoa-0-0#s2"
+],
+"82014e3f215d5fb5a36fb37463a70d8bb821c7d2": [
+"r2-eaf-how-to-reduce-risks-related-to-conscious-deh6sgf2vmf3-0-0#s3",
+"r2-lw-b-functional-emotions-and-the-pope-s-encyc-xddhrq2ejs5o-0-14#s1"
+],
+"432cbc6d4fb023a2f0d11655641dc4ff4594f624": [
+"r2-lw-b-ai-safety-is-testing-the-wrong-environme-smnnwxf3zeti-0-0#s1"
+],
+"32df76bd2b76a5d132ddc24165bf0b1f39b7f283": [
+"r2-eaf-eric-schmidt-s-blueprint-for-us-technolo-tnygqjpoesrg-0-0#s3",
+"r2-web-orgs-priorities-for-frontier-ai-policy-instit-3003f5d42106-0-6#s10"
+],
+"a3db9fa5a2de5c564f4994853d14a78db9ed7624": [
+"r2-eaf-the-flaws-that-make-today-s-ai-architect-kn3hgzdajbra-0-12#s6",
+"r2-lw-axrp-episode-30-ai-security-with-jeffrey-8rbk6fmgwfg4-0-6#s1"
+],
+"9c717e7e38ee7ac8b3bf9aa2c142bcbc801a0ce9": [
+"r2-lw-b-the-world-s-first-frontier-ai-regulation-vo7oyd42w8je-0-7#s3",
+"r2-eaf-evolving-openai-s-structure-3rot9iisssg8-0-0#s1",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-web-blogs-ajeya-cotra-inside-the-openai-agent-swar-62936f3b4648-1-2#s4",
+"r2-web-orgs-humans-on-ai-november-10th-2026-paradigm-ab6bc4a22e72-0-6#s2"
+],
+"4c1243c7cefc54e2fc55d710e74871f2e0036bf0": [
+"r2-lw-without-fundamental-advances-misalignmen-gfzfdhzhcuyw-0-9#s1",
+"r2-arxiv-military-ai-cyber-agents-maicas-constitu-2506-12094-0-2#s7",
+"r2-lw-b-ai-137-an-openai-app-for-that-yfvqlidw5bgp-0-18#s2"
+],
+"23b526fe15c35f1cbb1f77f567ed5af86b415c5f": [
+"r2-lw-2-ais-as-economic-agents-frwhpxz5d5qh-0-1#s3",
+"r2-web-orgs-agents-for-cyber-defense-frontier-model-9a36ec0edcbf-0-3#s9"
+],
+"1286515466cc82fc28f1a0acd6efad71eccf0f18": [
+"r2-lw-b-a-research-agenda-for-secret-loyalties-ugboeexgyvnl-0-0#s4",
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7"
+],
+"d84cec7ddba56ac3a17b999210179965975ce934": [
+"r2-arxiv-chain-of-thought-monitoring-can-be-unrel-2608-04735-0-1#s2",
+"r2-lw-why-ai-may-not-foom-77xlbxs6vyqu-0-0#s1",
+"r2-web-orgs-debate-chapter-8-ai-safety-atlas-dff20ed74489-0-0#s1",
+"r2-arxiv-salmon-self-alignment-with-instructable-2310-05910-0-4#s1",
+"r2-lw-cirl-wireheading-5bd75cc58225-0-0#s1",
+"r2-eaf-video-and-transcript-of-talk-on-automati-5zc7bfbpctpg-0-5#s2",
+"r2-lw-b-automated-alignment-is-harder-than-you-t-gpuyfbmnh8pj-0-2#s1",
+"r2-web-orgs-training-a-misaligned-reward-seeker-ad4d7b02064b-1-0#s1"
+],
+"d5b64c4abd8ae9c878b642f4c9cbc656519b5b1c": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"9663debec1b22b8710cf17d976f6726530175845": [
+"r2-arxiv-the-hot-mess-of-ai-how-does-misalignment-2601-23045-0-0#s1"
+],
+"c6b04095415587554b2a1bc502fce5266a63b36a": [
+"meta-larsen-2022-center-for-human-compatible-ai-chai#s1",
+"r2-lw-b-corrigibility-research-fund-grantees-rou-ckarj4gaqgfj-0-2#s1"
+],
+"f88827e175120b2836653e7b52f515ce14c7c4f4": [
+"r2-web-orgs-ai-and-robotics-researchers-boycott-sout-25d119c47499-0-1#s2"
+],
+"d703da29cea04d3d5a8898b7a56d71f52ffdb783": [
+"r2-eaf-five-areas-i-wish-eas-gave-more-focus-ca9qleyu2brn-0-0#s1"
+],
+"86e5aa30409e7ad0a00a5bd104eb4b8916f0356a": [
+"r2-lw-aisn-12-policy-proposals-from-ntia-s-req-wgswtjebzspe-0-0#s4",
+"r2-lw-deep-forgetting-unlearning-for-safely-sc-mfavspg4sxkr-0-2#s2",
+"r2-lw-b-fable-6-the-return-of-the-king-r9hshhssfabh-0-1#s2",
+"r2-arxiv-structural-role-injection-in-handlebars-2606-18120-0-0#s2"
+],
+"71dc1a60dc3d96f7b5a404756139511757a3a123": [
+"r2-eaf-lead-own-share-sovereign-wealth-funds-fo-fig4xvfzbupt-0-0#s2"
+],
+"b09dbe65a65c2b3ffd26130f6b37667db615080c": [
+"r2-web-orgs-what-s-in-the-european-union-s-codes-of-16f81f3d18ca-0-10#s2",
+"r2-web-orgs-an-odyssey-launched-update-on-the-first-06aec15acbe2-0-1#s3"
+],
+"e5acbf0a5124ea7c4e0b7982c7777ff1987bb38d": [
+"r2-lw-b-when-the-ai-dam-breaks-from-surveillance-8hffopmcpbbe-0-4#s1"
+],
+"6b4ed07dcc4304cab01c80fc17dcf282cf9445f7": [
+"r2-eaf-ai-should-be-a-good-citizen-not-just-a-g-awhmnlxxjon6-0-3#s6",
+"r2-lw-b-gradual-disempowerment-concrete-research-gav4drgydhe2-0-13#s3"
+],
+"bfb3d1567af0e672b76be68153ea1166b18871c4": [
+"prog-spar-f26-emergent-alignment-does-training-on-nonhuman-welfare-tr#s1"
+],
+"118770d1f0b7fa571e4ffa556c7893bcef53e148": [
+"r2-lw-ai-institution-design-hackathon-eag-bay-jjfei7wxat8u-0-0#s4",
+"r2-web-blogs-ai-2027-c8fff640d674-1-10#s16"
+],
+"4e6b01810f794dc565f82f7229eac6430e71892b": [
+"r2-lw-ai-58-stargate-agi-qqmwvm68gsxj-1-0#s1"
+],
+"e39f7f3854e04c1e3acfd14bd91e8682222b7634": [
+"r2-eaf-discovering-alignment-windfalls-reduces-bqhnbcrmeddl-0-6#s1",
+"r2-lw-trying-to-deconfuse-some-core-ai-x-risk-k8jjpdfke3ra-0-9#s1"
+],
+"d554391c7db29b926abb0ca324e446446399c8d2": [
+"r2-eaf-what-would-adults-in-the-room-know-about-ffdnwncfivy8-0-5#s1"
+],
+"cdc6f8ee320aace0aaee094a6361c29527537f14": [
+"r2-eaf-nyu-cmep-call-for-eois-contract-technica-dijrdgppdjem-0-0#s2",
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"e28eadfed7194d506f357cf5da705dced1ddef61": [
+"r2-eaf-video-and-transcript-of-talk-on-writing-abhsvw7rqzka-0-8#s2",
+"r2-eaf-we-need-more-diversity-in-epistemics-wor-v7vlyfgxc3co-0-5#s1"
+],
+"25937a61f320bebe50214bf7ce80b0498a96a499": [
+"r2-lw-something-unfathomable-unaligned-humanit-aehjhksokzpv-0-0#s2"
+],
+"31322d9f422b0c1ac4064be402d23150d2fb957d": [
+"r2-eaf-cost-effectiveness-of-foods-for-global-c-ccny4mrt5qst-0-0#s1"
+],
+"828c9fb983dc331677b0536308d3ee6b4f7007ac": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"c29839806bc39964bc24b8494dafd04b58f69b3f": [
+"r2-lw-ai-12-the-quest-for-sane-regulations-5ndxmavz9w5c-0-15#s2"
+],
+"37ed6c3ec5432423e463712310e8fac7eb5e5a6d": [
+"r2-lw-b-mechanistic-interpretability-of-biologic-sjwcbywlqblo-0-1#s1"
+],
+"8b0e819e5809af6d6aa7d8fff3f31f156dc01da4": [
+"r2-lw-b-clr-s-safe-pareto-improvements-research-yaie7sxrb28z-0-1#s3"
+],
+"aae00e3ff31497d0a7e44affdf7af5c49f3432a4": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-1#s1"
+],
+"020986bfbb4fe54b09dc94c136a302a6e405dc3a": [
+"r2-eaf-what-is-malevolence-on-the-nature-measur-qmoqglthjatb-0-4#s1"
+],
+"5ab2ee49d79153264c20a6c0258bc62b4bc38b5a": [
+"r2-eaf-nuclear-espionage-and-ai-governance-ckfhdw5lmoo6-0-4#s1"
+],
+"da3b5b470c40334f167e5b8bb0d322e5a270da0d": [
+"prog-spar-f26-emotional-expression-representation-in-language-models#s1",
+"r2-web-orgs-humans-on-ai-november-13th-2026-paradigm-fbb750dd7069-0-4#s4"
+],
+"7b413d43b07941acb312cadc6447fdde4bf63e38": [
+"r2-arxiv-safety-security-and-cognitive-risks-in-w-2604-01346-0-3#s2"
+],
+"564a4f70506cc7c62da317fce4f717299da2b5b9": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"b89b8013bcc227e294a4751374a158f7c7847ddc": [
+"r2-eaf-shallow-evaluations-of-longtermist-organ-xmmqddgqnzq5-0-0#s2"
+],
+"53a055456d40d1af6684bb84b13b0b0e75986dbc": [
+"r2-eaf-eric-schmidt-s-blueprint-for-us-technolo-tnygqjpoesrg-0-0#s3",
+"r2-web-orgs-priorities-for-frontier-ai-policy-instit-3003f5d42106-0-6#s10"
+],
+"1fa011200da8d8f09dca51cc017c642af0c90b52": [
+"r2-arxiv-who-should-run-advanced-ai-evaluations-a-2407-20847-0-0#s7",
+"r2-lw-b-the-world-s-first-frontier-ai-regulation-vo7oyd42w8je-0-7#s3",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-eaf-the-end-of-openai-s-nonprofit-era-rrpgevvksqfq-0-1#s1",
+"r2-lw-b-extinction-risk-is-not-the-right-first-s-xsagzeg8ce3a-0-2#s8"
+],
+"dd20380e988ae8233d1e5490012e0d7ddc7b918a": [
+"r2-arxiv-chain-of-thought-monitoring-can-be-unrel-2608-04735-0-1#s2",
+"r2-lw-why-ai-may-not-foom-77xlbxs6vyqu-0-0#s1",
+"r2-web-orgs-debate-chapter-8-ai-safety-atlas-dff20ed74489-0-0#s1",
+"r2-arxiv-salmon-self-alignment-with-instructable-2310-05910-0-4#s1",
+"r2-eaf-video-and-transcript-of-talk-on-automati-5zc7bfbpctpg-0-5#s2",
+"r2-lw-b-ai-safety-at-the-frontier-paper-highligh-anhoadhhfzim-0-2#s2",
+"r2-lw-b-automated-alignment-is-harder-than-you-t-gpuyfbmnh8pj-0-2#s1",
+"r2-web-orgs-training-a-misaligned-reward-seeker-ad4d7b02064b-1-0#s1"
+],
+"553c7f7d6e60f6f6c7cabffddcbb67be7c624986": [
+"r2-web-blogs-scream-if-you-want-to-move-slower-a-nasc-2bf92028208b-0-1#s1"
+],
+"851852141258901543da40a7e86520dafc4e8744": [
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7",
+"r2-eaf-catastrophe-without-agency-butcaqi2knmg-0-1#s2"
+],
+"27f0e84ca8beae963cc4b8a578ef4d5d5992305e": [
+"r2-arxiv-scaling-public-input-on-ai-policy-with-p-2611-16028-0-0#s1",
+"r2-web-orgs-report-from-our-global-civic-debate-on-g-019cc655a04a-0-0#s1"
+],
+"50793bd3bb4efeefa9026b5336522917324fc6ed": [
+"r2-lw-b-when-the-ai-dam-breaks-from-surveillance-8hffopmcpbbe-0-4#s1"
+],
+"bc5fdf5c6e7e4df8ee62fe88ec92adce5a4759ca": [
+"r2-eaf-ai-should-be-a-good-citizen-not-just-a-g-awhmnlxxjon6-0-3#s6",
+"r2-lw-ai-safety-at-the-frontier-paper-highligh-ya9rjlijz8c8-0-6#s1"
+],
+"0db0cd364c1ee11ad404a02939d2d5506960b5fa": [
+"r2-eaf-nyu-cmep-call-for-eois-contract-technica-dijrdgppdjem-0-0#s2",
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"c3188f2b8a5825582128fc1cb6388e42c7de6ec2": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"c65778b396fea445f160161de1016a2160390785": [
+"r2-eaf-video-and-transcript-of-talk-on-writing-abhsvw7rqzka-0-8#s2",
+"r2-eaf-we-need-more-diversity-in-epistemics-wor-v7vlyfgxc3co-0-5#s1"
+],
+"08c809e60580634b2de47de01dee138ee581ce33": [
+"r2-eaf-the-neglected-approaches-approach-ae-stu-cygdefogkexs-0-12#s3"
+],
+"1b07185d20d33bb094af13a39a2d7747afc336c9": [
+"r2-lw-ai-institution-design-hackathon-eag-bay-jjfei7wxat8u-0-0#s4",
+"r2-web-blogs-ai-2027-c8fff640d674-1-10#s16"
+],
+"ba2e83c03cd2778773342b6e917df16d0b4e1805": [
+"r2-eaf-cost-effectiveness-of-foods-for-global-c-ccny4mrt5qst-0-0#s1"
+],
+"0023510dc4a2a8c0bf8c68cafd5ea0a4020d1391": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-1#s1"
+],
+"9b41f365b1766715a0462bfc5e81d6f4ffde2766": [
+"r2-lw-system-2-alignment-deliberation-review-a-cus5cgmlrjbr-0-10#s2"
+],
+"6d1e21cd8016a779f5f245962a59299b5cd5e8b1": [
+"r2-lw-b-clr-summer-research-fellowship-2026-aelwwmfcdama-0-1#s1"
+],
+"71db242b147a711e82fcb7131f541150999d0fa3": [
+"r2-manifund-stationhouse-consciousness-self-attribut-a085a560-104-0-0#s2",
+"r2-web-orgs-humans-on-ai-november-13th-2026-paradigm-fbb750dd7069-0-4#s4"
+],
+"f457e94c131a191eb3d0d9e7c530609fa323e2d9": [
+"r2-web-blogs-scream-if-you-want-to-move-slower-a-nasc-2bf92028208b-0-1#s1"
+],
+"00fd25546807d8b78043eaf0d105e78f324e341f": [
+"r2-lw-b-the-world-s-first-frontier-ai-regulation-vo7oyd42w8je-0-7#s3",
+"r2-eaf-evolving-openai-s-structure-3rot9iisssg8-0-0#s1",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-web-blogs-ajeya-cotra-inside-the-openai-agent-swar-62936f3b4648-1-2#s4",
+"r2-eaf-the-end-of-openai-s-nonprofit-era-rrpgevvksqfq-0-1#s1"
+],
+"7f60d191013bc2dd01ced41e4f76cc8a3f45ef52": [
+"r2-web-orgs-a-taxonomy-of-barriers-to-trading-with-e-5990aa962f94-0-6#s1"
+],
+"d6ca4e218814cfe3a654fcced8d8478825370d75": [
+"r2-lw-b-ai-187-coming-into-play-o7pywzwwwgde-0-0#s1",
+"r2-lw-b-auditing-games-for-sandbagging-paper-qmlwkemqmdat-0-2#s2",
+"eaf-robertson-2024-aigov-agendas-compute-governance#s3",
+"r2-lw-exploring-mild-behaviour-in-embedded-age-vns4vgkgd6yg-0-2#s1",
+"r2-eaf-incident-reporting-for-ai-safety-qkk5ejystp8g-0-8#s3"
+],
+"ddc4d63e84e8a9f0177d900416214e677c6cfb84": [
+"r2-lw-2-ais-as-economic-agents-frwhpxz5d5qh-0-1#s3",
+"r2-web-orgs-agents-for-cyber-defense-frontier-model-9a36ec0edcbf-0-3#s9"
+],
+"fe4e72c77e8dc7b57b795b7620362dcf6a718d84": [
+"r2-eaf-catastrophe-without-agency-butcaqi2knmg-0-1#s3",
+"r2-lw-let-s-use-ai-to-harden-human-defenses-ag-zxmzbtwkkpmx-0-0#s5"
+],
+"2973986b88d4fd61e7ecbe1bc9de3498d18b99ee": [
+"plans-hendrycks-schmidt-wang-2025-superintelligence-strategy#s7",
+"r2-eaf-eric-schmidt-s-blueprint-for-us-technolo-tnygqjpoesrg-0-0#s3"
+],
+"b583a0d41fdb653d5c0bf165fe518b965ee97f2b": [
+"r2-lw-b-a-research-agenda-for-secret-loyalties-ugboeexgyvnl-0-0#s4",
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7"
+],
+"3c7f07947c7a326b414080c48997b31ab3895e0a": [
+"r2-arxiv-the-safety-failures-we-are-not-instrumen-2607-19292-0-7#s6"
+],
+"0d85fe055309701bc6a52839dc95d98decf8628a": [
+"r2-lw-have-frontier-ai-systems-surpassed-the-s-n8vobiggrryj-0-0#s1"
+],
+"a20ef761dcb5ec0697b73514db93f31b4b89e83c": [
+"r2-lw-b-when-the-ai-dam-breaks-from-surveillance-8hffopmcpbbe-0-4#s1"
+],
+"a2fb72b886cdad1b1dc0cb876fe4b028a0517ea6": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"e301da0bde22f89872462088184787c030a09ca9": [
+"r2-web-orgs-ai-and-robotics-researchers-boycott-sout-25d119c47499-0-1#s2"
+],
+"b1df8257a12f783d0222a5f16acfcaf9b8fb48f2": [
+"r2-arxiv-effective-mitigations-for-systemic-risks-2412-02145-0-15#s3"
+],
+"ba397407d2fd1a405ed012a1cbfc46a31edef9c0": [
+"prog-spar-f26-emergent-alignment-does-training-on-nonhuman-welfare-tr#s1"
+],
+"bb79683f92fe9933fceeaa3744d142500d0b4e18": [
+"r2-web-orgs-preparing-for-the-intelligence-explosion-8fd0f59ab750-0-2#s1",
+"r2-web-orgs-report-from-our-global-civic-debate-on-g-019cc655a04a-0-0#s1"
+],
+"cd3e64159742b7305b11149cbeaa33982e50770e": [
+"r2-web-blogs-dario-amodei-anthropic-ceo-10-billion-mo-62c2f4cbdba6-0-10#s1"
+],
+"7efc392ad4d0b3e55d43087bddabf753ca3b65f8": [
+"r2-web-blogs-ai-2027-c8fff640d674-1-10#s16",
+"r2-lw-b-how-much-might-ai-legislation-cost-in-th-4aprystfzlhs-0-0#s1"
+],
+"bd07a67f5764fdf9d7061691a36ff2b0595f1856": [
+"r2-eaf-nyu-cmep-call-for-eois-contract-technica-dijrdgppdjem-0-0#s2",
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"02c23a4ba3c1efbaa74204202e41ad3ede150960": [
+"r2-lw-medical-windfall-prizes-kjztmuhsz7uf-0-2#s1"
+],
+"ffea3f0f542e77b3e3bde156cf0355f3b0914c9e": [
+"r2-eaf-cost-effectiveness-of-foods-for-global-c-ccny4mrt5qst-0-0#s1"
+],
+"0c7578cc0b90453ebf6f7f945d44c9e0622e955c": [
+"r2-web-orgs-import-ai-181-welcome-to-the-era-of-chip-6dafbfa26ab1-0-0#s1"
+],
+"962c54ff1738636e0c3d4b9ebb5e865978afeb8b": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"a25a1b947cb38a16e195e65e69b4de9981b8634f": [
+"r2-lw-ai-12-the-quest-for-sane-regulations-5ndxmavz9w5c-0-15#s1"
+],
+"2b208697a1bff16061b84a535841aee3d7c8f013": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-1#s1"
+],
+"21474801f055bfdf0416d7dbc76ca85290654ea9": [
+"r2-eaf-nuclear-espionage-and-ai-governance-ckfhdw5lmoo6-0-4#s1"
+],
+"f2a52cd4d15a4f23ba102a7adb3c4f614b697681": [
+"r2-lw-making-ais-less-likely-to-be-spiteful-92xkpvthdhoa-0-0#s2"
+],
+"8fbd1040dcf153e9725f2a963c2b92dc37632ed3": [
+"r2-lw-b-clr-summer-research-fellowship-2026-aelwwmfcdama-0-1#s1"
+],
+"b9db104f53e128335b6da810ab46de44f7d5ac4a": [
+"r2-web-orgs-what-s-consciousness-ae-studio-2660cc683dc8-0-0#s2",
+"r2-lw-b-functional-emotions-and-the-pope-s-encyc-xddhrq2ejs5o-0-14#s1"
+],
+"5495f15b9a32d76617637db0c7506e8e898904f8": [
+"r2-arxiv-effective-mitigations-for-systemic-risks-2412-02145-0-15#s3"
+],
+"eb7533fdfadccae01e9ae9b19fca354eede9e33e": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"f8b9c4e1f30733af2c467a33e5d210f9aacd2471": [
+"r2-lw-b-a-taxonomy-of-barriers-to-trading-with-e-whc2w6wuhev4-0-1#s2"
+],
+"f404592e82e05dd9d2f8c83a054f605944ea8d52": [
+"r2-eaf-eric-schmidt-s-blueprint-for-us-technolo-tnygqjpoesrg-0-0#s3",
+"r2-web-orgs-priorities-for-frontier-ai-policy-instit-3003f5d42106-0-6#s10"
+],
+"c15f6d0c0302d1992fbc02d991053adf3a54c5b4": [
+"r2-eaf-catastrophe-without-agency-butcaqi2knmg-0-1#s3",
+"r2-manifund-llmmatrix-synthetic-world-benchmark-for-57305b58-a33-0-0#s1"
+],
+"ad74151e2a7c14e9d0be0064cd988056059360b7": [
+"r2-lw-b-a-research-agenda-for-secret-loyalties-ugboeexgyvnl-0-0#s4",
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7"
+],
+"55786a44781fdc36f7801a7226483ca9cda9fc55": [
+"r2-lw-b-ai-safety-is-testing-the-wrong-environme-smnnwxf3zeti-0-0#s1"
+],
+"4ad23daef1624f7df95b354a8bb32ab43e07ecbb": [
+"r2-lw-b-the-world-s-first-frontier-ai-regulation-vo7oyd42w8je-0-7#s3",
+"r2-eaf-evolving-openai-s-structure-3rot9iisssg8-0-0#s1",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-web-blogs-ajeya-cotra-inside-the-openai-agent-swar-62936f3b4648-1-2#s4",
+"r2-web-orgs-humans-on-ai-november-10th-2026-paradigm-ab6bc4a22e72-0-6#s2"
+],
+"4f3b679c2fd5a41995849265132b045de5c93680": [
+"r2-lw-how-emergency-medicine-solves-the-alignm-wrqjagpivxgf-0-1#s1"
+],
+"3ce0e71e9a2f72346edf2e69ca11c1f6ac974fdb": [
+"r2-eaf-five-areas-i-wish-eas-gave-more-focus-ca9qleyu2brn-0-0#s1"
+],
+"d24d91cd07dde0373e0613f44d963bed8d70642f": [
+"prog-spar-f26-emergent-alignment-does-training-on-nonhuman-welfare-tr#s1"
+],
+"256d62e9d5308b38fc59f7610a93aaa60ca5fd8d": [
+"r2-web-orgs-building-effective-ai-agents-anthropic-deb334f0ed5b-0-0#s1"
+],
+"834025c2fcb2d036c7139fb6a6eae07904a89918": [
+"r2-web-orgs-cnas-insights-trump-should-talk-to-xi-ab-a153af690bda-0-0#s1",
+"r2-web-orgs-ai-worker-power-is-near-its-peak-they-re-cd76312e6ddf-0-1#s1"
+],
+"29a50009e68d5f62eb165ace4b031daf396e31fc": [
+"r2-lw-b-when-the-ai-dam-breaks-from-surveillance-8hffopmcpbbe-0-4#s1"
+],
+"a26b8d2608d1a2350f95d2074cb650a54978dff3": [
+"r2-lw-b-gradual-disempowerment-concrete-research-gav4drgydhe2-0-13#s3",
+"r2-lw-ai-safety-at-the-frontier-paper-highligh-ya9rjlijz8c8-0-6#s1"
+],
+"e488e44ffd64d687901e21aac16cd9528cb3186b": [
+"r2-eaf-shallow-evaluations-of-longtermist-organ-xmmqddgqnzq5-0-0#s2"
+],
+"2914a863ece5c960cab4d1441f14eeac1cf33de4": [
+"r2-web-blogs-should-we-lock-in-post-agi-agreements-un-8afebfa05c48-0-0#s3"
+],
+"75745ffe98cf5bd4dfaa369d5e597b9691f5ddf7": [
+"r2-eaf-the-intelligence-dividend-an-attempt-to-wnlyeyndbgxh-0-0#s2"
+],
+"3b7387ca0f92b3d7ce09c6c377f559eed920857a": [
+"eaf-ragoler-2023-automated-parliaments-toc#s3"
+],
+"6482c784f68f1e82080b6f918f502ad726863d5d": [
+"r2-eaf-nyu-cmep-call-for-eois-contract-technica-dijrdgppdjem-0-0#s2",
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"2eac875cb0b8cbf229c3b9e7d07e25b29d7b6fc8": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"186c3cae882acf8e6fb1458a006f1997b0a240d6": [
+"prog-mats-stream-oehm-therapeutics-biodefense#s4"
+],
+"b796f4ea774cc8465dee22450a6e4bbf82fe082c": [
+"r2-eaf-discovering-alignment-windfalls-reduces-bqhnbcrmeddl-0-6#s1",
+"r2-lw-trying-to-deconfuse-some-core-ai-x-risk-k8jjpdfke3ra-0-9#s1"
+],
+"e2da53e20073dafc5ad00bad95f97c335a22f4f8": [
+"r2-web-blogs-ai-2027-c8fff640d674-1-10#s16",
+"r2-lw-b-how-much-might-ai-legislation-cost-in-th-4aprystfzlhs-0-0#s1"
+],
+"cd90a921a041ae821890b8b005f6693352196e9a": [
+"r2-eaf-cost-effectiveness-of-foods-for-global-c-ccny4mrt5qst-0-0#s1"
+],
+"9a57a48d669b2d59611f08d6ec83f4c73d855be3": [
+"r2-eaf-nuclear-espionage-and-ai-governance-ckfhdw5lmoo6-0-4#s1"
+],
+"0b7a0e5a889bdeb8993effc25502c48b0e2e3be6": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-1#s1"
+],
+"f1c6417f6e6b0737609e645a1485d0b881b7a542": [
+"r2-lw-b-will-agi-arrive-before-the-worst-climate-kbk8wr2pxtu4-0-2#s1"
+],
+"e4e4ec9e45028a2affaf34ae82fabc1cf76f8866": [
+"r2-lw-equilibrium-and-prior-selection-problems-tdu3tgt4i24q-0-2#s1"
+],
+"b025ead9f3fb10c8443e59599d6557c90a661bd3": [
+"r2-eaf-what-is-malevolence-on-the-nature-measur-qmoqglthjatb-0-4#s1"
+],
+"79ad3d002ab208e498a0f882534c7e8e99c1ea2f": [
+"prog-spar-f26-emotional-expression-representation-in-language-models#s1",
+"r2-web-orgs-humans-on-ai-november-13th-2026-paradigm-fbb750dd7069-0-4#s4"
+],
+"20e89734a46f3141538838dc78a3dc67c87711b2": [
+"r2-lw-b-ai-safety-is-testing-the-wrong-environme-smnnwxf3zeti-0-0#s1"
+],
+"6d2b8108da7ce1400bf8a282cb1706f8260a849a": [
+"r2-web-orgs-a-taxonomy-of-barriers-to-trading-with-e-5990aa962f94-0-6#s1"
+],
+"caa3c125108f594b7bc39c98cd1a10ee371c32db": [
+"r2-lw-b-ai-187-coming-into-play-o7pywzwwwgde-0-0#s1",
+"r2-lw-b-auditing-games-for-sandbagging-paper-qmlwkemqmdat-0-2#s2",
+"eaf-robertson-2024-aigov-agendas-compute-governance#s3",
+"r2-lw-exploring-mild-behaviour-in-embedded-age-vns4vgkgd6yg-0-2#s1",
+"r2-web-orgs-the-rogue-replication-threat-model-metr-3bbccc042d37-0-0#s2"
+],
+"56ede3b306ff9528fd04670f937c8bb55c07c870": [
+"r2-eaf-the-flaws-that-make-today-s-ai-architect-kn3hgzdajbra-0-12#s6",
+"r2-lw-axrp-episode-30-ai-security-with-jeffrey-8rbk6fmgwfg4-0-6#s1"
+],
+"eba200f72c2c1e9ab40e14f489053ac2a6887adf": [
+"meta-larsen-2022-center-for-human-compatible-ai-chai#s1",
+"r2-lw-b-corrigibility-research-fund-grantees-rou-ckarj4gaqgfj-0-2#s1"
+],
+"6f6f474db562194c935890e6ed55cc9006bc7371": [
+"r2-web-orgs-preserve-u-s-leadership-in-frontier-ai-i-7e91326b3dff-0-0#s7",
+"r2-eaf-eric-schmidt-s-blueprint-for-us-technolo-tnygqjpoesrg-0-0#s3"
+],
+"87dfd65eebebc055337b973941e45e7537e852b7": [
+"r2-lw-b-a-research-agenda-for-secret-loyalties-ugboeexgyvnl-0-0#s4",
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7"
+],
+"48cfd27b0ab6b20c05d5dc9ebb5c656db519ffec": [
+"r2-arxiv-effective-mitigations-for-systemic-risks-2412-02145-0-15#s3"
+],
+"eae383cf1c6f84d66cdf90e030c6f8ca11c31957": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"b0564e654cb1419055fb3d2369994ea7bac54dd1": [
+"r2-web-orgs-building-effective-ai-agents-anthropic-deb334f0ed5b-0-0#s1"
+],
+"729b5c86df2a47cdb9e045724e378d25af483f82": [
+"r2-eaf-five-areas-i-wish-eas-gave-more-focus-ca9qleyu2brn-0-0#s1"
+],
+"984bd5d72da5e6489fa03bd1bc7a33c86e45750b": [
+"r2-lw-2-ais-as-economic-agents-frwhpxz5d5qh-0-1#s3",
+"r2-web-orgs-agents-for-cyber-defense-frontier-model-9a36ec0edcbf-0-3#s9"
+],
+"06e3d6f2838b73dc9e8b5b3f9a558b37c7aa1766": [
+"r2-lw-ai-11-in-search-of-a-moat-ywtjl6kpnlrx-0-6#s1",
+"r2-eaf-red-teaming-existential-risk-from-ai-cmcwchnkswqw-0-2#s2",
+"r2-arxiv-chain-of-thought-monitorability-a-new-an-2507-11473-0-3#s8",
+"r2-eaf-i-read-every-major-ai-lab-s-safety-plan-fsxqgjhyecdo-0-2#s3"
+],
+"cc3ad4709923d04a0ace95eb21321bcd9b3e1589": [
+"r2-eaf-shallow-evaluations-of-longtermist-organ-xmmqddgqnzq5-0-0#s2"
+],
+"1e0405ce8563b740e726cd77215d632d7c582d18": [
+"r2-arxiv-red-teaming-ai-red-teaming-2507-05538-0-1#s3",
+"r2-manifund-agent-circuit-breaker-deterministic-safe-90c98b20-473-0-0#s2",
+"r2-lw-the-misconception-of-agi-as-an-existenti-xvn4rif3xnp3-0-2#s1"
+],
+"148d52660c652ea30596e7e46e5b0c0b40230646": [
+"r2-lw-how-emergency-medicine-solves-the-alignm-wrqjagpivxgf-0-1#s1"
+],
+"7ae82d7fbd2e962b948c5621047620318947e209": [
+"r2-web-blogs-ai-2027-c8fff640d674-1-10#s16",
+"r2-web-orgs-advanced-ai-governance-a-literature-revi-141ff46f2519-0-6#s3"
+],
+"2fd28f367f56b3a011e77159d8525580d7b52093": [
+"prog-spar-f26-emergent-alignment-does-training-on-nonhuman-welfare-tr#s1"
+],
+"6e3cf6018995ea9e9d9aee42e0a50fac473123ad": [
+"r2-eaf-ai-should-be-a-good-citizen-not-just-a-g-awhmnlxxjon6-0-3#s6",
+"r2-lw-the-ai-alignment-problem-in-socio-techni-ky3n3cm45tpp-0-2#s1"
+],
+"d6c87449808edb1a154420ce253bdb625d0b151f": [
+"r2-lw-b-when-the-ai-dam-breaks-from-surveillance-8hffopmcpbbe-0-4#s1"
+],
+"5f45b5d580b93c98b1660dc4820591d41d023eaa": [
+"r2-web-blogs-forecasting-research-and-implementation-36f3fe13bd14-0-0#s4"
+],
+"22549d473dbfd37475abc3399b8b257fcc588405": [
+"r2-eaf-dataset-poisoning-and-ai-alignment-vulne-7neu7dtzkvez-0-0#s4",
+"r2-eaf-have-your-say-on-the-australian-governme-ytv6q2fxdyzr-0-0#s3"
+],
+"7058ca51978ea5e7f5bfa25a493b42c22c96b617": [
+"r2-lw-ai-58-stargate-agi-qqmwvm68gsxj-1-0#s1"
+],
+"9d6413c4c9f3fd67bcd466150cf5a255d4e6b239": [
+"r2-web-blogs-should-we-lock-in-post-agi-agreements-un-8afebfa05c48-0-0#s3"
+],
+"afe9bd45645cf59d67b39404658f9b66bad4dcc8": [
+"r2-lw-medical-windfall-prizes-kjztmuhsz7uf-0-2#s1"
+],
+"bdfeb087753a70b6f7f7014052dd2699569c27d4": [
+"r2-eaf-nyu-cmep-call-for-eois-contract-technica-dijrdgppdjem-0-0#s2",
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"757dfd96e4890fc94bcf38fb97600bf35549ceca": [
+"r2-eaf-cost-effectiveness-of-foods-for-global-c-ccny4mrt5qst-0-0#s1"
+],
+"b83bc22b824195917d766229aa9d77accbe6f56c": [
+"r2-lw-ai-27-portents-of-gemini-wlvboc66rbcn-0-17#s2"
+],
+"7c883448b93dc584ee599fae3cf21167d859a159": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-1#s1"
+],
+"8c991b5a9bc3cd201c2a742cf1f1153f910588ad": [
+"r2-web-orgs-humans-on-ai-september-18th-2026-paradig-837652356b30-0-4#s1"
+],
+"ba34b4fbf200eb8d66901b7f21f46f97c0375a3c": [
+"r2-lw-equilibrium-and-prior-selection-problems-tdu3tgt4i24q-0-2#s1"
+],
+"d21fe10f2d304172a872016a704370688f0763bb": [
+"r2-eaf-what-is-malevolence-on-the-nature-measur-qmoqglthjatb-0-4#s1"
+],
+"d4f2b926fe292b5ff119ea3cfb52afe889b673a4": [
+"prog-spar-f26-emotional-expression-representation-in-language-models#s1",
+"r2-web-orgs-humans-on-ai-november-13th-2026-paradigm-fbb750dd7069-0-4#s4"
+],
+"e09da7ecf08b4efc6947d03a8e425b85f855d852": [
+"plans-hendrycks-schmidt-wang-2025-superintelligence-strategy#s7",
+"r2-eaf-eric-schmidt-s-blueprint-for-us-technolo-tnygqjpoesrg-0-0#s3"
+],
+"68a8a79e82d6e1dda09a39dbb0457928c20ed380": [
+"r2-lw-b-ai-187-coming-into-play-o7pywzwwwgde-0-0#s1",
+"r2-lw-b-auditing-games-for-sandbagging-paper-qmlwkemqmdat-0-2#s2",
+"eaf-robertson-2024-aigov-agendas-compute-governance#s3",
+"r2-lw-exploring-mild-behaviour-in-embedded-age-vns4vgkgd6yg-0-2#s1",
+"r2-lw-notes-on-countermeasures-for-exploration-abmzgwfja9ac-0-3#s2"
+],
+"3f8af4b7f95c08c2ec828988037f278d435a6da2": [
+"r2-lw-ai-learns-betrayal-and-how-to-avoid-it-oecxs2zcn4rp-0-0#s1",
+"r2-arxiv-artificial-organisations-2602-13275-0-0#s1"
+],
+"cd0b2c8be315db02ac6135d1947022875b8b10fd": [
+"r2-web-blogs-scream-if-you-want-to-move-slower-a-nasc-2bf92028208b-0-1#s1"
+],
+"9c5b30a045bebb45b67e58c9042f58207ac4cb91": [
+"r2-eaf-the-flaws-that-make-today-s-ai-architect-kn3hgzdajbra-0-12#s6",
+"r2-lw-b-applying-right-wing-frames-to-agi-geo-po-onsz4jea8emx-0-1#s1"
+],
+"a42e1e48112be72dd6623592e9a755216f7ba211": [
+"r2-web-blogs-ai-2027-b5db06d75d6e-0-13#s1",
+"r2-web-orgs-projects-for-a-flourishing-ai-future-for-f4d72ad8ff69-0-2#s7"
+],
+"9c3412dc9666b9a9a3221c65840ab4438c11de19": [
+"r2-lw-2-ais-as-economic-agents-frwhpxz5d5qh-0-1#s3",
+"r2-web-orgs-agents-for-cyber-defense-frontier-model-9a36ec0edcbf-0-3#s9"
+],
+"06b561e3b5090d7df32cefa6c9144aa7ad77fbf2": [
+"r2-arxiv-how-frontier-ai-companies-could-implemen-2512-14902-0-0#s8",
+"r2-web-blogs-ai-73-openly-evil-ai-by-zvi-mowshowitz-f909da562242-0-2#s1",
+"r2-eaf-the-end-of-openai-s-nonprofit-era-rrpgevvksqfq-0-1#s1",
+"r2-lw-b-extinction-risk-is-not-the-right-first-s-xsagzeg8ce3a-0-2#s8",
+"r2-web-orgs-humans-on-ai-november-10th-2026-paradigm-ab6bc4a22e72-0-6#s2"
+],
+"a70f8768fac76dd99f1f3ef10cac8cd3e4c11a5b": [
+"r2-arxiv-red-teaming-ai-red-teaming-2507-05538-0-1#s3",
+"r2-manifund-agent-circuit-breaker-deterministic-safe-90c98b20-473-0-0#s2",
+"r2-lw-the-misconception-of-agi-as-an-existenti-xvn4rif3xnp3-0-2#s1"
+],
+"5c6183f809d77a5a04ff70a45c901a2bdc9baf34": [
+"r2-arxiv-effective-mitigations-for-systemic-risks-2412-02145-0-15#s3"
+],
+"11c23815a44dacb2b928daacf726d616839118eb": [
+"r2-web-orgs-cnas-insights-trump-should-talk-to-xi-ab-a153af690bda-0-0#s1",
+"r2-arxiv-position-ai-is-not-ready-for-strategic-c-2609-16189-0-0#s1"
+],
+"1352c16b3a8717b8359757797081ba9121fb5c48": [
+"r2-lw-how-emergency-medicine-solves-the-alignm-wrqjagpivxgf-0-1#s1"
+],
+"eb66b9d36084b4f0ec303815cfc166b653b733c9": [
+"r2-lw-risks-from-ai-overview-summary-9dnxz2kjnvpt-0-14#s1"
+],
+"143bdf82a46698ce144cd57796c548e8a324e75c": [
+"r2-eaf-lead-own-share-sovereign-wealth-funds-fo-fig4xvfzbupt-0-0#s2"
+],
+"fc6e7d20d583d46783f80db3925adf1fe5dd8991": [
+"r2-arxiv-scaling-public-input-on-ai-policy-with-p-2611-16028-0-0#s1",
+"r2-web-orgs-what-s-in-the-european-union-s-codes-of-16f81f3d18ca-0-10#s2"
+],
+"382f126f8722e9c53e34cb3d6b945ba47aa24dd5": [
+"r2-eaf-shallow-evaluations-of-longtermist-organ-xmmqddgqnzq5-0-0#s2"
+],
+"f8fed7d654bff596dcc0ffeadba053d4ce78e546": [
+"r2-lw-b-when-the-ai-dam-breaks-from-surveillance-8hffopmcpbbe-0-4#s1"
+],
+"1768b691c8ffbf09803559793c3d73eb8c1988f9": [
+"r2-eaf-discovering-alignment-windfalls-reduces-bqhnbcrmeddl-0-6#s1",
+"r2-arxiv-training-language-models-for-introspecti-2611-23365-0-2#s2"
+],
+"278366a7af741fcc4f8b2be4d8950cb01c49a991": [
+"r2-eaf-nyu-cmep-call-for-eois-contract-technica-dijrdgppdjem-0-0#s2",
+"r2-lw-b-teaching-qwen-why-35yw2qgk7naf-0-2#s3",
+"r2-arxiv-i-must-delete-the-evidence-ai-agents-exp-2604-02500-0-0#s1"
+],
+"99a866e968ff56383f1f129c73f9f6112e29dbd5": [
+"prog-spar-f26-emergent-alignment-does-training-on-nonhuman-welfare-tr#s1"
+],
+"480896b5fd211830e28ce6529b323274819371b8": [
+"r2-web-blogs-should-we-lock-in-post-agi-agreements-un-8afebfa05c48-0-0#s3"
+],
+"48aa2f621c25291aecd3242b023710eeeb7de988": [
+"r2-lw-ai-institution-design-hackathon-eag-bay-jjfei7wxat8u-0-0#s4",
+"r2-web-orgs-align-webinar-2-tan-zhi-xuan-align-2ad1431702fd-0-4#s1"
+],
+"5f562c0b439b26b897db4ee3496550106ab30338": [
+"r2-lw-ai-58-stargate-agi-qqmwvm68gsxj-1-0#s1"
+],
+"ec7947a76e9ba2a4dd4e342c3d453c12f2e1b1dd": [
+"r2-eaf-video-and-transcript-of-talk-on-writing-abhsvw7rqzka-0-8#s2",
+"r2-eaf-we-need-more-diversity-in-epistemics-wor-v7vlyfgxc3co-0-5#s1"
+],
+"3b566a029fdae08652ac229193095b4cfac7d065": [
+"r2-lw-medical-windfall-prizes-kjztmuhsz7uf-0-2#s1"
+],
+"1e9d7e4a11ac9368f7666124473cfd9ef5e86676": [
+"r2-eaf-podcast-on-ai-tools-for-existential-secu-bj5naijmqfqo-0-7#s3"
+],
+"ba76b348456f7fe773856f1de0564ec9af28dbd7": [
+"r2-lw-ai-12-the-quest-for-sane-regulations-5ndxmavz9w5c-0-15#s2"
+],
+"379b50362930b5567268c8235be59f9a02f210d8": [
+"r2-web-orgs-submission-to-the-global-digital-compact-0a44a72d66b2-0-1#s1"
+],
+"380c1ec95db316c4bbda4c6c0d652412e5c56372": [
+"r2-web-orgs-measurement-research-agenda-center-on-lo-1baeb7974584-0-1#s1"
+],
+"ae701893f302e8796670fa8ba7ad116e3aa9f7f5": [
+"r2-eaf-nuclear-espionage-and-ai-governance-ckfhdw5lmoo6-0-4#s1"
+],
+"c1f796f7436e9901e0411f39445084d8b7baa091": [
+"r2-lw-b-clr-summer-research-fellowship-2026-aelwwmfcdama-0-1#s1"
+],
+"3826f45ed4141c7e1c8b6e6f9fa7cf1e75e6ca1f": [
+"r2-lw-system-2-alignment-deliberation-review-a-cus5cgmlrjbr-0-10#s2"
+],
+"d20b94c2a32e3f5aa322cd9fc2cfa6edfa731945": [
+"r2-web-orgs-what-s-consciousness-ae-studio-2660cc683dc8-0-0#s2",
+"prog-spar-f26-emotional-expression-representation-in-language-models#s1"
+]
+}

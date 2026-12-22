@@ -1,0 +1,26 @@
+{
+ "title": "Benchmark for covert sabotage of ML research code by AI agents",
+ "summary": [
+  "The map already has this step. Two published theories of change state it, one of them as 'Researchers build a benchmark of sabotaged ML research codebases', so the benchmark takes the place of the map step 'Researchers build sabotage benchmarks using realistic AI research code'. The map files that step under testing monitors, because a benchmark like this is how researchers check whether a monitor catches an agent that quietly sabotages research code. From there the route runs through four model-made groups about validating monitors, then the hand-built steps 'Monitoring: harmful AI actions are caught', 'Caught actions are stopped before they take effect' and 'Control: untrusted AI is kept under measures it cannot subvert', and on to Loss of control and 'AI goes well'.",
+  "No step was added, because the benchmark leads straight to testing monitors. If you mean the benchmark mainly to measure how well agents can sabotage, rather than how well monitors catch them, the map has a separate step for that, 'Evaluators measure models' capability for covert research sabotage', and the work would join there instead. Open (+) 'Researchers evaluate monitors' ability to detect covert sabotage in automated R&D' to see the other work on testing sabotage monitors, and 'Monitoring: harmful AI actions are caught' to see the wider set of monitoring approaches the benchmark could test."
+ ],
+ "nodes": [
+  {"id": "u1", "label": "Researchers build a benchmark of covert sabotage in ML research code", "kind": "user", "map_id": "r2-lw-b-ai-safety-at-the-frontier-paper-highligh-pz7qk2srznid-0-1#s1", "note": "same as the map step 'Researchers build sabotage benchmarks using realistic AI research code'"},
+  {"id": "m13220", "label": "Researchers evaluate monitors' ability to detect covert sabotage in automated R&D", "kind": "map", "map_id": "r2-web-orgs-the-weekly-ten-20-26-july-2026-the-guard-82f53794d2ad-0-6#s2"},
+  {"id": "m09972", "label": "Monitoring: harmful AI actions are caught", "kind": "map", "map_id": "n5z2vl"},
+  {"id": "m071a5", "label": "Caught actions are stopped before they take effect", "kind": "map", "map_id": "x13-stop"},
+  {"id": "m34a10", "label": "Control: untrusted AI is kept under measures it cannot subvert", "kind": "map", "map_id": "n60ya0j"},
+  {"id": "md9b75", "label": "Loss of control: AI systems do not escape or overpower human control", "kind": "map", "map_id": "n5zlz2"},
+  {"id": "m88a9c", "label": "X-risk: AI does not cause an existential catastrophe for humanity", "kind": "map", "map_id": "goal-xrisk"},
+  {"id": "mbbdf8", "label": "AI goes well", "kind": "map", "map_id": "goal-good-future"}
+ ],
+ "edges": [
+  {"from": "u1", "to": "m13220"},
+  {"from": "m13220", "to": "m09972", "via": 4},
+  {"from": "m09972", "to": "m071a5"},
+  {"from": "m071a5", "to": "m34a10"},
+  {"from": "m34a10", "to": "md9b75"},
+  {"from": "md9b75", "to": "m88a9c"},
+  {"from": "m88a9c", "to": "mbbdf8"}
+ ]
+}

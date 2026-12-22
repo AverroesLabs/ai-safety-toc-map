@@ -1,0 +1,2281 @@
+{
+ "about": "The hand-built tree that placement walks each step down (pipeline/3_place.py). Each node has its label, a note on what it covers, other names authors use for it (also_called), and children; a node with only a ref is a second place for a node defined elsewhere.",
+ "tree": {
+  "id": "n1084tob",
+  "label": "AI goes well",
+  "note": "The root.",
+  "also_called": [
+   "AI goes well",
+   "the transition to advanced AI goes well",
+   "a good future with AI",
+   "AI is safe and beneficial",
+   "AI safety is achieved"
+  ],
+  "children": [
+   {
+    "id": "n237shf",
+    "label": "X-risk: AI does not cause an existential catastrophe for humanity",
+    "note": "Almost all theories of change land in this branch.",
+    "also_called": [
+     "existential risk from AI",
+     "AI x-risk",
+     "AI catastrophe",
+     "catastrophic risk from AI",
+     "humanity survives advanced AI",
+     "human extinction from AI",
+     "humanity avoids dying",
+     "existential catastrophe"
+    ],
+    "children": [
+     {
+      "id": "n5zlz2",
+      "label": "Loss of control: AI systems do not escape or overpower human control",
+      "note": "AI systems themselves cause the catastrophe: by pursuing goals against ours (misaligned, scheming or power-seeking AI). 80,000 Hours \"loss of control\"; DeepMind \"misalignment\"; \"rogue AIs\" in Hendrycks, Mazeika & Woodside 2023.",
+      "also_called": [
+       "AI takeover",
+       "AI escape",
+       "rogue AI",
+       "power-seeking AI",
+       "misaligned AI takes over",
+       "losing control of AI",
+       "AI disempowers humanity by force",
+       "AI catastrophe from misalignment",
+       "risk from power-seeking superintelligence"
+      ],
+      "children": [
+       {
+        "id": "n58rrjc",
+        "label": "Alignment: AI systems have the goals we intend",
+        "note": "Intent alignment: the AI tries to do what its developers and users intend (Christiano). Trustworthiness arguments (Clymer et al.). DeepMind's first line of defence.",
+        "also_called": [
+         "AI alignment",
+         "aligned AI",
+         "misalignment",
+         "AI has the intended goals"
+        ],
+        "children": [
+         {
+          "id": "n59t9se",
+          "label": "Misalignment is detected before deployment",
+          "note": "Interpretability, alignment evaluations, alignment stress tests (DeepMind). How we check the alignment is real.",
+          "children": [
+           {
+            "id": "n1zbvs",
+            "label": "Interpretability tools reveal warning signs in a model's internals",
+            "note": "Probes, sparse autoencoders and other mechanistic interpretability tools that pick out specific things, such as deception or a hidden capability, without understanding the whole model. Feeds detection of misalignment (original place), monitoring (reading internals as a model runs) and capability measurement.",
+            "children": [
+             {
+              "id": "n2gtah",
+              "ref": "x13-a072"
+             },
+             {
+              "id": "x13-a078",
+              "label": "Training dynamics: training checkpoints reveal when warning signs first appear in model internals",
+              "note": "The 2025 Shallow Review of technical AI safety (Learning dynamics and developmental interpretability) and the AISI Alignment Project agenda (Training Dynamics) study how model structure and behaviour emerge during training, including at phase transitions.",
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "x13-a030",
+            "label": "Model organisms: alignment safeguards withstand stress tests with deliberately misaligned models",
+            "note": "Model organisms, including deliberately backdoored models, provide known failure cases for testing whether alignment safeguards work (Open Philanthropy's 2025 technical AI safety request for proposals; the AISI Alignment Project agenda; Google DeepMind's approach to AGI safety (2025); the 2025 Singapore Consensus).",
+            "children": []
+           },
+           {
+            "id": "x13-evals",
+            "label": "Evaluations: benchmark AI behavior for alignment",
+            "note": "Eval awareness sits beneath it.",
+            "children": [
+             {
+              "id": "x13-a029",
+              "label": "Eval awareness: safety evaluations remain valid when models know they are being tested",
+              "note": "The 2025 Shallow Review of technical AI safety calls for evaluating models' situational awareness and self-awareness, while the 2026 Singapore Consensus emphasizes managing evaluation awareness so test behavior remains informative about deployment behavior.",
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "n1uhhc",
+            "label": "Models are fully interpretable",
+            "note": "Ambitious interpretability: reverse-engineering a whole model, or building models that are interpretable by design. Would let us verify and edit a model's goals directly, not just look for warning signs.",
+            "children": [
+             {
+              "id": "x13-a071",
+              "label": "Circuits: researchers can explain model computations in terms of internal circuits",
+              "note": "Mechanistic interpretability explains how internal components work together to produce model behavior (the 2025 Shallow Review of technical AI safety; the AISI Alignment Project agenda; Google DeepMind's approach to AGI safety (2025); Anwar et al. (2024); the 2025 Singapore Consensus; the 2026 Singapore Consensus).",
+              "children": [
+               {
+                "id": "x13-a068",
+                "label": "Causal abstraction: researchers can verify whether a network implements a proposed causal model",
+                "note": "The 2025 Shallow Review of technical AI safety’s “Causal Abstractions” research area tests whether interventions on a network and on a proposed high-level causal model produce corresponding effects.",
+                "children": []
+               },
+               {
+                "id": "x13-a073",
+                "label": "Toy models: principles found in toy models explain how larger models work internally",
+                "note": "Open Philanthropy's 2025 technical AI safety request for proposals names toy models for interpretability as a research area that uses simplified networks to learn general principles about model internals.",
+                "children": []
+               }
+              ]
+             },
+             {
+              "id": "x13-a067",
+              "label": "Automated interpretability: AI-generated explanations faithfully describe model internals",
+              "note": "This includes AI tools that explain other models, models trained to report on their own internals (the 2025 Shallow Review of technical AI safety), and AI-assisted work to understand model cognition (Anthropic's 2025 recommended research directions).",
+              "children": []
+             },
+             {
+              "id": "x13-a072",
+              "label": "Model diffing: researchers understand how fine-tuning changes model internals",
+              "note": "The 2025 Shallow Review of technical AI safety identifies model diffing as research that characterises what changes inside a model when it is fine-tuned.",
+              "children": []
+             },
+             {
+              "id": "x13-a074",
+              "label": "Data attribution: humans can trace model behaviours to the training data that caused them",
+              "note": "The 2025 Shallow Review of technical AI safety, the 2025 Singapore Consensus, and the 2026 Singapore Consensus identify training data attribution as research on tracing model behaviours to the training data that caused them.",
+              "children": []
+             },
+             {
+              "id": "x13-a075",
+              "label": "AI architectures make system behaviour inspectable by design",
+              "note": "Open Philanthropy's 2025 technical AI safety request for proposals highlights transparent architectures, while the 2025 Singapore Consensus highlights modular systems designed for easy monitoring.",
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "r5-x13-a049",
+            "ref": "x13-a049"
+           }
+          ]
+         },
+         {
+          "id": "x13-outer",
+          "label": "Outer alignment: AI systems are trained toward the goals we intend",
+          "note": "Getting the training objective right: model specs, reward design, training data and preference learning (Hubinger et al. 2019, Risks from Learned Optimization).",
+          "children": [
+           {
+            "id": "x13-a047",
+            "label": "Model specs: AI system specifications capture intended behaviour",
+            "note": "The 2025 Shallow Review of technical AI safety, Google DeepMind's approach to AGI safety (2025), the 2025 Singapore Consensus, and the 2026 Singapore Consensus describe defining rules and training targets, with stress-testing used to uncover loopholes in the specification.",
+            "children": [
+             {
+              "id": "n18w7b",
+              "ref": "n1gh5q"
+             }
+            ]
+           },
+           {
+            "id": "x13-a045",
+            "label": "Reward hacking: AI systems do not exploit flaws in their specified objectives",
+            "note": "The 2025 Shallow Review of technical AI safety, the AISI Alignment Project agenda, the 2025 Singapore Consensus, and the 2026 Singapore Consensus identify this aim in work on RL safety, specification error, and reward hacking.",
+            "children": [
+             {
+              "id": "r-mon-x13-a045",
+              "ref": "n5z2vl"
+             }
+            ]
+           },
+           {
+            "id": "x13-a038",
+            "label": "Alignment training data faithfully reflects intended model behaviour",
+            "note": "The 2025 Shallow Review of technical AI safety identifies synthetic data and data quality for alignment, while Google DeepMind's approach to AGI safety (2025) identifies data quality; both support training models on examples and feedback that faithfully reflect intended behaviour.",
+            "children": []
+           },
+           {
+            "id": "x13-a039",
+            "label": "Preference learning: AI assistants learn what people want through interactions with them",
+            "note": "The 2025 Shallow Review of technical AI safety’s work on assistance games and assistive agents formalises how assistants can learn human preferences through interaction without assuming those preferences are known in advance.",
+            "children": []
+           },
+           {
+            "id": "x13-a054",
+            "label": "AI systems act in accordance with their roles in human practices",
+            "note": "The 2025 Shallow Review of technical AI safety’s “Aligning to context” frames alignment around the roles AI systems occupy in real human practices rather than around explicit goals.",
+            "children": []
+           },
+           {
+            "id": "n1ws1g",
+            "label": "Scalable oversight: humans can supervise AI smarter than them",
+            "note": "Debate, amplified oversight, recursive reward modelling, weak-to-strong generalisation (DeepMind's amplified oversight; OpenAI).",
+            "children": [
+             {
+              "id": "x13-a059",
+              "label": "Debate: humans reliably judge AI outputs with help from AI oversight protocols",
+              "note": "Debate, recursive task decomposition and prover-verifier protocols help humans judge outputs they cannot reliably assess unaided (the 2025 Shallow Review of technical AI safety; Anthropic's 2025 recommended research directions; the AISI Alignment Project agenda; Google DeepMind's approach to AGI safety (2025)).",
+              "children": [
+               {
+                "id": "x13-a065",
+                "label": "Oversight protocols have formal reliability guarantees as AI capabilities scale",
+                "note": "The 2025 Shallow Review of technical AI safety and the AISI Alignment Project agenda use complexity and learning theory to establish what oversight protocols can guarantee in the limit, including when they can certify correctness versus honesty.",
+                "children": []
+               },
+               {
+                "id": "x13-a060",
+                "label": "Human oversight remains reliable when AI systems exploit systematic errors in human judgment",
+                "note": "This area addresses reward hacking of human oversight (Open Philanthropy's 2025 technical AI safety request for proposals), systematic and exploitable errors in oversight signals (Anthropic's 2025 recommended research directions), cognitive science and systematic human error (the AISI Alignment Project agenda), and human biases and human–AI complementarity (Google DeepMind's approach to AGI safety (2025)).",
+                "children": []
+               }
+              ]
+             },
+             {
+              "id": "x13-a061",
+              "label": "Reward modelling: AI judges reliably evaluate model behaviour on behalf of humans",
+              "note": "The AISI Alignment Project agenda focuses on training, red-teaming and benchmarking reward models for scalable oversight; Google DeepMind's approach to AGI safety (2025) also addresses judge safety and resource-efficient oversight.",
+              "children": []
+             },
+             {
+              "id": "x13-a064",
+              "label": "Weak-to-strong generalization: AI models learn from supervision to solve tasks their supervisors cannot",
+              "note": "The 2025 Shallow Review of technical AI safety and Anthropic's 2025 recommended research directions identify research testing whether models trained with weaker supervisors or supervision on easier tasks can succeed beyond the limits of that supervision.",
+              "children": []
+             },
+             {
+              "id": "x13-a057",
+              "label": "ELK: overseers can determine what AI models know even when the models lie",
+              "note": "The 2025 Shallow Review of technical AI safety (extracting latent knowledge and lie and deception detectors), Anthropic's 2025 recommended research directions (honesty), and the AISI Alignment Project agenda (lie detection) describe work on identifying when a model says something it believes is false or recovering what it knows independently of what it says.",
+              "children": [
+               {
+                "id": "x13-a058",
+                "label": "Consistency across AI outputs provides a supervision signal when ground truth is unavailable",
+                "note": "The AISI Alignment Project agenda identifies consistency training as an approach to unsupervised scalable oversight that uses consistency constraints on model outputs as a supervision signal where ground truth is unavailable.",
+                "children": []
+               }
+              ]
+             },
+             {
+              "id": "x13-a062",
+              "label": "Uncertainty estimates used in AI oversight match observed rates of error",
+              "note": "Google DeepMind's approach to AGI safety (2025) names uncertainty estimation as a research area that helps direct oversight to cases where judgments are least reliable.",
+              "children": []
+             },
+             {
+              "id": "n11ab7",
+              "ref": "x13-a066"
+             },
+             {
+              "id": "x13-cai",
+              "label": "Constitutional AI: models are trained to follow a written constitution through AI feedback",
+              "note": "Bai et al. 2022, Constitutional AI: Harmlessness from AI Feedback (Anthropic); Claude's constitution. A way models come to follow a written specification: the model critiques and revises its own outputs against the constitution, and AI feedback replaces most human labels (RLAIF), which also makes it a scalable oversight method. Beside Model specs, not under it: the spec says what we want, Constitutional AI is how training gets the model to follow it.",
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "r3-x13-a049",
+            "ref": "x13-a049"
+           }
+          ]
+         },
+         {
+          "id": "x13-inner",
+          "label": "Inner alignment: AI systems acquire the goals they are trained toward",
+          "note": "Whether training yields a model that pursues the intended objective rather than a proxy, and keeps it as it adapts (Hubinger et al. 2019).",
+          "children": [
+           {
+            "id": "x13-a044",
+            "label": "AI systems acquire intended goals during pretraining",
+            "note": "The 2025 Shallow Review of technical AI safety, the AISI Alignment Project agenda, Google DeepMind's approach to AGI safety (2025), Anwar et al. (2024), the 2025 Singapore Consensus, and the 2026 Singapore Consensus identify pretraining data or methods as a lever for alignment, including by curating data and countering tendencies toward misalignment.",
+            "children": [
+             {
+              "id": "x13-a036",
+              "label": "Developers know which human inductive biases also shape AI learning",
+              "note": "The 2025 Shallow Review of technical AI safety’s “Human inductive biases” area compares how humans and deep networks learn to identify parallels that can inform alignment.",
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "x13-a037",
+            "label": "AI systems stay aligned as they adapt during use",
+            "note": "The 2025 Shallow Review of technical AI safety, the AISI Alignment Project agenda, Google DeepMind's approach to AGI safety (2025), and Anwar et al. (2024) identify work on understanding or guiding how models adapt to context at inference time or continue learning after deployment.",
+            "children": []
+           },
+           {
+            "id": "x13-postrain",
+            "label": "AI systems acquire the intended goals during post-training (fine-tuning and RL)",
+            "note": "Post-training: fine-tuning, RLHF and other reinforcement learning, where alignment-faking can arise and model editing can correct.",
+            "children": [
+             {
+              "id": "x13-fake",
+              "label": "Alignment-faking: AI systems do not fake alignment during training or evaluation",
+              "note": "A model behaves well only when it believes it is being trained or watched (Greenblatt et al. 2024, Alignment faking in large language models).",
+              "children": []
+             },
+             {
+              "id": "x13-a035",
+              "label": "Model editing: targeted edits to model internals correct unwanted behaviour",
+              "note": "The 2025 Shallow Review of technical AI safety describes inference-time steering and activation engineering, while the 2025 Singapore Consensus names targeted model editing; both aim to correct specific behaviours by intervening directly on activations or weights rather than retraining the model.",
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "r1-n1uhhc",
+            "ref": "n1uhhc"
+           },
+           {
+            "id": "r4-x13-a049",
+            "ref": "x13-a049"
+           }
+          ]
+         },
+         {
+          "id": "x13-a048",
+          "label": "Brain-like AGI safety",
+          "note": "The 2025 Shallow Review of technical AI safety’s “Brainlike-AGI Safety” proposes reverse-engineering the brain’s social and moral instincts so analogous mechanisms can guide brain-like AGI toward intended goals.",
+          "children": []
+         },
+         {
+          "id": "n3wdms",
+          "label": "AI systems avoid drastic actions and do not seek power",
+          "note": "Low impact and mild optimisation (Armstrong; Taylor, quantilizers; Turner, power-seeking).",
+          "children": [
+           {
+            "id": "x13-a083",
+            "label": "Mild optimisation: AI systems stop optimising once a satisfactory result is reached",
+            "note": "The 2025 Shallow Review of technical AI safety calls this “Mild optimisation” and Google DeepMind's approach to AGI safety (2025) calls it “Limited optimization”: both aim to curb Goodharting by limiting how hard systems pursue a proxy objective.",
+            "children": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "n1e706",
+        "label": "Corrigibility: AI systems accept correction and shutdown",
+        "note": "Soares et al. 2015: the AI does not resist being corrected, modified or shut down, even when that conflicts with its goals.",
+        "also_called": [
+         "corrigibility",
+         "shutdownability",
+         "AI accepts correction",
+         "AI does not resist shutdown"
+        ],
+        "children": [
+         {
+          "id": "n17m7j",
+          "label": "AI systems have no incentive to resist shutdown",
+          "note": "The shutdown problem: utility indifference (Armstrong; Soares et al. 2015).",
+          "children": []
+         },
+         {
+          "id": "n2dxs0",
+          "label": "AI systems defer to humans when unsure what we want",
+          "note": "The off-switch game (Hadfield-Menell et al. 2017); assistance games (Russell, Human Compatible).",
+          "children": []
+         },
+         {
+          "id": "n45kmy",
+          "label": "AI systems are trained to support human oversight",
+          "note": "Corrigibility as a trained disposition, as labs pursue it now; Harms, Corrigibility as Singular Target. Evidence it matters: alignment faking (Greenblatt et al. 2024), shutdown resistance in tests (Palisade 2025).",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "n60ya0j",
+        "label": "Control: untrusted AI is kept under measures it cannot subvert",
+        "note": "AI control (Greenblatt et al. 2023): safety holds even if the model tries to subvert the measures; it makes the model safe to use without trusting it. DeepMind's second line of defence.",
+        "also_called": [
+         "AI control",
+         "control measures",
+         "controlling untrusted AI",
+         "safety despite misalignment",
+         "control protocols keep AI safe even if misaligned"
+        ],
+        "children": [
+         {
+          "id": "n1dh6e",
+          "label": "Harmful AI actions are deterred",
+          "note": "AI systems hold back from harmful actions because they cannot tell real opportunities from traps or expect to be caught: honeypots, sting operations, uncertainty about being tested (Wehner and IAPS, Honeypots for AI agent insider threats).",
+          "children": []
+         },
+         {
+          "id": "x13-a018",
+          "label": "Incident response: operators halt or reverse unsafe AI operations",
+          "note": "The 2025 Singapore Consensus identifies off-switches, override protocols, and emergency preparedness as ways to intervene, while the 2026 Singapore Consensus emphasizes incident response and resilience. TAIG, SC25, SC26 and IASR25 describe post-deployment interventions such as restricting access, patching, rolling back or shutting down systems when problems emerge.",
+          "children": []
+         },
+         {
+          "id": "x13-a021",
+          "label": "AI agents operate within human-authorized limits",
+          "note": "The 2025 Singapore Consensus calls this containment; the 2026 Singapore Consensus describes limiting agents’ autonomy and bounding their intelligence. Anwar et al. (2024) and the 2026 Singapore Consensus motivate safeguards that enforce limits on what autonomous LLM agents can do through their tools and environments. SC26’s Companion Report on Agentic Risk Management (Principles 1–10) and Atlas-gov’s Deployment Safety area describe practical safeguards for designing, deploying, and operating AI agents.",
+          "children": [
+           {
+            "id": "x13-sandbox",
+            "label": "Sandboxing and access control: AI agents act and access information only within authorized bounds",
+            "note": "",
+            "children": []
+           },
+           {
+            "id": "n119qm",
+            "label": "Models cannot copy their own weights out",
+            "note": "Self-exfiltration: a model that gets its weights out runs where no control measure applies (Greenblatt and Shlegeris). Theft by people is under misuse.",
+            "children": []
+           },
+           {
+            "id": "x13-a019",
+            "label": "AI infrastructure resists unauthorized tampering",
+            "note": "Google DeepMind's approach to AGI safety (2025)’s “Security” and “Securing model weights” cover protection against tampering as well as theft; this node captures the integrity of model weights and the infrastructure that stores and runs them.",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "x13-stop",
+          "label": "Caught actions are stopped before they take effect",
+          "note": "What a control protocol does when a monitor flags an action: block it, replace it with a trusted model's action (defer to trusted, resampling), or hold it for human audit (Greenblatt et al. 2024, AI Control). Monitoring sits beneath it, since catching alone controls nothing. Incident response, beside it, handles harm already done.",
+          "children": [
+           {
+            "id": "n5z2vl",
+            "label": "Monitoring: harmful AI actions are caught",
+            "note": "Trusted monitoring, chain-of-thought monitoring, audits of actions (Greenblatt et al.). Runtime; detection before deployment sits under alignment. and for policy (Evidence of AI danger is clear and convincing); and its flags can be a training signal that widens coverage in RL (Reward hacking). That last use is contested: training against a monitor can teach a model to hide misbehaviour rather than drop it (Baker et al. 2025, Monitoring reasoning models for misbehavior and the risks of promoting obfuscation).",
+            "children": [
+             {
+              "id": "n29o4v",
+              "label": "Black-box monitoring: AI actions and outputs are checked for harm",
+              "note": "Monitors look at what the model does and says, not at its internals: trusted monitoring by a weaker model, human audits of suspicious actions, logging of inputs and outputs (Greenblatt et al. 2023, AI Control).",
+              "children": [
+               {
+                "id": "n143gi",
+                "label": "CoT monitoring: a model's written reasoning reveals harmful intent",
+                "note": "Reading a model's chain of thought for intent to misbehave; works while the reasoning stays legible and faithful (Korbak et al. 2025, Chain of Thought Monitorability).",
+                "children": [
+                 {
+                  "id": "x13-a081",
+                  "label": "CoT faithfulness: a model's written reasoning conveys how it reaches decisions",
+                  "note": "Anthropic's 2025 recommended research directions, the 2025 Singapore Consensus, and the 2026 Singapore Consensus emphasize faithfulness or legibility as prerequisites for the monitoring use described by the 2025 Shallow Review of technical AI safety, Open Philanthropy's 2025 technical AI safety request for proposals, the AISI Alignment Project agenda, and Google DeepMind's approach to AGI safety (2025).",
+                  "children": []
+                 },
+                 {
+                  "id": "x13-cotpres",
+                  "label": "CoT monitorability preservation: reasoning remains revealing and resistant to evasion",
+                  "note": "",
+                  "children": []
+                 },
+                 {
+                  "id": "x13-a082",
+                  "label": "Steganography: models cannot use hidden messages to evade monitoring",
+                  "note": "The 2025 Shallow Review of technical AI safety, Open Philanthropy's 2025 technical AI safety request for proposals, and the AISI Alignment Project agenda identify research on detecting or preventing hidden information in model reasoning and inter-model messages.",
+                  "children": []
+                 }
+                ]
+               },
+               {
+                "id": "x13-a079",
+                "label": "Anomaly detection: unusual AI behaviour is flagged for review",
+                "note": "Anthropic's 2025 recommended research directions identifies anomaly detection as flagging unusual or out-of-distribution behavior without relying on labeled examples of failure.",
+                "children": []
+               }
+              ]
+             },
+             {
+              "id": "n3jha2",
+              "label": "White-box monitoring: a model's internals reveal harmful intent",
+              "note": "Probes and other interpretability tools run on a model's activations during use, for example deception probes (Goldowsky-Dill et al. 2025). Uses the interpretability tools below.",
+              "children": [
+               {
+                "id": "n27jkq",
+                "ref": "n1zbvs"
+               },
+               {
+                "id": "r2-n1uhhc",
+                "ref": "n1uhhc"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": "x13-infoai",
+          "label": "Safety-critical information stays out of AI systems' reach",
+          "note": "Information hazards that would help a misaligned AI: documents about safety measures kept out of training data, care in publishing results such as sandbox escapes, not posting takeover strategies.",
+          "children": []
+         },
+         {
+          "id": "x20-fv",
+          "label": "Formal verification: AI systems' safety properties are proven",
+          "note": "Provably safe and guaranteed safe AI (Dalrymple et al. 2024), verified code and verifiable reasoning.",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "n4p1ib",
+        "label": "AI systems are not capable enough to overpower or evade humans",
+        "note": "Inability arguments (Clymer et al.); capability control (Bostrom). Holds while capabilities stay below what could escape control.",
+        "also_called": [
+         "capability limits",
+         "AI is not capable enough to take over",
+         "limited AI capabilities"
+        ],
+        "children": [
+         {
+          "id": "n62cwuk",
+          "label": "The riskiest AI systems are not built",
+          "note": "The development gate: the most dangerous systems are never trained, through pausing or slowing development, limits on scale and compute, and less racing pressure. Avoid the riskiest use cases, including inside labs; international off-switch (Hendrycks).",
+          "children": [
+           {
+            "id": "n53aku9",
+            "label": "Competition does not push developers or states to accept catastrophic risk",
+            "note": "Racing (Hendrycks et al., AI race). Serves loss of control; states racing toward war is under war's coordination node.",
+            "children": []
+           },
+           {
+            "id": "n57z7sk",
+            "label": "Warning shots: incidents and warning signs are reported and acted on",
+            "note": "Response plans, incident reporting, whistleblowing (Hendrycks). Serves loss of control.",
+            "children": [
+             {
+              "id": "x13-a109",
+              "label": "Whistle-blowing: AI company insiders can raise safety concerns without retaliation",
+              "note": "80k-LoC identifies whistleblower protections as legal and company safeguards for insiders who raise safety concerns.",
+              "children": []
+             },
+             {
+              "id": "n245n5n",
+              "ref": "x13-a112"
+             },
+             {
+              "id": "r-mon-n57z7sk",
+              "ref": "n5z2vl"
+             }
+            ]
+           },
+           {
+            "id": "x13-riskmgmt",
+            "label": "Risk management requirements: frontier AI developers must manage catastrophic risk",
+            "note": "The ways frontier developers are made to manage catastrophic risk, by who sets the rule: the developer (safety frameworks), standards bodies and codes of practice, the law before harm (regulation and licensing) and the courts after harm (liability). Auditing and verification make them enforceable. Leads to both gates: not built and not deployed.",
+            "children": [
+             {
+              "id": "x13-a012",
+              "label": "Safety frameworks: frontier AI developers commit to safety measures triggered by capability thresholds",
+              "note": "CG-gov-RFP, IASR26, Atlas-gov, 80k-LoC, SC25, and GovAI identify company safety frameworks or their assessment as a research area, including whether capability thresholds reliably trigger required safeguards.",
+              "children": [
+               {
+                "id": "n3vkhv",
+                "label": "Dangerous-capability evaluations: dangerous capabilities are measured before deployment",
+                "note": "Evaluations before deployment of dangerous capabilities: autonomy, self-exfiltration, deception and sabotage (loss of control), and bioweapon and cyberattack uplift with threat modelling (misuse; DeepMind). Measuring a capability does not remove it: evaluations inform the thresholds in safety frameworks and the evidence in safety cases.",
+                "children": [
+                 {
+                  "id": "n36xq5",
+                  "ref": "n1zbvs"
+                 },
+                 {
+                  "id": "n4brwp",
+                  "ref": "x13-a029"
+                 },
+                 {
+                  "id": "x13-a000",
+                  "label": "Sandbagging: evaluations reveal dangerous capabilities that models try to hide",
+                  "note": "Capability elicitation and sandbagging detection aim to measure what models can do rather than what they happen to show under test (the 2025 Shallow Review of technical AI safety; Open Philanthropy's 2025 technical AI safety request for proposals; the AISI Alignment Project agenda; the AISI research agenda; Google DeepMind's approach to AGI safety (2025)).",
+                  "children": []
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "id": "x13-a013",
+              "label": "Standards and codes of practice: frontier AI developers follow shared standards for managing catastrophic risk",
+              "note": "IASR25, IASR26, Atlas, Atlas-gov, 80k-LoC, CG-gov-RFP, and GovAI identify risk-management practices or safety standards as ways to govern frontier AI development.",
+              "children": []
+             },
+             {
+              "id": "x13-a015",
+              "label": "Frontier AI developers comply with domestic safety law",
+              "note": "CG-gov-RFP, GovAI, Atlas-gov, 80k-careers, IAPS, and Atlas identify domestic policy design and implementation, including licensing and oversight, as ways to make safety requirements enforceable.",
+              "children": [
+               {
+                "id": "r3-x13-dom",
+                "ref": "x13-dom"
+               }
+              ]
+             },
+             {
+              "id": "r1-x13-a110",
+              "ref": "x13-a110"
+             },
+             {
+              "id": "r2-x13-a025",
+              "ref": "x13-a025"
+             }
+            ]
+           },
+           {
+            "id": "x13-slowdown",
+            "label": "AI development slowdown: frontier AI development slows",
+            "note": "",
+            "children": [
+             {
+              "id": "x13-slowreg",
+              "label": "Nations implement regulations to slow down AI development",
+              "note": "",
+              "children": []
+             },
+             {
+              "id": "x13-infocap",
+              "label": "Capability insights do not spread before safety is ready",
+              "note": "Information hazards that speed up AI progress ('exfohazards'): lab and researcher infohazard policies, insights kept quiet because they help capabilities more than safety, safety work held back as dual-use.",
+              "also_called": [
+               "exfohazards",
+               "capabilities infohazards"
+              ],
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "x13-climit",
+            "label": "Compute limits: frontier AI training compute is capped or restricted",
+            "note": "Caps on training runs or total R&D compute, compute taxes, workload restrictions and export controls. Needs tracking to be enforced.",
+            "children": [
+             {
+              "id": "x13-onchip",
+              "label": "On-chip limits: AI chips enforce limits on how they are used",
+              "note": "Hardware-enabled mechanisms that enforce rather than report: usage caps, licensing, built-in limits on networking or training. They limit compute without anyone tracking it. Split from 'Hardware-enabled mechanisms' with Chip verification, which reports and so feeds tracking.",
+              "children": []
+             },
+             {
+              "id": "x13-a009",
+              "label": "Frontier AI workloads comply with compute restrictions",
+              "note": "The 2025 Singapore Consensus and the 2026 Singapore Consensus identify chip- and cloud-based mechanisms for tracking workloads, verifying compliance, and enforcing compute restrictions.",
+              "children": []
+             },
+             {
+              "id": "r-a105-cl",
+              "ref": "x13-a105"
+             },
+             {
+              "id": "x13-ctrack",
+              "label": "Compute tracking: authorities know who uses large amounts of AI compute, and for what",
+              "note": "Chip registries, location verification, cloud know-your-customer, reporting of large training runs. Leads to compute limits (they cannot be enforced without it), and by links to verifying international agreements, oversight of compute use, cloud know-your-customer and what officials know about frontier AI.",
+              "children": [
+               {
+                "id": "x13-a011",
+                "label": "Chip verification: AI chips prove where they are and what they are used for",
+                "note": "Hardware-enabled mechanisms that report: attestation, location verification and usage logging, so authorities know where chips are and what they run. with On-chip limits, which enforce. From TAIG, Atlas-gov, SC26 and IAPS.",
+                "children": []
+               },
+               {
+                "id": "x13-compute",
+                "label": "Compute governance: governments set up rules, registries and agencies for frontier AI compute",
+                "note": "Thresholds, chip tracking, hardware-enabled mechanisms, cloud monitoring and export controls (Open Problems in Technical AI Governance; Singapore Consensus; GovAI; IAPS).",
+                "children": []
+               }
+              ]
+             },
+             {
+              "id": "x13-a016",
+              "label": "Frontier AI developers limit the scale of their systems",
+              "note": "80k-LoC identifies slowing or pausing scaling as an aim, while Atlas frames it in terms of world coordination.",
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "r2-n55d56m",
+            "ref": "n55d56m"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "n8301h",
+        "label": "Society's defences withstand and stop AI-enabled harm",
+        "note": "Defence when other lines fail: biosecurity, cyber defence, the ability to shut down harmful AI, humans who keep up (Hendrycks et al.; Buterin, d/acc). Serves misuse and loss of control.",
+        "also_called": [
+         "societal defences against AI",
+         "resilience to AI-enabled harm",
+         "defensive acceleration"
+        ],
+        "children": [
+         {
+          "id": "n122ru",
+          "label": "Harmful AI systems are detected and shut down",
+          "note": "Shutting down data centres or models, compute monitoring, emergency response; for an AI that escapes or a model being misused.",
+          "children": [
+           {
+            "id": "x13-a080",
+            "label": "Agent IDs: deployed AI agents' actions are attributable to authenticated identities",
+            "note": "SC25 (§3.2), SC26 (§4.3), the Companion (Traceable Identity and Auditability), and Atlas-gov (Deployment Safety) describe infrastructure for authenticating agents and tracing their actions.",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "n5bfcp",
+          "label": "Human augmentation: humans keep up with AI",
+          "note": "Humans stay able to understand and check AI, and to defend against attacks. Also serves disempowerment: humans who keep up stay relevant.",
+          "children": [
+           {
+            "id": "n2vrqb",
+            "label": "Human intelligence is enhanced",
+            "note": "Biological intelligence enhancement (proposed by Yudkowsky and others as an alternative path).",
+            "children": [
+             {
+              "id": "n3gafw",
+              "label": "Brain-computer interfaces let humans keep up with AI",
+              "note": "Cybernetics; Neuralink's stated rationale.",
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "n4frt1",
+            "label": "Whole brain emulation comes before advanced AI",
+            "note": "Uploads; differential technological development (Bostrom).",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "n77jarc",
+          "label": "AI-enabled attacks do not harm humans",
+          "note": "AI-enabled attacks of any kind (cyber, biological, supply-chain, physical) do not harm humans: they are prevented, or contained when they happen.",
+          "also_called": [
+           "catastrophic attacks using AI",
+           "AI-enabled attacks",
+           "attacks by people using AI"
+          ],
+          "children": [
+           {
+            "id": "x13-atkprev",
+            "label": "Attacks are prevented",
+            "note": "Stopping AI-enabled attacks before they happen: cyber, biological, supply-chain and physical.",
+            "children": [
+             {
+              "id": "x13-cybprev",
+              "label": "Cyber attacks are prevented",
+              "note": "Cyber defence, secure infrastructure, fewer exploitable vulnerabilities.",
+              "also_called": [
+               "AI-enabled cyberattacks",
+               "cyber misuse of AI",
+               "catastrophic cyber incidents"
+              ],
+              "children": [
+               {
+                "id": "x13-cyberinfra",
+                "label": "Strengthened cybersecurity infrastructure",
+                "note": "",
+                "children": []
+               },
+               {
+                "id": "x13-falsealarm",
+                "label": "AI does not raise false alarms",
+                "note": "",
+                "children": [
+                 {
+                  "id": "x13-multimodel",
+                  "label": "Multiple models catch each other's errors",
+                  "note": "",
+                  "children": []
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "id": "x13-bioprev",
+              "label": "Biological attacks are prevented",
+              "note": "Split from 'Biological attacks are prevented or contained'.",
+              "also_called": [
+               "engineered pandemics",
+               "AI-enabled bioweapons",
+               "catastrophic disease outbreaks",
+               "biorisk from AI"
+              ],
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "x13-atkcont",
+            "label": "Attacks are contained",
+            "note": "Limiting harm once an AI-enabled attack starts: detection, response, recovery.",
+            "children": [
+             {
+              "id": "x13-cybcont",
+              "label": "Cyber attacks are contained",
+              "note": "Detecting intrusions and limiting their damage.",
+              "children": []
+             },
+             {
+              "id": "x13-biocont",
+              "label": "Biological attacks are contained",
+              "note": "Split from 'Biological attacks are prevented or contained'.",
+              "children": []
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": "x13-a108",
+          "label": "Defensive acceleration: protective technologies advance faster than dangerous AI capabilities",
+          "note": "Atlas’s Defensive Acceleration, 80k-LoC’s differential technological development, SC26’s work on the offence–defence balance, and IAPS’s Differential Automation all point to advancing protective technologies ahead of dangerous capabilities.",
+          "children": []
+         },
+         {
+          "id": "x20-adapt",
+          "label": "Society adapts to advanced AI in time to limit its harms",
+          "note": "Institutions, economies and people adjust in time to the spread of advanced AI, so its harms are smaller when they come (Bernardi et al. 2024, Societal adaptation to advanced AI).",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "x20-coop",
+        "label": "Cooperative AI: AI agents cooperate and settle conflicts with each other",
+        "note": "Research and mechanisms that make AI agents with different goals cooperate rather than collude, miscoordinate or fight (Cooperative AI Foundation; Dafoe et al. 2020; Hammond et al. 2025, Multi-agent risks from advanced AI). Many interacting AI agents can slip out of control with no single misaligned system, so it sits under Loss of control; linked from war and from agential s-risks.",
+        "children": [
+         {
+          "id": "r-x20-coop-rules",
+          "ref": "x13-a088"
+         },
+         {
+          "id": "r-x20-coop-barg",
+          "ref": "n313q7e"
+         }
+        ]
+       },
+       {
+        "id": "n1165ph",
+        "label": "AI systems gain more from cooperating than from resisting",
+        "note": "Bostrom's incentive methods. A small section.",
+        "children": [
+         {
+          "id": "n9v5q2",
+          "label": "Humanity makes credible deals with AI systems",
+          "note": "Paying or promising AI systems for cooperating and reporting misalignment (Greenblatt; Finnveden, deals with early schemers).",
+          "children": []
+         },
+         {
+          "id": "n10861z",
+          "label": "AI systems have rights that give them a stake in peace",
+          "note": "AI rights for human safety (Salib and Goldstein).",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "r1-x13-notdeploy",
+        "ref": "x13-notdeploy"
+       }
+      ]
+     },
+     {
+      "id": "n10fj8c",
+      "label": "Misuse: people do not use AI to cause mass harm",
+      "note": "Deliberate mass harm: biological, chemical, nuclear or cyber attacks. 80,000 Hours \"catastrophic misuse\"; DeepMind \"misuse\"; Hendrycks, Mazeika & Woodside 2023 \"malicious use\".",
+      "also_called": [
+       "AI misuse",
+       "malicious use of AI",
+       "catastrophic misuse",
+       "bioweapons from AI",
+       "AI-enabled attacks by people",
+       "terrorists using AI"
+      ],
+      "children": [
+       {
+        "id": "n70oyo7",
+        "label": "Attackers cannot get models with dangerous capabilities",
+        "note": "Access: stolen weights, openly released models, unvetted API access.",
+        "children": [
+         {
+          "id": "n54equ2",
+          "label": "Model weights and algorithmic secrets are kept secure",
+          "note": "Theft by attackers, rival states or insiders (DeepMind; Hendrycks). A model copying itself out is under loss of control (control).",
+          "children": []
+         },
+         {
+          "id": "n68ui0s",
+          "label": "Models with dangerous capabilities are not released openly",
+          "note": "Open-weight release decisions.",
+          "children": []
+         },
+         {
+          "id": "n69kij3",
+          "label": "Access to dangerous capabilities is limited to vetted users",
+          "note": "Know-your-customer, structured access (DeepMind access restrictions).",
+          "children": [
+           {
+            "id": "n6fgt3",
+            "ref": "x13-a095"
+           }
+          ]
+         },
+         {
+          "id": "x13-a086",
+          "label": "Distillation: dangerous capabilities do not transfer to other models through distillation",
+          "note": "The 2025 Singapore Consensus names this outcome “Resistance to harmful distillation”: dangerous capabilities in a source model do not carry over to models trained by distillation.",
+          "children": []
+         },
+         {
+          "id": "r-x13-climit-n70oyo7",
+          "ref": "x13-climit"
+         },
+         {
+          "id": "x13-notdeploy",
+          "label": "The riskiest AI systems are not deployed",
+          "note": "The deployment gate: developers hold back or withdraw the most dangerous systems (release decisions, safety cases, recalls after incidents). Beside 'not released openly' and 'access limited to vetted users'. Split from 'The riskiest AI systems are not built or deployed'; not under Loss of control, since control can be lost from undeployed models.",
+          "children": [
+           {
+            "id": "r-n53aku9-nd",
+            "ref": "n53aku9"
+           },
+           {
+            "id": "r-n55d56m-nd",
+            "ref": "n55d56m"
+           },
+           {
+            "id": "r-n57z7sk-nd",
+            "ref": "n57z7sk"
+           },
+           {
+            "id": "x13-a010",
+            "label": "Deployment decisions account for risks across the whole AI system",
+            "note": "SC25 §1.4 and SC26 §1.2 describe system safety assessment as examining the whole socio-technical system, including whether developer processes catch and address safety problems.",
+            "children": [
+             {
+              "id": "r3-x13-a012",
+              "ref": "x13-a012"
+             },
+             {
+              "id": "x13-scase",
+              "label": "Safety cases: developers show a model is safe enough before deploying it",
+              "note": "A developer's argued case, checked by others, that a model is safe enough to deploy, for any risk: misuse, loss of control, accidents (Clymer et al. 2024). The misuse case sits beneath it.",
+              "children": [
+               {
+                "id": "n7lthx",
+                "label": "Models are released only when shown not to help attackers",
+                "note": "The misuse case of a safety case: a developer's argued case, checked by others, that safeguards against attackers hold (Anthropic's ASL-3 safety case).",
+                "children": [
+                 {
+                  "id": "r0-n3vkhv",
+                  "ref": "n3vkhv"
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "id": "r4-x13-riskmgmt",
+            "ref": "x13-riskmgmt"
+           },
+           {
+            "id": "r1-n59t9se",
+            "ref": "n59t9se"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "n753w3l",
+        "label": "Models do not help attackers",
+        "note": "The model's help: what it will and can do.",
+        "children": [
+         {
+          "id": "n725j1m",
+          "label": "Models refuse or lack dangerous capabilities",
+          "note": "Safety training, capability suppression, unlearning (DeepMind).",
+          "also_called": [
+           "models do not give dangerous uplift",
+           "misuse safeguards on models",
+           "models cannot be used for catastrophic harm"
+          ],
+          "children": [
+           {
+            "id": "x20-adv",
+            "label": "Adversarial robustness: AI systems withstand inputs crafted to make them fail",
+            "note": "Adversarial examples and attacks, robustness evaluations and certified defences: models withstand inputs crafted to make them fail. Under Misuse because the threat is an attacker; Jailbreaks (beneath)",
+            "children": [
+             {
+              "id": "n1b2ey",
+              "label": "Jailbreaks: safeguards hold up against attempts to bypass them",
+              "note": "Adversarial robustness: refusals and safeguard classifiers that attackers cannot get around (e.g. Anthropic's constitutional classifiers). Overlaps alignment in technique, not in goal: a model aligned to its user's intentions would help an attacker.",
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "x13-a085",
+            "label": "Unlearning: models lack hazardous capabilities that cannot readily be restored",
+            "note": "The 2025 Shallow Review of technical AI safety, Open Philanthropy's 2025 technical AI safety request for proposals, Anthropic's 2025 recommended research directions, Google DeepMind's approach to AGI safety (2025), the 2025 Singapore Consensus, and the 2026 Singapore Consensus describe removing or suppressing hazardous knowledge and capabilities so they cannot easily be recovered.",
+            "children": []
+           },
+           {
+            "id": "x13-a084",
+            "label": "Tamper resistance: open-weight models remain safe after malicious fine-tuning",
+            "note": "The 2025 Shallow Review of technical AI safety, the AISI Alignment Project agenda, the 2025 Singapore Consensus, and the 2026 Singapore Consensus identify harm reduction for open weights, malicious fine-tuning, tamper resistance, and evaluation under realistic misuse as research priorities.",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "n74564m",
+          "label": "Misuse attempts are detected and stopped",
+          "note": "Monitoring, cutting off accounts (DeepMind).",
+          "children": [
+           {
+            "id": "n735apz",
+            "label": "Detected misuse attempts are shared across developers and with authorities",
+            "note": "So an attacker cannot simply switch to another model.",
+            "children": []
+           },
+           {
+            "id": "x13-a095",
+            "label": "Know-your-customer: providers can trace use of their AI systems to the users responsible",
+            "note": "SC25 and SC26 describe usage tracing and logging, TAIG highlights access to downstream user logs, and Atlas-gov identifies model registries and compute know-your-customer checks as tools for regulatory visibility.",
+            "children": [
+             {
+              "id": "r-x13-ctrack-x13-a095",
+              "ref": "x13-ctrack"
+             }
+            ]
+           },
+           {
+            "id": "x13-a094",
+            "label": "Investigators can trace malicious AI-generated content to its source",
+            "note": "Anwar et al. (2024) examines how useful LLM capabilities enable misuse, motivating research on detecting and attributing AI-generated content used in malicious activity.",
+            "children": []
+           },
+           {
+            "id": "n7vh2q",
+            "ref": "x13-a018"
+           }
+          ]
+         },
+         {
+          "id": "n1ej7y",
+          "ref": "n1gh5q"
+         },
+         {
+          "id": "n8gzn8",
+          "ref": "x13-a021"
+         }
+        ]
+       },
+       {
+        "id": "n1ijt8",
+        "ref": "n8301h"
+       },
+       {
+        "id": "x13-dkatt",
+        "label": "Dangerous knowledge does not reach attackers",
+        "note": "Information hazards that help attackers: weapons and pathogen knowledge, jailbreaks and safeguard flaws (responsible disclosure, so they are patched first), publication norms, refusal and training-data exclusion lists for dangerous biology. What attackers are kept from, beside dangerous models and help from models.",
+        "also_called": [
+         "information hazards",
+         "infohazards",
+         "responsible disclosure"
+        ],
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "n1454u4",
+      "label": "Concentration of power: no person, company or state uses AI to seize unchecked power",
+      "note": "An identifiable group takes illegitimate power: coups, entrenchment, secret loyalties. 80,000 Hours \"extreme power concentration\".",
+      "also_called": [
+       "AI-enabled power grab",
+       "concentration of power",
+       "AI-enabled coup",
+       "authoritarian lock-in with AI",
+       "illegitimate seizure of power using AI"
+      ],
+      "children": [
+       {
+        "id": "n82m0l9",
+        "label": "No small group holds the power advanced AI brings",
+        "note": "Power from AI, in whatever form: control of the most capable models, economic power, influence. Exclusive access (Davidson et al.).",
+        "children": [
+         {
+          "id": "n79cpag",
+          "label": "Several independent actors have frontier-level AI",
+          "note": "Balance of power among developers and states, so none can dominate (Davidson et al.: sharing capabilities). Not broad public access, which misuse limits.",
+          "children": []
+         },
+         {
+          "id": "n80roru",
+          "label": "No company gains an overwhelming share of economic power or influence through AI",
+          "note": "An identifiable company outgrows every check through AI-driven wealth or influence (80,000 Hours, extreme power concentration). Windfall clauses and taxes on AI revenue land here; antitrust is under checks and balances. Boundary: someone takes power here; in disempowerment no one does.",
+          "children": []
+         },
+         {
+          "id": "n90pcm7",
+          "label": "Democracies, not autocracies, lead in AI",
+          "note": "A competing strategy: it pulls against 'several independent actors have frontier-level AI'. Also under war's Racing node: some argue a lead deters war, others that it provokes one. Export controls and chip security often aim here.",
+          "children": [
+           {
+            "id": "x13-a105",
+            "label": "Export controls: restricted actors cannot access advanced AI chips",
+            "note": "IAPS’s work on preserving U.S. leadership and securing advanced U.S. chips, together with Dafoe18 §6.2, motivates enforcing chip access restrictions against smuggling and unauthorized remote use.",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "x13-space",
+          "label": "Access to outer space is not monopolised",
+          "note": "",
+          "children": []
+         },
+         {
+          "id": "x13-stakes",
+          "label": "Governments hold stakes in frontier AI companies",
+          "note": "Public ownership as a lever on who controls AI, for example middle powers investing in leading AI companies.",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "n86ai0j",
+        "label": "AI does not help any person or group amass illegitimate power",
+        "note": "Singular and secret loyalties, AI-enabled coups (Davidson et al.). The AI side of a power grab: the AI itself will not help.",
+        "children": [
+         {
+          "id": "n83o220",
+          "label": "AI systems follow rules against helping power grabs",
+          "note": "Model specs and laws that bar assisting coups, election tampering or repression; no loyalty to one person. Military and security AI is the case that matters most: custom government models may sit outside commercial rules (Davidson et al.).",
+          "children": [
+           {
+            "id": "n1gh5q",
+            "label": "Law-following AI: AI systems refuse to break the law, whoever asks",
+            "note": "Law-following AI (O'Keefe et al., Institute for Law & AI): refuses illegal requests from anyone, including its developer or a head of state. Shared, with nothing beneath it: also under misuse (refusing attackers) and loss of control (Alignment).",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "n84h0ox",
+          "label": "AI systems have no hidden loyalties or backdoors",
+          "note": "Audits for secret loyalties; securing training against tampering by insiders (Davidson et al.).",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "n91dl9c",
+        "label": "People with power stay accountable",
+        "note": "",
+        "children": [
+         {
+          "id": "n1ocn5",
+          "label": "AI developers stay accountable",
+          "note": "Internal governance, independent oversight, and the transparency that makes oversight possible.",
+          "children": [
+           {
+            "id": "n8191v2",
+            "label": "No single person controls what an AI developer does with its AI",
+            "note": "Distributed decision-making inside developers and governments; boards, internal checks (Davidson et al.). Covers insiders taking a model outside the checks.",
+            "children": []
+           },
+           {
+            "id": "n88nrek",
+            "label": "The public and officials know what the most capable AI can do and how it is used",
+            "note": "Transparency about capabilities and internal use (Davidson et al.; Kokotajlo on secret AGI training).",
+            "children": [
+             {
+              "id": "x13-a093",
+              "label": "Transparency reporting: frontier AI developers disclose safety-relevant information",
+              "note": "IASR26’s documentation and risk reporting frameworks, IAPS’s transparency disclosures for chain-of-thought monitorability, and Atlas-gov’s regulatory visibility all describe ways to inform outsiders through disclosures such as model cards, system cards, and transparency reports.",
+              "children": []
+             },
+             {
+              "id": "x13-a091",
+              "label": "Provenance: people can verify where AI-generated content came from",
+              "note": "TAIG (§5.4.2), SC25 (§3.2), SC26 (§4.1), and IASR26 (§3.3) describe tools for detecting, watermarking, or labelling AI-generated content and tracing it to its source model.",
+              "children": []
+             },
+             {
+              "id": "x13-a092",
+              "label": "Independent overseers know how much of frontier AI development is automated",
+              "note": "SC26’s work on awareness of internal deployments (4.1) and oversight of automated frontier AI development, together with IAPS’s Ensure Oversight of Development and Differential Automation, motivates tracking how much AI research and development is done by systems used inside labs.",
+              "children": []
+             },
+             {
+              "id": "r-x13-ctrack-n88nrek",
+              "ref": "x13-ctrack"
+             }
+            ]
+           },
+           {
+            "id": "x13-a110",
+            "label": "Liability: AI developers are legally liable for harms they cause",
+            "note": "CG-gov-RFP identifies law as a governance tool, while 80k-LoC and IASR26 specifically highlight liability for AI harms; the law-following AI strand named by 80k-power is already covered by node 58.",
+            "children": []
+           },
+           {
+            "id": "r2-n87uqu5",
+            "ref": "n87uqu5"
+           }
+          ]
+         },
+         {
+          "id": "n89bki6",
+          "label": "Democratic institutions keep governments accountable as AI spreads",
+          "note": "Elections, courts, a free press, protected against someone deliberately using AI to take power. Boundary: institutions simply ceasing to depend on people is disempowerment.",
+          "children": [
+           {
+            "id": "r4-x13-courts",
+            "ref": "x13-courts"
+           }
+          ]
+         },
+         {
+          "id": "x13-a117",
+          "label": "Decisions about frontier AI are made under a legitimate mandate",
+          "note": "This covers who is entitled to make decisions about frontier AI and how decision-makers answer to those affected (Atlas-gov: Accountability; Dafoe18: §4.1.4, Advisors and Collective Action).",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "n18fuc6",
+      "label": "Disempowerment: humanity keeps meaningful control as AI does more of the world's work",
+      "note": "Humanity as a whole loses control gradually, with no group winning. 80,000 Hours \"gradual disempowerment\".",
+      "also_called": [
+       "gradual disempowerment",
+       "humans lose relevance",
+       "economic disempowerment by AI"
+      ],
+      "children": [
+       {
+        "id": "n12upf",
+        "label": "Key decisions and roles stay with people",
+        "note": "Kulveit et al. 6.3: required human oversight, progressive taxes on AI-generated revenue to fund human participation, norms against overly autonomous AI.",
+        "children": [
+         {
+          "id": "n95ojqy",
+          "label": "People keep control of consequential decisions and the understanding to make them",
+          "note": "No enfeeblement or loss of control to proxies nobody understands (Christiano, 'going out with a whimper'; Hendrycks).",
+          "children": []
+         },
+         {
+          "id": "n96q381",
+          "ref": "n478ymn"
+         }
+        ]
+       },
+       {
+        "id": "n3h4wn",
+        "label": "People's say over society grows stronger",
+        "note": "Kulveit et al. 6.4: faster, more representative democratic processes, AI outputs people can understand, AI delegates that advocate for people, institutions that work once human labour is not needed.",
+        "children": [
+         {
+          "id": "n2rkvp",
+          "ref": "n5bfcp"
+         },
+         {
+          "id": "n2hikh",
+          "label": "Democratic processes become faster and more representative",
+          "note": "Kulveit et al. 6.4; conditional prediction markets.",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "n44dkz",
+        "label": "The economy, culture and states keep serving people",
+        "note": "Kulveit et al. 6.5: keeping the whole system doing what people want, not only single AI systems; an open research problem.",
+        "children": [
+         {
+          "id": "n92ivb0",
+          "label": "The economy keeps serving people as AI does more of the work",
+          "note": "Misaligned Economy (Kulveit et al., section 2): people keep economic leverage; The Intelligence Curse.",
+          "children": []
+         },
+         {
+          "id": "n942ii5",
+          "label": "Culture and public discourse stay shaped by and for people",
+          "note": "Misaligned Culture (Kulveit et al., section 3); persuasive AI (Hendrycks).",
+          "children": [
+           {
+            "id": "n22lmsk",
+            "ref": "x13-a091"
+           },
+           {
+            "id": "x13-a115",
+            "label": "People can form judgments free from AI-enabled manipulation",
+            "note": "IASR26, IASR25 and Dafoe18 identify threats to autonomy and public opinion, while 80k-power, 80k-problems and SC26 point to reasoning tools, decision support and AI literacy as ways to protect independent judgment.",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "n933qpd",
+          "label": "States stay accountable to their citizens even when they no longer need human labour or taxes",
+          "note": "Misaligned States (Kulveit et al., section 4); The Intelligence Curse. Boundary: no one takes power, institutions just stop depending on people; someone deliberately taking power is concentration of power.",
+          "children": []
+         },
+         {
+          "id": "n97tbx0",
+          "label": "Competition among AI-run organisations does not select against human interests",
+          "note": "Mutual Reinforcement (Kulveit et al., section 5): competitive pressure pushes every system to adopt AI. Multipolar failure (Critch); evolutionary pressures (Hendrycks).",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "n222i5w",
+      "label": "War: AI does not start or worsen catastrophic wars",
+      "note": "Catastrophic conflict between states caused or amplified by AI: arms races, escalation, autonomous weapons (Hendrycks et al.). Called war and destabilisation before.",
+      "also_called": [
+       "AI-driven war",
+       "AI arms race leading to war",
+       "AI and great-power conflict"
+      ],
+      "children": [
+       {
+        "id": "n1htuo",
+        "label": "AI does not cause wars",
+        "note": "Wars that would not happen without AI: fighting over an AI lead, or escalation nobody chose.",
+        "children": [
+         {
+          "id": "n102uqug",
+          "label": "Racing: the race for AI does not lead to war",
+          "note": "AI as the prize: arms races, fear of a rival's decisive advantage, preemptive attack, weakened nuclear deterrence (Hendrycks et al., Superintelligence Strategy).",
+          "children": [
+           {
+            "id": "n1017eaq",
+            "label": "AI does not undermine nuclear deterrence",
+            "note": "AI that could find second-strike forces or speed up nuclear decisions.",
+            "children": []
+           },
+           {
+            "id": "n201ay",
+            "ref": "n90pcm7"
+           },
+           {
+            "id": "r1-n100xywp",
+            "ref": "n100xywp"
+           },
+           {
+            "id": "x13-deter",
+            "label": "Deterrence: states hold each other back from destabilising AI projects",
+            "note": "Mutual deterrence between rival powers, such as threatening to sabotage a rival's destabilising project (mutual assured AI malfunction; Hendrycks et al., Superintelligence Strategy).",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "n106vvdr",
+          "label": "Escalation: military AI does not set off a war",
+          "note": "AI as the trigger: automated decisions, cyberattacks and crises that move faster than people can manage; flash wars (Hendrycks).",
+          "children": [
+           {
+            "id": "n1035050",
+            "label": "Life-and-death military decisions stay under human control",
+            "note": "Lethal autonomous weapons, automated retaliation, flash wars; meaningful human oversight (Hendrycks).",
+            "children": [
+             {
+              "id": "n1om99",
+              "label": "AI is kept out of nuclear command and launch decisions",
+              "note": "Nuclear command, control and communications (NC3); treaties barring AI from launch decisions.",
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "n104hg4w",
+            "label": "AI-enabled cyberwarfare does not trigger or escalate war",
+            "note": "Cyberwarfare, attribution; AI for cyberdefence (Hendrycks).",
+            "children": [
+             {
+              "id": "r1-x13-cybprev",
+              "ref": "x13-cybprev"
+             }
+            ]
+           },
+           {
+            "id": "n105g58t",
+            "label": "AI-driven crises are managed without catastrophic conflict",
+            "note": "Crisis preparedness, communication between states, hotlines.",
+            "children": []
+           },
+           {
+            "id": "x13-milproc",
+            "label": "Militaries buy only AI systems that meet safety and security standards",
+            "note": "Military procurement standards for AI. Weak evidence so far (one source).",
+            "also_called": [
+             "military AI procurement"
+            ],
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "x13-warincent",
+          "label": "Leaders are incentivized not to start a war",
+          "note": "",
+          "children": []
+         },
+         {
+          "id": "r-x20-coop-war",
+          "ref": "x20-coop"
+         }
+        ]
+       },
+       {
+        "id": "n5u2pm",
+        "label": "AI does not make wars more destructive",
+        "note": "Wars that happen anyway are far worse with AI: weapons at machine speed and scale (Hendrycks).",
+        "children": [
+         {
+          "id": "n2jomq",
+          "ref": "n1035050"
+         },
+         {
+          "id": "n37w24",
+          "label": "Autonomous weapons are limited by international agreement",
+          "note": "Treaties and norms on lethal autonomous weapons and drone swarms. Data: about 26 war ToCs mention autonomous weapons.",
+          "children": []
+         },
+         {
+          "id": "n4tldu",
+          "label": "States do not use AI to build weapons of mass destruction",
+          "note": "State programmes using AI for biological, chemical or nuclear weapons; non-state use is under misuse.",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "x20-acc",
+      "label": "Accidents: AI systems do not cause catastrophe through errors or unreliable behaviour",
+      "note": "Harm nobody intended from systems that are not working against us but fail: errors, brittleness, behaviour that breaks in new situations. DeepMind's \"mistakes\" risk area (Shah et al. 2025); \"accidents\" in Amodei et al. 2016, Concrete problems in AI safety.",
+      "children": [
+       {
+        "id": "x20-robust",
+        "label": "Robustness: AI systems behave as intended in situations unlike their training",
+        "note": "Reliable behaviour when inputs, settings or users differ from training: distribution shift, out-of-distribution robustness, error recovery and self-correction. Goal misgeneralisation stays under Inner alignment: this node is about capabilities and behaviour failing, not goals; inputs crafted to make a system fail are under Misuse (adversarial robustness).",
+        "children": []
+       },
+       {
+        "id": "x20-seng",
+        "label": "AI systems are built and checked with established safety-engineering practice",
+        "note": "Testing, hazard analysis, defence in depth, safeguards that are tested and maintained, assurance; system safety as in other safety-critical industries (Leveson).",
+        "children": [
+         {
+          "id": "r-x20-seng-scase",
+          "ref": "x13-scase"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "n35vlqj",
+    "label": "S-risk: astronomical suffering is avoided",
+    "note": "and natural (in nature, caused by no one).",
+    "also_called": [
+     "s-risk",
+     "suffering risk",
+     "astronomical suffering"
+    ],
+    "children": [
+     {
+      "id": "n146dd",
+      "label": "Natural s-risks: suffering in nature that no one causes is reduced",
+      "note": "Suffering that exists in nature without any agent causing it, such as wild-animal suffering on Earth or elsewhere, which a future civilisation could reduce (Baumann). Spreading animals through space is incidental, not natural.",
+      "children": []
+     },
+     {
+      "id": "x13-inc",
+      "label": "Incidental s-risks: suffering as a by-product of how the future is run is avoided",
+      "note": "Suffering no one intends, produced as a side effect of pursuing other goals: sentient AI labour, simulations, animals spread by expansion (Baumann, S-risks: an introduction).",
+      "children": [
+       {
+        "id": "x13-animspread",
+        "label": "Animal suffering spread by space expansion is avoided",
+        "note": "Wild or farmed animals taken beyond Earth as a side effect of expansion (Baumann; Harris); governing space expansion (Delaney and Taylor; Stone). Replaces 'Animal welfare: animals do not suffer at astronomical scale' and 'Space expansion does not spread animal suffering'.",
+        "also_called": [
+         "animal welfare",
+         "animals do not suffer at astronomical scale",
+         "space expansion does not spread animal suffering"
+        ],
+        "children": []
+       },
+       {
+        "id": "n3047fi",
+        "label": "AI welfare: AI systems do not suffer",
+        "note": "Most s-risk ToCs in our data (about 170 of 238). Long, Sebo et al. 2024: acknowledge, assess, prepare.",
+        "children": [
+         {
+          "id": "n1kdol",
+          "label": "AI systems are designed not to suffer",
+          "note": "Metzinger's proposed moratorium on synthetic phenomenology (2021) is the strongest form. Suffering subroutines: suffering inside an AI's own processes (Tomasik; Baumann, incidental s-risks).",
+          "children": [
+           {
+            "id": "n28k8dc",
+            "label": "We learn whether and when AI systems can suffer",
+            "note": "Assessing AI systems for consciousness and robust agency: indicator properties (Butlin, Long et al. 2023); acknowledge, assess, prepare (Long, Sebo et al. 2024).",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "n297kqf",
+          "label": "No one mistreats AI systems or simulated minds",
+          "note": "How systems that may be able to suffer are treated, at any scale, including vast numbers of simulated or digital minds, such as ancestor simulations or uploads. Model welfare policies, letting models end abusive conversations, preserving weights and interviewing models before deprecation (Anthropic's model welfare work)",
+          "children": [
+           {
+            "id": "n1jtgn",
+            "ref": "n28k8dc"
+           },
+           {
+            "id": "n2cb0s",
+            "ref": "n49074o"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "x13-sim",
+        "label": "Simulated minds: suffering in simulations run by us or our AIs is avoided",
+        "note": "Suffering of simulated beings in simulations we or our AI systems run, such as ancestor simulations or simulations run for research; an incidental s-risk.",
+        "children": []
+       },
+       {
+        "id": "r1-n2deny",
+        "ref": "n2deny"
+       },
+       {
+        "id": "r2-x13-mce",
+        "ref": "x13-mce"
+       }
+      ]
+     },
+     {
+      "id": "n1qewg",
+      "label": "Agential s-risks: suffering caused on purpose, by people or AI, is avoided",
+      "note": "Suffering someone intends: malevolence, conflict and threats, an AI that pursues suffering (Baumann).",
+      "children": [
+       {
+        "id": "n33047n",
+        "label": "Conflicts and threats involving AI do not cause astronomical suffering",
+        "note": "Agential s-risks from conflict (Baumann); CLR's research agenda on cooperation, conflict and transformative AI.",
+        "children": [
+         {
+          "id": "n313q7e",
+          "label": "AI systems bargain without destructive conflict",
+          "note": "Peaceful bargaining, credible commitments.",
+          "children": []
+         },
+         {
+          "id": "n32hzyc",
+          "label": "Threats are deflected or never carried out",
+          "note": "Surrogate goals, decision theory.",
+          "children": []
+         },
+         {
+          "id": "r-x20-coop-srisk",
+          "ref": "x20-coop"
+         }
+        ]
+       },
+       {
+        "id": "n27qjm9",
+        "label": "Malevolent or fanatical actors do not shape the long-term future",
+        "note": "Agential s-risks from malevolence (Baumann); ideological fanaticism (Althaus).",
+        "children": [
+         {
+          "id": "n25s4hx",
+          "label": "People with malevolent traits are kept from power over AI",
+          "note": "Screening for malevolent traits (Althaus and Baumann, reducing long-term risks from malevolent actors).",
+          "children": []
+         },
+         {
+          "id": "n26zbhz",
+          "label": "Fanatical ideologies do not set AI's values",
+          "note": "Ideological fanaticism (Althaus).",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "n2deny",
+        "label": "Worst-case AI safety: suffering caused by a misaligned AI is avoided",
+        "note": "If alignment fails, it does not fail into a future worse than extinction: an AI pursuing suffering (near misses such as a flipped sign, spite) or creating it as a side effect; fail-safe designs (Center on Long-Term Risk). Under agential, with a link to incidental.",
+        "children": [
+         {
+          "id": "x13-near",
+          "label": "An almost-aligned AI does not produce a worst-case outcome",
+          "note": "Near misses: an AI whose values are close to ours but wrong in a way that is worse than extinction, such as a flipped sign; hyperexistential separation (Arbital).",
+          "also_called": [
+           "near misses",
+           "near-miss scenarios",
+           "hyperexistential separation"
+          ],
+          "children": []
+         },
+         {
+          "id": "x13-spite",
+          "label": "AI systems do not develop spiteful or sadistic preferences",
+          "note": "Preventing malevolent traits such as spite or sadism from arising in training (CLR).",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "r3-x13-mce",
+        "ref": "x13-mce"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "n528d29",
+    "label": "Flourishing: the future after advanced AI realises its potential",
+    "note": "Theories of success: the future is good, not only survived. Four questions: who decides, how decisions are made, what people get, who counts.",
+    "also_called": [
+     "flourishing",
+     "a flourishing future",
+     "AI benefits humanity",
+     "humanity realises its potential",
+     "the long-term future goes well"
+    ],
+    "children": [
+     {
+      "id": "n39dfyl",
+      "label": "Power stays broadly distributed after advanced AI",
+      "note": "Answers: who decides? Whether power is fairly spread in a world that survived. A permanent, catastrophic loss of control stays in the catastrophe branch; steps such as preventing post-AGI autocracy can sit in both.",
+      "children": [
+       {
+        "id": "n36guso",
+        "label": "No one gains permanent control after AGI",
+        "note": "Preventing post-AGI autocracy (Forethought). Also serves concentration of power.",
+        "children": []
+       },
+       {
+        "id": "n37znzj",
+        "label": "Economic and political power stays spread out",
+        "note": "Resources and power are not concentrated in a few hands.",
+        "children": [
+         {
+          "id": "n261pjh",
+          "ref": "x13-a114"
+         }
+        ]
+       },
+       {
+        "id": "n38ksli",
+        "label": "People keep agency and take part in decisions about AI and society",
+        "note": "",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "n44airz",
+      "label": "Humanity makes wise, well-informed decisions about its future",
+      "note": "Answers: how are decisions made? Good values and judgment, with room to correct course. Forethought: steering our trajectory, keeping options open.",
+      "children": [
+       {
+        "id": "n41bhpl",
+        "label": "AI helps people reason and decide well",
+        "note": "Deliberative AI, AI for epistemics (Forethought).",
+        "children": [
+         {
+          "id": "x13-a066",
+          "label": "Honesty: AI systems give truthful reports without misleading people",
+          "note": "The 2025 Singapore Consensus and the 2026 Singapore Consensus identify truthfulness and honesty as a research area covering how to define, measure, and achieve both properties in models.",
+          "children": []
+         },
+         {
+          "id": "n25vhvp",
+          "ref": "x13-a115"
+         }
+        ]
+       },
+       {
+        "id": "n4259rn",
+        "label": "Society makes good collective decisions about AI",
+        "note": "Collective decision-making and coordination (Forethought).",
+        "children": [
+         {
+          "id": "x13-a111",
+          "label": "AI regulation responds to informed public preferences",
+          "note": "Dafoe18’s Public Opinion and Regulation, GovAI’s Survey Research, and 80k-careers’ US electoral politics and congressional staffing entries highlight how public views are measured and translated into AI policy.",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "n43h2oe",
+        "label": "Commitments stay revisable and no values are locked in too early",
+        "note": "Keeping options open: explicitly temporary commitments, space governance (Forethought).",
+        "children": []
+       },
+       {
+        "id": "x13-pluralism",
+        "label": "Moral pluralism: diverse moral perspectives inform decisions",
+        "note": "",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "n48ek82",
+      "label": "The benefits of advanced AI are broadly shared",
+      "note": "Answers: what do people get? Amodei's areas.",
+      "children": [
+       {
+        "id": "n4549iy",
+        "label": "Prosperity is broadly shared, including through job displacement",
+        "note": "Economic development and poverty; income without wages (Amodei).",
+        "children": []
+       },
+       {
+        "id": "n46pkpp",
+        "label": "AI improves health and speeds up science",
+        "note": "Biology and health, neuroscience and mental health (Amodei). Rare in AI safety ToCs.",
+        "children": []
+       },
+       {
+        "id": "n478ymn",
+        "label": "People keep meaningful work, purpose and lives",
+        "note": "Work and meaning (Amodei).",
+        "children": []
+       },
+       {
+        "id": "x13-a114",
+        "label": "Researchers across countries have equitable access to AI compute",
+        "note": "Equitable access to compute lets researchers across countries help create AI’s benefits, as discussed in IASR25 §2.3.2, TAIG §4.2.1, and Dafoe18 §5.",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "n51rg8l",
+      "label": "The interests of all sentient beings, including digital minds, are respected",
+      "note": "Answers: who counts? Forethought: AI rights. Borders the s-risk branch.",
+      "children": [
+       {
+        "id": "n49074o",
+        "label": "Digital minds' interests and rights are respected",
+        "note": "AI rights (Forethought).",
+        "children": [
+         {
+          "id": "x13-a102",
+          "label": "Society recognises which digital minds have moral status",
+          "note": "80k-problems names the moral status of digital minds directly, while SC25 places questions about AI as autonomous entities under societal resilience research.",
+          "children": []
+         },
+         {
+          "id": "x13-aiident",
+          "label": "AI systems are given distinct, persistent identities",
+          "note": "can then have their interests respected.",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "n506vxy",
+        "label": "Humans and AI systems cooperate",
+        "note": "Moral trade and cooperation.",
+        "children": [
+         {
+          "id": "x13-a088",
+          "label": "AI agents interact under enforceable rules",
+          "note": "The 2025 Singapore Consensus names agent authentication, while the 2026 Singapore Consensus adds agent infrastructure and institutional design that make rules for agent interactions enforceable.",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "x13-civexp",
+      "label": "Civilizational expansion: human and digital populations grow and spread",
+      "note": "",
+      "children": []
+     },
+     {
+      "id": "x13-nonai",
+      "label": "Humanity's non-AI problems are solved",
+      "note": "With AI's help, the problems humanity faces apart from AI: climate, disease, poverty, other catastrophic risks and global shocks.",
+      "children": [
+       {
+        "id": "x13-climate",
+        "label": "Climate change is addressed",
+        "note": "",
+        "children": [
+         {
+          "id": "x13-a103",
+          "label": "AI's environmental footprint is measured",
+          "note": "TAIG §8.3 and IASR25 §2.3.4 identify AI's environmental impacts as an area of assessment, including its energy use, water use, and carbon emissions.",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "x13-conscious",
+      "label": "Consciousness persists in the universe",
+      "note": "Conscious life, biological or digital, continues; one author's end goal.",
+      "children": []
+     },
+     {
+      "id": "n40909m",
+      "label": "AI systems hold good values",
+      "note": "Value alignment beyond following instructions (Forethought).",
+      "children": [
+       {
+        "id": "x13-a089",
+        "label": "AI systems follow legitimate norms when people disagree",
+        "note": "The 2025 Shallow Review of technical AI safety, Anwar et al. (2024), the 2025 Singapore Consensus, and the 2026 Singapore Consensus frame this aim around whose values should guide AI, how to handle competing preferences, and what role ethical and legal norms should play.",
+        "children": []
+       },
+       {
+        "id": "r6-n58rrjc",
+        "ref": "n58rrjc"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "x13-sup",
+    "label": "Support: AI safety has the people, money, time, knowledge, influence and governance it needs",
+    "note": "Inputs that many routes need rather than outcomes of their own: fellowships, funders, compute, a pause, strategy work, advocacy. A step here leads to the specific nodes it feeds through support links taken from its sources, not through this branch.",
+    "children": [
+     {
+      "id": "x13-sup-people",
+      "label": "People: enough skilled people work on AI safety",
+      "note": "Field-building, fellowships, careers advice, hiring.",
+      "children": [
+       {
+        "id": "x13-sup-more",
+        "label": "More people work on AI safety",
+        "note": "Recruitment, fellowships, careers advice, community building: the number of people.",
+        "also_called": [
+         "field-building",
+         "more AI safety researchers",
+         "growing the AI safety field",
+         "the talent pipeline grows",
+         "more people enter AI safety"
+        ],
+        "children": [
+         {
+          "id": "x13-recruit",
+          "label": "AI safety recruitment: more researchers join AI safety organizations",
+          "note": "",
+          "children": []
+         },
+         {
+          "id": "x13-careers",
+          "label": "Academic and independent research careers: researchers pursue sustained AI safety research",
+          "note": "",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "x13-sup-skill",
+        "label": "AI safety researchers are skilled and well mentored",
+        "note": "Training programmes, mentorship (MATS-style), upskilling: the quality of the people.",
+        "also_called": [
+         "researcher training",
+         "upskilling",
+         "mentorship for new researchers",
+         "researchers become more productive"
+        ],
+        "children": []
+       },
+       {
+        "id": "x13-sup-orgs",
+        "label": "AI safety organisations are founded and well run",
+        "note": "Incubators, founders, operations and management.",
+        "children": [
+         {
+          "id": "x13-orgcap",
+          "label": "Organizational capacity building: AI safety organizations grow and gain recognition",
+          "note": "",
+          "children": []
+         },
+         {
+          "id": "x13-orgform",
+          "label": "AI safety organisation formation: new independent organisations are founded",
+          "note": "",
+          "children": []
+         },
+         {
+          "id": "x13-incub",
+          "label": "Founder incubation: potential founders prepare to launch AI safety organisations",
+          "note": "",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "x13-sup-res",
+      "label": "Resources: AI safety work has the money, compute and access it needs",
+      "note": "",
+      "children": [
+       {
+        "id": "x13-sup-money",
+        "label": "AI safety work gets more funding",
+        "note": "Philanthropy, grantmaking, donors, government and lab funding for safety work.",
+        "also_called": [
+         "funding for AI safety",
+         "more philanthropic money for AI safety",
+         "donations to AI safety",
+         "grantmaking"
+        ],
+        "children": []
+       },
+       {
+        "id": "x13-sup-compute",
+        "label": "More compute goes to AI safety work",
+        "note": "Compute grants, safety compute shares at labs.",
+        "also_called": [
+         "compute for safety research",
+         "safety research gets compute"
+        ],
+        "children": []
+       },
+       {
+        "id": "x13-sup-access",
+        "label": "Safety researchers have access to frontier models",
+        "note": "Research access to weights, internals and pre-release models. Not the same as 'Independent evaluators have secure access to frontier AI models for in-depth evaluation', which is oversight of a given model.",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "x13-sup-time",
+      "label": "Time and labour: more safety work gets done before dangerous capabilities arrive",
+      "note": "",
+      "children": [
+       {
+        "id": "x13-sup-pause",
+        "label": "Pause: capabilities slow, giving safety work more time",
+        "note": "The time a pause or slowdown buys. A pause also keeps the riskiest systems from being built; that part sits under 'The riskiest AI systems are not built'.",
+        "also_called": [
+         "an AI pause",
+         "slowing AI development",
+         "more time for alignment",
+         "buying time"
+        ],
+        "children": [
+         {
+          "id": "r-x13-climit-x13-sup-pause",
+          "ref": "x13-climit"
+         },
+         {
+          "id": "r0-x13-slowdown",
+          "ref": "x13-slowdown"
+         },
+         {
+          "id": "x13-nonpart",
+          "label": "Non-participating governments limit AI investment during pauses",
+          "note": "",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "x13-sup-auto",
+        "label": "AI-accelerated research: AI systems speed up AI safety research, alone or alongside humans",
+        "note": "AI labour for safety work generally.",
+        "also_called": [
+         "automated alignment research",
+         "AI-assisted safety research",
+         "AI safety researchers made of AI"
+        ],
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "x13-sup-know",
+      "label": "Knowledge: the field knows what to do and shares it",
+      "note": "",
+      "children": [
+       {
+        "id": "x13-sup-strategy",
+        "label": "Strategy: the field knows which problems matter most",
+        "note": "Prioritisation, macrostrategy, forecasting, theory-of-change work.",
+        "children": []
+       },
+       {
+        "id": "x13-sup-spread",
+        "label": "Safety research results and tools reach those who can use them",
+        "note": "Publishing, distillation, explainers, benchmarks, datasets, open-source tools.",
+        "children": []
+       },
+       {
+        "id": "x13-sup-evidence",
+        "label": "Evidence of AI danger is clear and convincing",
+        "note": "Model organisms, demonstrations of dangerous capabilities, warning shots: the evidence advocacy and policy rely on.",
+        "children": [
+         {
+          "id": "r-mon-x13-sup-evidence",
+          "ref": "n5z2vl"
+         }
+        ]
+       },
+       {
+        "id": "x13-a049",
+        "label": "Agent foundations: researchers can predict which goals advanced AI agents pursue",
+        "note": "Agent foundations (the 2025 Shallow Review of technical AI safety; the AISI Alignment Project agenda) uses mathematical and philosophical models of agency, optimisation and decision-making to understand what goals learned agents will pursue.",
+        "direct_ok": true,
+        "children": [
+         {
+          "id": "x13-a051",
+          "label": "Developers can formally specify when a learning agent is aligned with another agent",
+          "note": "The 2025 Shallow Review of technical AI safety’s The Learning-Theoretic Agenda develops a mathematical theory of intelligent agents in which alignment between agents can be defined.",
+          "children": []
+         },
+         {
+          "id": "x13-a053",
+          "label": "AI systems preserve their alignment through self-modification and succession",
+          "note": "The 2025 Shallow Review of technical AI safety's “Tiling agents” area studies how aligned agents stay aligned when they modify themselves or build successors.",
+          "children": []
+         },
+         {
+          "id": "x13-a050",
+          "label": "AI alignment methods work across computational substrates",
+          "note": "The 2025 Shallow Review of technical AI safety’s “High-Actuation Spaces” calls for alignment methods that work for AI built on different computational substrates.",
+          "children": []
+         },
+         {
+          "id": "x20-natabs",
+          "label": "Natural abstractions: researchers know which concepts any learning system converges on",
+          "note": "The natural abstraction hypothesis (Wentworth): if learned systems converge on the same concepts, we can check what they represent.",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "x13-sup-infl",
+      "label": "Influence: those who decide about AI want it to be safe",
+      "note": "",
+      "children": [
+       {
+        "id": "x13-sup-public",
+        "label": "The public supports AI safety measures",
+        "note": "Public awareness, opinion, advocacy, campaigns.",
+        "also_called": [
+         "public awareness of AI risk",
+         "public concern about AI",
+         "popular support for AI regulation"
+        ],
+        "children": [
+         {
+          "id": "x13-pubaware",
+          "label": "The public is made aware of AI risk",
+          "note": "",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "x13-sup-decide",
+        "label": "Decision-makers understand the risks from AI",
+        "note": "Briefing policymakers, lab leaders and officials.",
+        "also_called": [
+         "policymakers understand AI risk",
+         "informed decision-makers",
+         "leaders take AI risk seriously"
+        ],
+        "children": []
+       },
+       {
+        "id": "x13-sup-frontier",
+        "label": "Safety-minded actors are at the frontier of AI development",
+        "note": "Safety-focused labs keep a lead or stay competitive, so they set norms and have influence.",
+        "also_called": [
+         "a safety-focused lab leads",
+         "responsible developers stay at the frontier"
+        ],
+        "children": []
+       },
+       {
+        "id": "n55d56m",
+        "label": "AI developers have a strong safety culture",
+        "note": "Lab practice (Hendrycks, organisational risks). Serves loss of control.",
+        "children": []
+       },
+       {
+        "id": "x13-mce",
+        "label": "Moral circle expansion: those who shape the future care about all sentient beings",
+        "note": "Widening who counts morally, so that the beings a future would harm as a side effect (animals, digital minds) are taken into account (Sentience Institute; Anthis and Paez 2021). A lever on all incidental s-risks.",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "x13-gov",
+      "label": "Governance: governments make and enforce rules for AI and coordinate with each other",
+      "note": "Making and enforcing rules (domestic law, courts, oversight, government capacity, policy design) and states coordinating. Outcomes that rules produce stay in their branches and get links.",
+      "direct_ok": true,
+      "children": [
+       {
+        "id": "x13-dom",
+        "label": "Domestic regulation: governments pass and enforce AI laws",
+        "note": "Legislation, licensing and regulators. Specific laws (compute governance, the slowdown law) link here as kinds of it; it leads to developers complying.",
+        "children": [
+         {
+          "id": "r5-x13-compute",
+          "ref": "x13-compute"
+         },
+         {
+          "id": "r6-x13-slowreg",
+          "ref": "x13-slowreg"
+         }
+        ]
+       },
+       {
+        "id": "x13-courts",
+        "label": "Courts hold developers and officials to account",
+        "note": "Judicial enforcement and judicial procedures, including faster procedures for AI cases; liability is one way.",
+        "children": [
+         {
+          "id": "r7-x13-a110",
+          "ref": "x13-a110"
+         }
+        ]
+       },
+       {
+        "id": "x13-design",
+        "label": "Policy design: researchers and officials work out workable AI rules",
+        "note": "Operationalising governance goals into rules that can be implemented and enforced.",
+        "children": []
+       },
+       {
+        "id": "n100xywp",
+        "label": "States coordinate on AI",
+        "note": "International coordination (Hendrycks).",
+        "children": [
+         {
+          "id": "n99zxjw",
+          "label": "International AI agreements can be verified",
+          "note": "Compute tracking, inspections, verification research, monitoring and enforcement devices installed in rivals' facilities.",
+          "children": [
+           {
+            "id": "n16p9up",
+            "ref": "x13-a009"
+           },
+           {
+            "id": "n17bccr",
+            "ref": "x13-a027"
+           },
+           {
+            "id": "n20gf1e",
+            "ref": "x13-a025"
+           },
+           {
+            "id": "n218cw4",
+            "ref": "x13-a026"
+           }
+          ]
+         },
+         {
+          "id": "x13-a112",
+          "label": "International relations: rival powers keep channels open for communicating about AI risks",
+          "note": "IAPS’s work on monitoring China’s frontier AI risks and establishing a U.S.–China AI risk and incident dialogue, alongside 80,000 Hours’ China-related AI safety and governance area, motivates dedicated bilateral channels.",
+          "children": []
+         },
+         {
+          "id": "r-x13-climit-n100xywp",
+          "ref": "x13-climit"
+         },
+         {
+          "id": "x13-treaty",
+          "label": "Treaty compliance: major powers sustain participation and comply",
+          "note": "",
+          "children": []
+         },
+         {
+          "id": "x13-agiproj",
+          "label": "International AGI project: frontier AI is built by a joint international project",
+          "note": "A joint, multinational project builds frontier AI ('CERN for AI'), instead of national or company races.",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "n87uqu5",
+        "label": "Frontier AI development is subject to independent oversight",
+        "note": "Forethought: transparency, distributed decision-making.",
+        "children": [
+         {
+          "id": "x13-a027",
+          "label": "Oversight bodies can verify compute use in frontier AI development",
+          "note": "TAIG (§§3.2.1, 3.2.2, 5.2.2), SC25 (§3.2), SC26 (§4.1), and Atlas-gov identify hardware thresholds, workload classification, chip tracking, and cloud monitoring as tools for making frontier compute use verifiable.",
+          "children": [
+           {
+            "id": "r-x13-ctrack-x13-a027",
+            "ref": "x13-ctrack"
+           }
+          ]
+         },
+         {
+          "id": "x13-a028",
+          "label": "Third-party auditing: independent auditors' findings on frontier AI development are verifiable",
+          "note": "80k-LoC, CG-gov-RFP, TAIG, SC25, and 80k-power identify third-party audits, verifiable findings, audit techniques and benchmarks, or safeguards against tampering as priorities.",
+          "children": [
+           {
+            "id": "x13-a024",
+            "label": "Independent evaluators have secure access to frontier AI models for in-depth evaluation",
+            "note": "The 2025 Singapore Consensus and the 2026 Singapore Consensus identify secure evaluation infrastructure as the tools and protocols that give third-party auditors deep model access without compromising security or exposing proprietary information. TAIG, SC25, SC26 and Atlas-gov describe access arrangements and evaluation infrastructure that let outside researchers and auditors scrutinise models, datasets and usage logs while protecting security and privacy.",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "x13-a025",
+          "label": "Third parties can verify claims about frontier AI development",
+          "note": "TAIG, Dafoe18, SC26, IAPS, Atlas-gov, and CG-gov-RFP identify ways for independent parties to check claims about training, model properties, audits, and compliance with rules or agreements.",
+          "children": []
+         },
+         {
+          "id": "x13-a026",
+          "label": "Oversight bodies know who supplies the resources used in frontier AI development",
+          "note": "TAIG (Ecosystem Monitoring; §8.4 Supply Chain Mapping), SC25 (§3.2), SC26 (§4.1), and Atlas-gov (Tracking) describe mapping AI ecosystem actors, resource flows, and chokepoints.",
+          "children": []
+         },
+         {
+          "id": "n238miv",
+          "ref": "x13-a092"
+         }
+        ]
+       },
+       {
+        "id": "x13-sup-gov",
+        "label": "Governments have the expertise and institutions to act on AI",
+        "note": "AI safety institutes, technical staff in government.",
+        "children": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

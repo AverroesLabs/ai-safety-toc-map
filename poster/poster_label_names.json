@@ -1,0 +1,5 @@
+{
+ "_about": "Shorter names for labels on the poster only (Jason, 2026-12-22). Each phrase is replaced wherever it appears in a label; the map's own node names are unchanged, and the label editor still matches labels by their original wording.",
+ "AI systems are not capable enough to overpower or evade humans": "AI stays weaker than humans",
+ "Attackers cannot get models with dangerous capabilities": "Attackers cannot access dangerous models"
+}

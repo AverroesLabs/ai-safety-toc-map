@@ -1,0 +1,47 @@
+{
+ "title": "Small trusted models as chain-of-thought monitors",
+ "summary": [
+  "Your work joins the monitoring part of the Loss of control branch by two routes. Monitors that read a model's chain of thought are one case of 'Monitors inspect model chains of thought', which 12 published theories of change state and which sits directly under the hand-built step 'CoT monitoring: a model's written reasoning reveals harmful intent'. Because your monitors are small trusted models watching larger ones, they are also a case of the model-made group 'Weaker models detect unsafe behavior by stronger models', which reaches the map through trusted monitoring. Building the monitors joins 'Researchers develop chain-of-thought monitors', and labs running them on deployed agents joins 'Deployers monitor model chain-of-thought for harmful reasoning'. All three meet at 'Black-box monitoring: AI actions and outputs are checked for harm' and run up through 'Monitoring: harmful AI actions are caught', 'Caught actions are stopped before they take effect' and Control to 'AI goes well'.",
+  "Your chain skips one step that the map already has. Labs adopt a monitor only once there is evidence that it works, so the map step 'Researchers find evidence about chain-of-thought monitoring effectiveness' sits between flagging and deployment. A similar step, 'Developers monitor model chains of thought during deployment', is stated by more authors but hangs under pre-deployment evaluations, so it was not used here. Open (+) 'CoT monitoring: a model's written reasoning reveals harmful intent' to see the work your monitors depend on, which keeps models' reasoning faithful and free of hidden messages, and 'Weaker models detect unsafe behavior by stronger models' to see other attempts at small monitors."
+ ],
+ "nodes": [
+  {"id": "u1", "label": "Researchers fine-tune small trusted models to read chain of thought", "kind": "user"},
+  {"id": "u2", "label": "Small trusted monitors flag suspicious reasoning in larger models", "kind": "user"},
+  {"id": "u3", "label": "AI labs run these monitors on deployed agents", "kind": "user"},
+  {"id": "m9287e", "label": "Researchers develop chain-of-thought monitors", "kind": "map", "map_id": "r2-arxiv-analyzing-and-improving-chain-of-thought-2602-18297-0-0#s1"},
+  {"id": "m14317", "label": "Monitors inspect model chains of thought", "kind": "map", "map_id": "r2-arxiv-early-signs-of-steganographic-capabiliti-2507-02737-0-1#s1"},
+  {"id": "m4ea3b", "label": "Weaker models detect unsafe behavior by stronger models", "kind": "map", "map_id": "grp12910"},
+  {"id": "m068cf", "label": "AI watchdogs spot malicious actors", "kind": "map", "map_id": "r2-web-orgs-surveying-safety-research-directions-far-6939dfe24147-0-5#s7"},
+  {"id": "m4897a", "label": "Researchers find evidence about chain-of-thought monitoring effectiveness", "kind": "map", "map_id": "r2-eaf-mats-applications-research-directions-i-snahicfdagxz-0-0#s4"},
+  {"id": "m5feed", "label": "Deployers monitor model chain-of-thought for harmful reasoning", "kind": "map", "map_id": "r2-web-orgs-international-ai-safety-report-2026-inte-f9c0e74fd9ff-3-8#s4"},
+  {"id": "mb6d50", "label": "CoT monitoring: a model's written reasoning reveals harmful intent", "kind": "map", "map_id": "n143gi"},
+  {"id": "m56561", "label": "Black-box monitoring: AI actions and outputs are checked for harm", "kind": "map", "map_id": "n29o4v"},
+  {"id": "m09972", "label": "Monitoring: harmful AI actions are caught", "kind": "map", "map_id": "n5z2vl"},
+  {"id": "m071a5", "label": "Caught actions are stopped before they take effect", "kind": "map", "map_id": "x13-stop"},
+  {"id": "m34a10", "label": "Control: untrusted AI is kept under measures it cannot subvert", "kind": "map", "map_id": "n60ya0j"},
+  {"id": "md9b75", "label": "Loss of control: AI systems do not escape or overpower human control", "kind": "map", "map_id": "n5zlz2"},
+  {"id": "m88a9c", "label": "X-risk: AI does not cause an existential catastrophe for humanity", "kind": "map", "map_id": "goal-xrisk"},
+  {"id": "mbbdf8", "label": "AI goes well", "kind": "map", "map_id": "goal-good-future"}
+ ],
+ "edges": [
+  {"from": "u1", "to": "u2"},
+  {"from": "u1", "to": "m9287e"},
+  {"from": "m9287e", "to": "m14317"},
+  {"from": "u2", "to": "m14317"},
+  {"from": "u2", "to": "m4ea3b"},
+  {"from": "u2", "to": "m4897a"},
+  {"from": "m4897a", "to": "u3"},
+  {"from": "u3", "to": "m5feed"},
+  {"from": "m14317", "to": "mb6d50"},
+  {"from": "m5feed", "to": "mb6d50", "via": 1},
+  {"from": "m4ea3b", "to": "m068cf", "via": 2},
+  {"from": "m068cf", "to": "m56561", "via": 2},
+  {"from": "mb6d50", "to": "m56561"},
+  {"from": "m56561", "to": "m09972"},
+  {"from": "m09972", "to": "m071a5"},
+  {"from": "m071a5", "to": "m34a10"},
+  {"from": "m34a10", "to": "md9b75"},
+  {"from": "md9b75", "to": "m88a9c"},
+  {"from": "m88a9c", "to": "mbbdf8"}
+ ]
+}
