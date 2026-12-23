@@ -88,15 +88,14 @@ function hueFor(label, parentHue, parentIsRoot) {
 }
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const short = l => l.includes(":") && l.indexOf(":") < 40 ? l.slice(0, l.indexOf(":")) : l;
-// The risk areas are named for what they avoid, as on the poster (scripts/phase3/poster_label_names.json), so a risk
+// The two risk branches are named as goals, as on the poster (scripts/phase3/poster_label_names.json), so a risk
 // does not seem to flow into "AI goes well". Display only: colours and search use the map's own labels.
-const AVOID = {"X-risk": "Avoid X-risk", "S-risk": "Avoid S-risk", "Loss of control": "Avoid loss of control", "Misuse": "Avoid misuse",
-  "Concentration of power": "Avoid concentration of power", "Accidents": "Avoid accidents", "Disempowerment": "Avoid disempowerment", "War": "Avoid war"};
+const AVOID = {"X-risk": "Reduce X-risk", "S-risk": "Reduce S-risk"};
 const shown = l => { const k = short(l); return AVOID[k] && l.startsWith(k + ":") ? AVOID[k] + l.slice(k.length) : l; };
 const fmt = n => n.toLocaleString("en-GB");
 // Each build stamps its data with a version (stage_pages.py fills in DATA_V), so a browser never mixes cached files from
 // two builds: node numbers change between builds, and a stale branch file would not hold the nodes the new index names.
-const DATA_V = "a27692c753";
+const DATA_V = "5a3172885d";
 async function getJSON(u) { const r = await fetch(u + (u.includes("?") ? "&" : "?") + "v=" + DATA_V); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }
 async function tree(s) { if (TREES[s]) return TREES[s]; PENDING["t" + s] ??= getJSON(`${BASE}t/${s}.json`); return TREES[s] = await PENDING["t" + s]; }
 async function dets(s) { if (DETS[s]) return DETS[s]; PENDING["d" + s] ??= getJSON(`${BASE}d/${s}.json`); return DETS[s] = await PENDING["d" + s]; }
