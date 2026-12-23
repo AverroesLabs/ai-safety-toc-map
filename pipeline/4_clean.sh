@@ -13,3 +13,4 @@ python3 $L/replace_leftovers.py --map lifted.json --judge-out leftovers.csv
 python3 $L/replace_leftovers.py --map lifted.json --apply leftovers.csv --out placed.json
 python3 $L/release_fixes.py --map placed.json --judge-dir release       # hold out odd steps; move multi-author steps off one author's chain
 python3 $L/release_fixes.py --map placed.json --apply release --out final.json
+python3 $L/rebuild_members.py final.json final.json.gz                 # every node's full list of theories of change

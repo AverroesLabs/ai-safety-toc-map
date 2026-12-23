@@ -31,7 +31,16 @@ AGENDAS = {"SR2025": "the 2025 Shallow Review of technical AI safety", "SC2025":
            "AISI-RA2025": "the AISI research agenda", "AISI-CF2025": "the AISI Challenge Fund priorities",
            "GDM2025": "Google DeepMind's approach to AGI safety (2025)",
            "CG2025": "Open Philanthropy's 2025 technical AI safety request for proposals",
-           "ANT2025": "Anthropic's 2025 recommended research directions", "ANWAR2024": "Anwar et al. (2024)"}
+           "ANT2025": "Anthropic's 2025 recommended research directions", "ANWAR2024": "Anwar et al. (2024)",
+           # governance agendas (research_notes/research-areas/governance.md)
+           "TAIG": "Open Problems in Technical AI Governance", "SC25": "the 2025 Singapore Consensus",
+           "SC26": "the 2026 Singapore Consensus", "IASR25": "the International AI Safety Report 2025",
+           "IASR26": "the International AI Safety Report 2026", "Dafoe18": "Dafoe's AI Governance: A Research Agenda (2018)",
+           "80k-problems": "80,000 Hours' problem profiles",
+           "80k-careers": "80,000 Hours' career reviews", "Atlas-gov": "the AI Safety Atlas governance chapter",
+           "AISafety-map": "the AISafety.com field map",
+           "CG-gov-RFP": "Open Philanthropy's AI governance request for proposals",
+           "CG-approach": "Open Philanthropy's approach to AI safety and security"}
 # sentences that record how a node was made (who decided, when, which review), not what it means
 PROVENANCE = re.compile(r"Jason|\b20\d\d-\d\d-\d\d\b|\bv1\.\d|labelling round|gap review|Held pool|data/graphs|"
                         r"promoted from|From the research areas|Governance draft|suggestion|Data clusters?:|% of ToCs|\(sample of|\d ToCs\b")
@@ -44,8 +53,8 @@ def public_description(d):
     head, sep, threats = d.partition("Threats authors name:")
     keep = [x for x in re.split(r"(?<=[.!?)])\s+", head.strip()) if x and not PROVENANCE.search(x)]
     out = " ".join(keep)
-    for code, name in sorted(AGENDAS.items(), key=lambda kv: -len(kv[0])):
-        out = re.sub(rf"\b{re.escape(code)}\b", name, out)
+    codes = "|".join(re.escape(c) for c in sorted(AGENDAS, key=len, reverse=True))   # one pass, longest first, so an
+    out = re.sub(rf"(?<![\w-])({codes})(?![\w-])", lambda m: AGENDAS[m.group(1)], out)  # expanded name is not expanded again
     out = re.sub(r"(^|[.!?]\s+)(the|an|a) ", lambda m: m.group(1) + m.group(2).capitalize() + " ", out)
     out = re.sub(r"\s+([,.;])", r"\1", out).strip()
     return (out + ("  " + sep + threats if sep else "")).strip()
@@ -119,7 +128,10 @@ def main():
         row_of[r["toc_id"]] = i_; i_ += 1
         toc_info[r["toc_id"]] = [r["title"], r["author"].replace("_", " "), r["url"]]
     # the theories of change that pass through each node (a step at the node or beneath it), most steps here first
-    own = {x: {s_.get("id") for s_ in N[x].get("sources", []) if s_.get("id")} for x in order}
+    # every theory of change with a step merged into the node: the full list rebuild_members.py stores in "tocs" (the
+    # "sources" list is cut at 12), or the sources where a map has no such list
+    own = {x: set(N[x]["tocs"]) if "tocs" in N[x] else {s_.get("id") for s_ in N[x].get("sources", []) if s_.get("id")}
+           for x in order}
     # (steps from one ToC at or beneath the node, counted; ties broken by row number so the order is stable)
     through_n, through_ids = {}, {}
     acc = {}
@@ -186,14 +198,15 @@ def main():
     # where each extracted step ended up: {toc_id: {step label: [node number, shard]}}, from each node's sources and the
     # wordings merged into it (for the data viewer's "see it in the map" links; not served)
     where = collections.defaultdict(dict)
+    # every node's full membership (own), hand-built nodes too: a theory of change whose steps only restate a hand-built
+    # node is in the map there (2026-12-23; the sources list is cut at 12 and left hand-built nodes out)
     for x in order:
-        if kind(x) == "t":
-            continue
         labs = [N[x]["label"], N[x].get("label_original", "")] + list(N[x].get("merged_steps") or [])
-        for s in N[x].get("sources", []):
+        for t in own[x]:
+            w_ = where[t]
             for l_ in labs:
-                if l_ and l_ not in where[s.get("id", "")]:
-                    where[s.get("id", "")][l_] = [num[x], shard[x]]
+                if l_ and l_ not in w_:
+                    w_[l_] = [num[x], shard[x]]
     with gzip.open(os.path.join(a.out, "where.json.gz"), "wt") as f:
         json.dump(where, f, separators=(",", ":"))
     # the slim map for tocmap.py

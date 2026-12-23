@@ -170,31 +170,41 @@ def cmd_node(a, N, parents, kids, size):
         print("  also leads to:", "; ".join(f"{N[p]['label']} [{p}]" for p in parents[x][1:]))
     ks = sorted(kids[x], key=lambda c: -size[c])
     if ks:
-        print(f"  fed by ({len(ks)}):")
-        for c in ks[:25]:
+        print(f"  fed by ({len(ks)}" + (f"; first {a.kids}, --kids N for more" if len(ks) > a.kids else "") + "):")
+        for c in ks[: a.kids]:
             print(f"    [{c}] {short(N, c, 90)}  ({kind(N[c])}, {size[c]} beneath)")
     if n.get("merged_steps"):
         print("  other authors' wordings merged here:", "; ".join(n["merged_steps"][:10]))
     own = n.get("tocs") or []
     quotes = {s.get("id"): s.get("quote", "") for s in n.get("sources", []) if s.get("quote")}
-    def line(t):
-        ti = TOCS.get(t)
+    def line(ts):                                   # one source document, which may hold several theories of change
+        t = ts[0]; ti = TOCS.get(t)
         if not ti:
             return f"    {t}"
         who = [w.strip() for w in ti[1].split(";") if w.strip()]
         who = "; ".join(who[:3]) + (" et al." if len(who) > 3 else "")
-        q = f'\n      quote: "{textwrap.shorten(quotes[t], 200)}"' if t in quotes else ""
-        return f"    {' '.join(ti[0].split())} — {who} {ti[2]}{q}"
+        title = " ".join(ti[0].split()) or "(untitled page on " + re.sub(r"^https?://(www\.)?([^/]+).*", r"\2", ti[2]) + ")"
+        more = f" ({len(ts)} theories of change in it)" if len(ts) > 1 else ""
+        q = next((f'\n      quote: "{textwrap.shorten(quotes[x], 200)}"' for x in ts if x in quotes), "")
+        return f"    {title} — {who} {ti[2]}{more}{q}"
+    def docs(ts):                                   # group theories of change from the same document, keeping order
+        g = {}
+        for t in ts:
+            ti = TOCS.get(t); g.setdefault((ti[0], ti[2]) if ti else t, []).append(t)
+        return list(g.values())
     if own:
-        print(f"  stated by ({len(own)} theories of change; first {min(len(own), a.tocs)}, --tocs N for more):")
-        for t in sorted(own, key=lambda t: t not in quotes)[: a.tocs]:
-            print(line(t))
+        d_ = docs(sorted(own, key=lambda t: t not in quotes))
+        print(f"  stated by ({len(own)} theories of change in {len(d_)} documents; first {min(len(d_), a.tocs)}, "
+              f"--tocs N for more; quotes are kept for the first 12):")
+        for ts in d_[: a.tocs]:
+            print(line(ts))
     deeper = [t for t in th if t not in set(own)]
     if deeper:
-        print(f"  passing through beneath it ({len(deeper)} more theories of change with a step under this one, most steps "
-              f"here first; first {min(len(deeper), a.tocs)}):")
-        for t in deeper[: a.tocs]:
-            print(line(t))
+        d_ = docs(deeper)
+        print(f"  passing through beneath it ({len(deeper)} more theories of change in {len(d_)} documents, with a step "
+              f"under this one, most steps here first; first {min(len(d_), a.tocs)}):")
+        for ts in d_[: a.tocs]:
+            print(line(ts))
 
 
 def cmd_up(a, N, parents, kids, size):
@@ -211,7 +221,8 @@ def cmd_down(a, N, parents, kids, size):
         for c in sorted(kids[x], key=lambda c: -size[c])[: a.max]:
             if c in seen:
                 continue
-            print("  " * d + f"[{c}] {short(N, c, 100)}  ({size[c]} beneath)")
+            nt = len(N[c].get("tocs_through") or [])
+            print("  " * d + f"[{c}] {short(N, c, 100)}  ({size[c]} beneath, {nt} theories of change pass through)")
             if d < a.depth:
                 walk(c, d + 1, seen | {c})
     print(f"[{a.id}] {N[a.id]['label']}")
@@ -496,6 +507,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("search"); s.add_argument("query"); s.add_argument("-n", type=int, default=12)
     s = sub.add_parser("node"); s.add_argument("id"); s.add_argument("--tocs", type=int, default=10)
+    s.add_argument("--kids", type=int, default=25, help="how many of the steps that feed it to list")
     s = sub.add_parser("up"); s.add_argument("id")
     s = sub.add_parser("down"); s.add_argument("id"); s.add_argument("--depth", type=int, default=2); s.add_argument("--max", type=int, default=10)
     sub.add_parser("top")

@@ -395,13 +395,13 @@
          {
           "id": "x13-a018",
           "label": "Incident response: operators halt or reverse unsafe AI operations",
-          "note": "The 2025 Singapore Consensus identifies off-switches, override protocols, and emergency preparedness as ways to intervene, while the 2026 Singapore Consensus emphasizes incident response and resilience. TAIG, SC25, SC26 and IASR25 describe post-deployment interventions such as restricting access, patching, rolling back or shutting down systems when problems emerge.",
+          "note": "The 2025 Singapore Consensus identifies off-switches, override protocols, and emergency preparedness as ways to intervene, while the 2026 Singapore Consensus emphasizes incident response and resilience. Open Problems in Technical AI Governance, the 2025 Singapore Consensus, the 2026 Singapore Consensus and the International AI Safety Report 2025 describe post-deployment interventions such as restricting access, patching, rolling back or shutting down systems when problems emerge.",
           "children": []
          },
          {
           "id": "x13-a021",
           "label": "AI agents operate within human-authorized limits",
-          "note": "The 2025 Singapore Consensus calls this containment; the 2026 Singapore Consensus describes limiting agents’ autonomy and bounding their intelligence. Anwar et al. (2024) and the 2026 Singapore Consensus motivate safeguards that enforce limits on what autonomous LLM agents can do through their tools and environments. SC26’s Companion Report on Agentic Risk Management (Principles 1–10) and Atlas-gov’s Deployment Safety area describe practical safeguards for designing, deploying, and operating AI agents.",
+          "note": "The 2025 Singapore Consensus calls this containment; the 2026 Singapore Consensus describes limiting agents’ autonomy and bounding their intelligence. Anwar et al. (2024) and the 2026 Singapore Consensus motivate safeguards that enforce limits on what autonomous LLM agents can do through their tools and environments. The 2026 Singapore Consensus’s Companion Report on Agentic Risk Management (Principles 1–10) and the AI Safety Atlas governance chapter’s Deployment Safety area describe practical safeguards for designing, deploying, and operating AI agents.",
           "children": [
            {
             "id": "x13-sandbox",
@@ -554,7 +554,7 @@
              {
               "id": "x13-a012",
               "label": "Safety frameworks: frontier AI developers commit to safety measures triggered by capability thresholds",
-              "note": "CG-gov-RFP, IASR26, Atlas-gov, 80k-LoC, SC25, and GovAI identify company safety frameworks or their assessment as a research area, including whether capability thresholds reliably trigger required safeguards.",
+              "note": "Open Philanthropy's AI governance request for proposals, the International AI Safety Report 2026, the AI Safety Atlas governance chapter, 80k-LoC, the 2025 Singapore Consensus, and GovAI identify company safety frameworks or their assessment as a research area, including whether capability thresholds reliably trigger required safeguards.",
               "children": [
                {
                 "id": "n3vkhv",
@@ -582,13 +582,13 @@
              {
               "id": "x13-a013",
               "label": "Standards and codes of practice: frontier AI developers follow shared standards for managing catastrophic risk",
-              "note": "IASR25, IASR26, Atlas, Atlas-gov, 80k-LoC, CG-gov-RFP, and GovAI identify risk-management practices or safety standards as ways to govern frontier AI development.",
+              "note": "The International AI Safety Report 2025, the International AI Safety Report 2026, Atlas, the AI Safety Atlas governance chapter, 80k-LoC, Open Philanthropy's AI governance request for proposals, and GovAI identify risk-management practices or safety standards as ways to govern frontier AI development.",
               "children": []
              },
              {
               "id": "x13-a015",
               "label": "Frontier AI developers comply with domestic safety law",
-              "note": "CG-gov-RFP, GovAI, Atlas-gov, 80k-careers, IAPS, and Atlas identify domestic policy design and implementation, including licensing and oversight, as ways to make safety requirements enforceable.",
+              "note": "Open Philanthropy's AI governance request for proposals, GovAI, the AI Safety Atlas governance chapter, 80,000 Hours' career reviews, IAPS, and Atlas identify domestic policy design and implementation, including licensing and oversight, as ways to make safety requirements enforceable.",
               "children": [
                {
                 "id": "r3-x13-dom",
@@ -658,7 +658,7 @@
                {
                 "id": "x13-a011",
                 "label": "Chip verification: AI chips prove where they are and what they are used for",
-                "note": "Hardware-enabled mechanisms that report: attestation, location verification and usage logging, so authorities know where chips are and what they run. with On-chip limits, which enforce. From TAIG, Atlas-gov, SC26 and IAPS.",
+                "note": "Hardware-enabled mechanisms that report: attestation, location verification and usage logging, so authorities know where chips are and what they run. with On-chip limits, which enforce. From Open Problems in Technical AI Governance, the AI Safety Atlas governance chapter, the 2026 Singapore Consensus and IAPS.",
                 "children": []
                },
                {
@@ -703,7 +703,7 @@
            {
             "id": "x13-a080",
             "label": "Agent IDs: deployed AI agents' actions are attributable to authenticated identities",
-            "note": "SC25 (§3.2), SC26 (§4.3), the Companion (Traceable Identity and Auditability), and Atlas-gov (Deployment Safety) describe infrastructure for authenticating agents and tracing their actions.",
+            "note": "The 2025 Singapore Consensus (§3.2), the 2026 Singapore Consensus (§4.3), the Companion (Traceable Identity and Auditability), and the AI Safety Atlas governance chapter (Deployment Safety) describe infrastructure for authenticating agents and tracing their actions.",
             "children": []
            }
           ]
@@ -818,7 +818,7 @@
          {
           "id": "x13-a108",
           "label": "Defensive acceleration: protective technologies advance faster than dangerous AI capabilities",
-          "note": "Atlas’s Defensive Acceleration, 80k-LoC’s differential technological development, SC26’s work on the offence–defence balance, and IAPS’s Differential Automation all point to advancing protective technologies ahead of dangerous capabilities.",
+          "note": "Atlas’s Defensive Acceleration, 80k-LoC’s differential technological development, the 2026 Singapore Consensus’s work on the offence–defence balance, and IAPS’s Differential Automation all point to advancing protective technologies ahead of dangerous capabilities.",
           "children": []
          },
          {
@@ -940,7 +940,7 @@
            {
             "id": "x13-a010",
             "label": "Deployment decisions account for risks across the whole AI system",
-            "note": "SC25 §1.4 and SC26 §1.2 describe system safety assessment as examining the whole socio-technical system, including whether developer processes catch and address safety problems.",
+            "note": "The 2025 Singapore Consensus §1.4 and the 2026 Singapore Consensus §1.2 describe system safety assessment as examining the whole socio-technical system, including whether developer processes catch and address safety problems.",
             "children": [
              {
               "id": "r3-x13-a012",
@@ -1034,7 +1034,7 @@
            {
             "id": "x13-a095",
             "label": "Know-your-customer: providers can trace use of their AI systems to the users responsible",
-            "note": "SC25 and SC26 describe usage tracing and logging, TAIG highlights access to downstream user logs, and Atlas-gov identifies model registries and compute know-your-customer checks as tools for regulatory visibility.",
+            "note": "The 2025 Singapore Consensus and the 2026 Singapore Consensus describe usage tracing and logging, Open Problems in Technical AI Governance highlights access to downstream user logs, and the AI Safety Atlas governance chapter identifies model registries and compute know-your-customer checks as tools for regulatory visibility.",
             "children": [
              {
               "id": "r-x13-ctrack-x13-a095",
@@ -1118,7 +1118,7 @@
            {
             "id": "x13-a105",
             "label": "Export controls: restricted actors cannot access advanced AI chips",
-            "note": "IAPS’s work on preserving U.S. leadership and securing advanced U.S. chips, together with Dafoe18 §6.2, motivates enforcing chip access restrictions against smuggling and unauthorized remote use.",
+            "note": "IAPS’s work on preserving U.S. leadership and securing advanced U.S. chips, together with Dafoe's AI Governance: A Research Agenda (2018) §6.2, motivates enforcing chip access restrictions against smuggling and unauthorized remote use.",
             "children": []
            }
           ]
@@ -1187,19 +1187,19 @@
              {
               "id": "x13-a093",
               "label": "Transparency reporting: frontier AI developers disclose safety-relevant information",
-              "note": "IASR26’s documentation and risk reporting frameworks, IAPS’s transparency disclosures for chain-of-thought monitorability, and Atlas-gov’s regulatory visibility all describe ways to inform outsiders through disclosures such as model cards, system cards, and transparency reports.",
+              "note": "The International AI Safety Report 2026’s documentation and risk reporting frameworks, IAPS’s transparency disclosures for chain-of-thought monitorability, and the AI Safety Atlas governance chapter’s regulatory visibility all describe ways to inform outsiders through disclosures such as model cards, system cards, and transparency reports.",
               "children": []
              },
              {
               "id": "x13-a091",
               "label": "Provenance: people can verify where AI-generated content came from",
-              "note": "TAIG (§5.4.2), SC25 (§3.2), SC26 (§4.1), and IASR26 (§3.3) describe tools for detecting, watermarking, or labelling AI-generated content and tracing it to its source model.",
+              "note": "Open Problems in Technical AI Governance (§5.4.2), the 2025 Singapore Consensus (§3.2), the 2026 Singapore Consensus (§4.1), and the International AI Safety Report 2026 (§3.3) describe tools for detecting, watermarking, or labelling AI-generated content and tracing it to its source model.",
               "children": []
              },
              {
               "id": "x13-a092",
               "label": "Independent overseers know how much of frontier AI development is automated",
-              "note": "SC26’s work on awareness of internal deployments (4.1) and oversight of automated frontier AI development, together with IAPS’s Ensure Oversight of Development and Differential Automation, motivates tracking how much AI research and development is done by systems used inside labs.",
+              "note": "The 2026 Singapore Consensus’s work on awareness of internal deployments (4.1) and oversight of automated frontier AI development, together with IAPS’s Ensure Oversight of Development and Differential Automation, motivates tracking how much AI research and development is done by systems used inside labs.",
               "children": []
              },
              {
@@ -1211,7 +1211,7 @@
            {
             "id": "x13-a110",
             "label": "Liability: AI developers are legally liable for harms they cause",
-            "note": "CG-gov-RFP identifies law as a governance tool, while 80k-LoC and IASR26 specifically highlight liability for AI harms; the law-following AI strand named by 80k-power is already covered by node 58.",
+            "note": "Open Philanthropy's AI governance request for proposals identifies law as a governance tool, while 80k-LoC and the International AI Safety Report 2026 specifically highlight liability for AI harms; the law-following AI strand named by 80k-power is already covered by node 58.",
             "children": []
            },
            {
@@ -1234,7 +1234,7 @@
          {
           "id": "x13-a117",
           "label": "Decisions about frontier AI are made under a legitimate mandate",
-          "note": "This covers who is entitled to make decisions about frontier AI and how decision-makers answer to those affected (Atlas-gov: Accountability; Dafoe18: §4.1.4, Advisors and Collective Action).",
+          "note": "This covers who is entitled to make decisions about frontier AI and how decision-makers answer to those affected (the AI Safety Atlas governance chapter: Accountability; Dafoe's AI Governance: A Research Agenda (2018): §4.1.4, Advisors and Collective Action).",
           "children": []
          }
         ]
@@ -1308,7 +1308,7 @@
            {
             "id": "x13-a115",
             "label": "People can form judgments free from AI-enabled manipulation",
-            "note": "IASR26, IASR25 and Dafoe18 identify threats to autonomy and public opinion, while 80k-power, 80k-problems and SC26 point to reasoning tools, decision support and AI literacy as ways to protect independent judgment.",
+            "note": "The International AI Safety Report 2026, the International AI Safety Report 2025 and Dafoe's AI Governance: A Research Agenda (2018) identify threats to autonomy and public opinion, while 80k-power, 80,000 Hours' problem profiles and the 2026 Singapore Consensus point to reasoning tools, decision support and AI literacy as ways to protect independent judgment.",
             "children": []
            }
           ]
@@ -1714,7 +1714,7 @@
          {
           "id": "x13-a111",
           "label": "AI regulation responds to informed public preferences",
-          "note": "Dafoe18’s Public Opinion and Regulation, GovAI’s Survey Research, and 80k-careers’ US electoral politics and congressional staffing entries highlight how public views are measured and translated into AI policy.",
+          "note": "Dafoe's AI Governance: A Research Agenda (2018)’s Public Opinion and Regulation, GovAI’s Survey Research, and 80,000 Hours' career reviews’ US electoral politics and congressional staffing entries highlight how public views are measured and translated into AI policy.",
           "children": []
          }
         ]
@@ -1759,7 +1759,7 @@
        {
         "id": "x13-a114",
         "label": "Researchers across countries have equitable access to AI compute",
-        "note": "Equitable access to compute lets researchers across countries help create AI’s benefits, as discussed in IASR25 §2.3.2, TAIG §4.2.1, and Dafoe18 §5.",
+        "note": "Equitable access to compute lets researchers across countries help create AI’s benefits, as discussed in the International AI Safety Report 2025 §2.3.2, Open Problems in Technical AI Governance §4.2.1, and Dafoe's AI Governance: A Research Agenda (2018) §5.",
         "children": []
        }
       ]
@@ -1777,7 +1777,7 @@
          {
           "id": "x13-a102",
           "label": "Society recognises which digital minds have moral status",
-          "note": "80k-problems names the moral status of digital minds directly, while SC25 places questions about AI as autonomous entities under societal resilience research.",
+          "note": "80,000 Hours' problem profiles names the moral status of digital minds directly, while the 2025 Singapore Consensus places questions about AI as autonomous entities under societal resilience research.",
           "children": []
          },
          {
@@ -1822,7 +1822,7 @@
          {
           "id": "x13-a103",
           "label": "AI's environmental footprint is measured",
-          "note": "TAIG §8.3 and IASR25 §2.3.4 identify AI's environmental impacts as an area of assessment, including its energy use, water use, and carbon emissions.",
+          "note": "Open Problems in Technical AI Governance §8.3 and the International AI Safety Report 2025 §2.3.4 identify AI's environmental impacts as an area of assessment, including its energy use, water use, and carbon emissions.",
           "children": []
          }
         ]
@@ -2227,7 +2227,7 @@
          {
           "id": "x13-a027",
           "label": "Oversight bodies can verify compute use in frontier AI development",
-          "note": "TAIG (§§3.2.1, 3.2.2, 5.2.2), SC25 (§3.2), SC26 (§4.1), and Atlas-gov identify hardware thresholds, workload classification, chip tracking, and cloud monitoring as tools for making frontier compute use verifiable.",
+          "note": "Open Problems in Technical AI Governance (§§3.2.1, 3.2.2, 5.2.2), the 2025 Singapore Consensus (§3.2), the 2026 Singapore Consensus (§4.1), and the AI Safety Atlas governance chapter identify hardware thresholds, workload classification, chip tracking, and cloud monitoring as tools for making frontier compute use verifiable.",
           "children": [
            {
             "id": "r-x13-ctrack-x13-a027",
@@ -2238,12 +2238,12 @@
          {
           "id": "x13-a028",
           "label": "Third-party auditing: independent auditors' findings on frontier AI development are verifiable",
-          "note": "80k-LoC, CG-gov-RFP, TAIG, SC25, and 80k-power identify third-party audits, verifiable findings, audit techniques and benchmarks, or safeguards against tampering as priorities.",
+          "note": "80k-LoC, Open Philanthropy's AI governance request for proposals, Open Problems in Technical AI Governance, the 2025 Singapore Consensus, and 80k-power identify third-party audits, verifiable findings, audit techniques and benchmarks, or safeguards against tampering as priorities.",
           "children": [
            {
             "id": "x13-a024",
             "label": "Independent evaluators have secure access to frontier AI models for in-depth evaluation",
-            "note": "The 2025 Singapore Consensus and the 2026 Singapore Consensus identify secure evaluation infrastructure as the tools and protocols that give third-party auditors deep model access without compromising security or exposing proprietary information. TAIG, SC25, SC26 and Atlas-gov describe access arrangements and evaluation infrastructure that let outside researchers and auditors scrutinise models, datasets and usage logs while protecting security and privacy.",
+            "note": "The 2025 Singapore Consensus and the 2026 Singapore Consensus identify secure evaluation infrastructure as the tools and protocols that give third-party auditors deep model access without compromising security or exposing proprietary information. Open Problems in Technical AI Governance, the 2025 Singapore Consensus, the 2026 Singapore Consensus and the AI Safety Atlas governance chapter describe access arrangements and evaluation infrastructure that let outside researchers and auditors scrutinise models, datasets and usage logs while protecting security and privacy.",
             "children": []
            }
           ]
@@ -2251,13 +2251,13 @@
          {
           "id": "x13-a025",
           "label": "Third parties can verify claims about frontier AI development",
-          "note": "TAIG, Dafoe18, SC26, IAPS, Atlas-gov, and CG-gov-RFP identify ways for independent parties to check claims about training, model properties, audits, and compliance with rules or agreements.",
+          "note": "Open Problems in Technical AI Governance, Dafoe's AI Governance: A Research Agenda (2018), the 2026 Singapore Consensus, IAPS, the AI Safety Atlas governance chapter, and Open Philanthropy's AI governance request for proposals identify ways for independent parties to check claims about training, model properties, audits, and compliance with rules or agreements.",
           "children": []
          },
          {
           "id": "x13-a026",
           "label": "Oversight bodies know who supplies the resources used in frontier AI development",
-          "note": "TAIG (Ecosystem Monitoring; §8.4 Supply Chain Mapping), SC25 (§3.2), SC26 (§4.1), and Atlas-gov (Tracking) describe mapping AI ecosystem actors, resource flows, and chokepoints.",
+          "note": "Open Problems in Technical AI Governance (Ecosystem Monitoring; §8.4 Supply Chain Mapping), the 2025 Singapore Consensus (§3.2), the 2026 Singapore Consensus (§4.1), and the AI Safety Atlas governance chapter (Tracking) describe mapping AI ecosystem actors, resource flows, and chokepoints.",
           "children": []
          },
          {
