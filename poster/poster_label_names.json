@@ -1,13 +1,7 @@
 {
- "_about": "Shorter names for labels on the poster only (Jason, 2026-12-22). Each phrase is replaced wherever it appears in a label; the map's own node names are unchanged, and the label editor still matches labels by their original wording. Short names match a whole label only (2026-12-23: the risk names read as goals, so a risk does not seem to flow into \"AI goes well\").",
+ "_about": "Shorter names for labels on the poster only (Jason, 2026-12-22). Each phrase is replaced wherever it appears in a label; the map's own node names are unchanged, and the label editor still matches labels by their original wording. Short names match a whole label only (2026-12-23: the two risk branches read as goals, \"Reduce X-risk\" and \"Reduce S-risk\", so a risk does not seem to flow into \"AI goes well\").",
  "AI systems are not capable enough to overpower or evade humans": "AI stays weaker than humans",
  "Attackers cannot get models with dangerous capabilities": "Attackers cannot access dangerous models",
- "X-risk": "Avoid X-risk",
- "S-risk": "Avoid S-risk",
- "Loss of control": "Avoid loss of control",
- "Misuse": "Avoid misuse",
- "Concentration of power": "Avoid concentration of power",
- "Accidents": "Avoid accidents",
- "Disempowerment": "Avoid disempowerment",
- "War": "Avoid war"
+ "X-risk": "Reduce X-risk",
+ "S-risk": "Reduce S-risk"
 }

@@ -1338,7 +1338,7 @@ def render(cv, G, design, inches, dpi, out, png_only):
             if "_names" not in ST:
                 ST["_names"] = {k_: v_ for k_, v_ in json.load(open(ST["label_names"])).items() if not k_.startswith("_")}
             t_ = l["txt"]
-            if t_ in ST["_names"]:                           # a whole label ("Misuse" -> "Avoid misuse")
+            if t_ in ST["_names"]:                           # a whole label ("X-risk" -> "Reduce X-risk")
                 t_ = ST["_names"][t_]
             else:                                            # a long phrase inside a label
                 for o_, n_ in ST["_names"].items():
@@ -1587,7 +1587,7 @@ def render(cv, G, design, inches, dpi, out, png_only):
         u = math.hypot(hx, hy) or 1
         bx, by = hx + 0.07 * hx / u, hy + 0.07 * hy / u
         key = "B:" + b["name"]
-        bname_ = ST.get("_names", {}).get(b["name"], b["name"])   # poster-only name ("X-risk" -> "Avoid X-risk")
+        bname_ = ST.get("_names", {}).get(b["name"], b["name"])   # poster-only name ("X-risk" -> "Reduce X-risk")
         if key in manual:
             bx, by = manual[key]["x"], manual[key]["y"]
         fsb = f * ST.get("branch_scale", 1.0) * (18 + 24 * (b["size"] / total) ** 0.5)
