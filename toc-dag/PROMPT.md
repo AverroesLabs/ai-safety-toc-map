@@ -82,7 +82,6 @@ A step may join the map in two places (two "leads to" links) when it serves two 
 - **Downstream**: from each place their steps join, follow `up` to "AI goes well" and include the steps on the way (kind `map`). Take the main route; add another route `up` prints only when their work is aimed at that branch too (a biosecurity evaluation project serves Misuse as well as Loss of control). Keep every hand-built step (kind "hand-built" in `node`) and the first map step above each join. A run of model-made group steps in between can be shortened to one link with `"via": n`, the number of steps skipped; it is drawn as a dotted "+n steps" link. A step from one source in the middle of such a run stays in the graph, with a `via` link on each side.
 - A map step that fills a gap between two of their steps needs no route of its own: link it on to their next step, as in `examples/partial.json`. Draw it in the order their theory of change runs, even where the map files it beneath one of their steps.
 - **Nothing from the side**, with one exception. Every step in the graph is theirs, one their work relies on, or a map step on the route from their steps to the top. A step their work relies on may come from the map: when a map step states a precondition one of their steps needs ("more meaningful jobs exist for alignment researchers" for "graduates join interpretability teams"), use it instead of writing a bridge, feeding that step from the side, with no route of its own. Never add map steps that are only alternatives to their work or neighbours of it.
-- Keep the graph readable: about 8 to 30 steps in all.
 
 ## 4. Write the DAG and draw it
 
@@ -111,7 +110,7 @@ Rules for the file:
 
 Then run `python3 toc-dag/tocmap.py render my-toc.json --out my-toc.html` and open the HTML. Each map step in the drawing has a + button that adds everything in the map that feeds it, and the added steps have their own, so the reader can keep opening layers (− closes them). It also writes `my-toc.mmd`, a Mermaid version. `render` checks the file first: it stops on unknown IDs, missing nodes and cycles, puts in the map's exact label for each map step, and warns about steps that lead nowhere. Fix what it reports before you show the result.
 
-Worked examples are in `toc-dag/examples/`: one step (`single.json`), part of a theory of change (`partial.json`) and a full one (`full.json`).
+Worked examples are in `toc-dag/examples/`: one step (`single.json`), part of a theory of change (`partial.json`), a full one (`full.json`), and a whole project's theory of change written as prose (`averroes-input.md`, the text exactly as given, and `averroes.json`, the graph made from it).
 
 ## 5. Tell them, in plain words
 

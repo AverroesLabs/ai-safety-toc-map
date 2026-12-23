@@ -234,22 +234,28 @@ def cmd_top(a, N, parents, kids, size):
 
 
 # --- render ---------------------------------------------------------------------------------------------------------
-STY = {"user": ("#DCE6F2", "#34557F", ""), "map": ("#F4F4F5", "#6e6e75", ""), "bridge": ("#ffffff", "#7D5A73", "5,4"),
-       "goal": ("#ffffff", "#1d1d1f", "")}
+# In the Averroes Labs site's figure style (averroeslabs.org): white boxes with black hairlines, the user's own steps in
+# the site's green with a faint tint, missing steps dashed, the goal heavy, steps opened from the map grey and dotted.
+STY = {"user": ("#eef4f0", "#1f6b3a", ""), "map": ("#ffffff", "#000000", ""), "bridge": ("#ffffff", "#000000", "5,4"),
+       "goal": ("#ffffff", "#000000", "")}
 # The page `render` writes. The drawing is made in the page (left to right, layered, with waypoint lanes for long
 # links, median placement and aimed arrow ends), so it can be redrawn when the reader opens (+) or closes (−) a step.
 PAGE = r'''<!doctype html><html lang="en"><head><meta charset="utf-8"><title>@TITLE@</title>
-<style>html{color-scheme:light}body{background:#fff;font:15px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1d1d1f;margin:24px}
-.wrap{overflow:auto;border:1px solid #e2e2e6;border-radius:8px;padding:10px}.lg span{display:inline-block;width:14px;height:14px;border-radius:4px;margin:0 6px -2px 14px}
-.lg span:first-child{margin-left:0}.hint{color:#5a5a60;font-size:13px;margin-top:-6px}.tg{cursor:pointer}.tg:hover rect{fill:#e9eef6}</style></head><body>
-<h1 style="font-size:22px">@TITLE@</h1>@SUMMARY@@LEGEND@<div class="wrap" id="wrap"></div>@NOTES@
-<p style="color:#5a5a60;font-size:13px">Arrows mean "leads to". Built against the Averroes Labs map of AI safety theories of change.</p>
+<link rel="stylesheet" href="https://averroeslabs.org/ai-safety-toc-map/files/site.css">
+<style>html{color-scheme:light}body{background:#fff;font:17px/1.55 "LM Roman","Latin Modern Roman","CMU Serif","Times New Roman",serif;color:#000;margin:32px auto;max-width:76rem;padding:0 1.5rem;-webkit-font-smoothing:antialiased}
+h1{font-family:"LM Roman Display","LM Roman","Latin Modern Roman","CMU Serif",serif;font-weight:400;font-size:2rem;line-height:1.15;margin:0 0 1.2rem}
+h2{font-weight:700;font-size:1.1rem;margin:1.6rem 0 .4rem}p{max-width:46rem}a{color:#000;text-decoration-color:#1f6b3a;text-underline-offset:3px}
+.wrap{overflow:auto;border:0.6px solid #000;padding:10px}.lg span{display:inline-block;width:14px;height:14px;margin:0 6px -2px 14px}
+.lg span:first-child{margin-left:0}.hint{color:#4d4d4d;font-size:14px;margin-top:-6px}.tg{cursor:pointer}.tg:hover rect{fill:#f5f5f3}
+.foot{color:#4d4d4d;font-size:14px;border-top:0.6px solid #000;padding-top:.5rem;margin-top:2rem}</style></head><body>
+<h1>@TITLE@</h1>@SUMMARY@@LEGEND@<div class="wrap" id="wrap"></div>@NOTES@
+<p class="foot">Arrows mean "leads to". Built against the <a href="https://averroeslabs.org/ai-safety-toc-map/">Averroes Labs map of AI safety theories of change</a>.</p>
 <script>
 const D = @DATA@;
 const M = D.map, MI = {}; M.id.forEach((x, i) => MI[x] = i);
 let nodes = D.nodes.map(n => ({...n})), edges = D.edges.map(([a, b, v]) => ({a, b, via: v}));
-const STY = {user: ["#DCE6F2", "#34557F", ""], map: ["#F4F4F5", "#6e6e75", ""], bridge: ["#ffffff", "#7D5A73", "5,4"],
-             goal: ["#ffffff", "#1d1d1f", ""], more: ["#FBFBFC", "#a1a1aa", "2,3"]};
+const STY = {user: ["#eef4f0", "#1f6b3a", ""], map: ["#ffffff", "#000000", ""], bridge: ["#ffffff", "#000000", "5,4"],
+             goal: ["#ffffff", "#000000", ""], more: ["#ffffff", "#9a9a9a", "2,3"]};
 const opened = new Set();
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 const kidsOf = n => n.map_id && MI[n.map_id] !== undefined ? M.kids[MI[n.map_id]] : [];
@@ -345,8 +351,8 @@ function draw() {
   };
   Object.entries(outp).forEach(([x, ks]) => aim(ks, x, k => mid[paths[k].p[1]], "o"));
   Object.entries(inp).forEach(([x, ks]) => aim(ks, x, k => paths[k].p.length > 2 ? mid[paths[k].p[paths[k].p.length - 2]] : py[k + "o"], "i"));
-  const o = [`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">`,
-    '<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#666"/></marker></defs>'];
+  const o = [`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" font-family="LM Roman, Latin Modern Roman, CMU Serif, Times New Roman, serif">`,
+    '<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#000"/></marker></defs>'];
   paths.forEach(({p, e}, k) => {
     const a = p[0], b = p[p.length - 1];
     if (col[b] <= col[a]) return;   // only a cycle could do this; render refuses cycles in the file
@@ -360,9 +366,9 @@ function draw() {
     }
     const ka = N[a].kind, kb = N[b].kind;
     const dash = ka === "bridge" || kb === "bridge" ? ' stroke-dasharray="5,4"' : e.via ? ' stroke-dasharray="2,3"' : "";
-    const stroke = ka === "more" ? "#b4b4bb" : "#777";
-    o.push(`<path d="${dp}" fill="none" stroke="${stroke}" stroke-width="1.4"${dash} marker-end="url(#ar)"/>`);
-    if (e.via) o.push(`<text x="${(pts[0][0] + pts[1][0]) / 2}" y="${(pts[0][1] + pts[1][1]) / 2 - 5}" font-size="11" text-anchor="middle" fill="#5a5a60">+${e.via} steps</text>`);
+    const stroke = ka === "more" ? "#9a9a9a" : "#000";
+    o.push(`<path d="${dp}" fill="none" stroke="${stroke}" stroke-width="0.9"${dash} marker-end="url(#ar)"/>`);
+    if (e.via) o.push(`<text x="${(pts[0][0] + pts[1][0]) / 2}" y="${(pts[0][1] + pts[1][1]) / 2 - 5}" font-size="12" text-anchor="middle" fill="#4d4d4d">+${e.via} steps</text>`);
   });
   const wrap = t => { const out = []; let line = "";
     t.split(" ").forEach(w => { if ((line + " " + w).trim().length > 30) { if (line) out.push(line); line = w; } else line = (line + " " + w).trim(); });
@@ -370,18 +376,18 @@ function draw() {
   nodes.forEach(n => {
     const x = cx0(n.id), y = top(n.id);
     const k = !succ[n.id].length && n.kind === "map" ? "goal" : n.kind;
-    const [fill, line, dash] = STY[k] || STY.user, sw = k === "goal" ? 2.6 : n.kind === "user" ? 2 : 1.2;
+    const [fill, line, dash] = STY[k] || STY.user, sw = k === "goal" ? 2.4 : n.kind === "user" ? 1.6 : 0.8;
     const tip = n.label + (n.note ? " — " + n.note : "") + (n.kind === "more" ? ` (opened from the map; ${n.size} steps beneath it)` : "");
-    o.push(`<g><title>${esc(tip)}</title><rect x="${x}" y="${y}" width="${BW}" height="${BH}" rx="12" fill="${fill}" stroke="${line}" stroke-width="${sw}"${dash ? ` stroke-dasharray="${dash}"` : ""}/>`);
+    o.push(`<g><title>${esc(tip)}</title><rect x="${x}" y="${y}" width="${BW}" height="${BH}" rx="4" fill="${fill}" stroke="${line}" stroke-width="${sw}"${dash ? ` stroke-dasharray="${dash}"` : ""}/>`);
     const ls = wrap(n.label), c0 = y + BH / 2 - (ls.length - 1) * 7.5;
-    ls.forEach((l, i) => o.push(`<text x="${x + BW / 2}" y="${c0 + i * 15 + 4.5}" font-size="12.5" text-anchor="middle" fill="${n.kind === "more" ? "#3f3f46" : "#1d1d1f"}">${esc(l)}</text>`));
+    ls.forEach((l, i) => o.push(`<text x="${x + BW / 2}" y="${c0 + i * 15 + 4.5}" font-size="12.5" text-anchor="middle" fill="${n.kind === "more" ? "#4d4d4d" : "#000"}">${esc(l)}</text>`));
     o.push("</g>");
     const nk = kidsOf(n).length;
     if (nk) {   // open or close what feeds it
       const t = opened.has(n.id) ? "−" : "+" + nk, w = 12 + 7 * t.length;
       o.push(`<g class="tg" data-id="${esc(n.id)}"><title>${opened.has(n.id) ? "Close what was opened here" : "Show everything in the map that feeds this step (" + nk + ")"}</title>` +
-             `<rect x="${x + 8}" y="${y - 9}" width="${w}" height="18" rx="9" fill="#fff" stroke="#8a8a93"/>` +
-             `<text x="${x + 8 + w / 2}" y="${y + 4}" font-size="12" text-anchor="middle" fill="#34557F">${t}</text></g>`);
+             `<rect x="${x + 8}" y="${y - 9}" width="${w}" height="18" rx="0" fill="#fff" stroke="#000" stroke-width="0.6"/>` +
+             `<text x="${x + 8 + w / 2}" y="${y + 4}" font-size="12" text-anchor="middle" fill="#000">${t}</text></g>`);
     }
   });
   o.push("</svg>");
@@ -466,11 +472,11 @@ def cmd_render(a, N, parents, kids, size):
          "more": [max(0, len(kids[x]) - len([c for c in top_kids.get(x, []) if c in idx])) for x in ids]}
     data = {"nodes": [{k: n.get(k) for k in ("id", "label", "kind", "map_id", "note") if n.get(k) is not None} for n in d["nodes"]],
             "edges": [[x, y, via.get((x, y), 0)] for x, y in E], "map": M}
-    legend = ('<p class="lg"><span style="background:#DCE6F2;border:2px solid #34557F"></span>Your steps '
-              '<span style="background:#F4F4F5;border:1px solid #6e6e75"></span>Steps already in the map '
-              '<span style="background:#fff;border:1px dashed #7D5A73"></span>Missing steps written to connect them '
-              '<span style="background:#fff;border:2.6px solid #1d1d1f"></span>Where the map ends '
-              '<span style="background:#FBFBFC;border:1px dotted #a1a1aa"></span>Opened from the map</p>'
+    legend = ('<p class="lg"><span style="background:#eef4f0;border:1.6px solid #1f6b3a"></span>Your steps '
+              '<span style="background:#fff;border:0.8px solid #000"></span>Steps already in the map '
+              '<span style="background:#fff;border:1px dashed #000"></span>Missing steps written to connect them '
+              '<span style="background:#fff;border:2.4px solid #000"></span>Where the map ends '
+              '<span style="background:#fff;border:1px dotted #9a9a9a"></span>Opened from the map</p>'
               '<p class="hint">Press <b>+</b> on a map step to add everything in the map that feeds it; the added steps can be opened in turn. <b>−</b> closes them again.</p>')
     notes = "".join(f"<li><b>{html.escape(n['label'])}</b>: {html.escape(n['note'])}</li>" for n in d["nodes"] if n.get("note"))
     summary = "".join(f"<p>{html.escape(p)}</p>" for p in d.get("summary", []))
