@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Collective Theory of Change of AI Safety: the map and the data</title>
+<meta name="description" content="Every theory of change for AI safety we could find, joined into one map: a poster, an interactive map of 217,000 steps, the raw data with each theory of change drawn as a graph, prompts for using the map with your own AI, and the data and code.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ag-grid-community@32.3.3/styles/ag-grid.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ag-grid-community@32.3.3/styles/ag-theme-quartz.css">
+<style>
+:root{--fg:#1d1d1f;--muted:#5a5a60;--rule:#e2e2e6;--link:#34557F;--soft:#f6f7f9;--sans:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 var(--sans);color:var(--fg);background:#fff}
+a{color:var(--link)}
+header.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+header.top nav{max-width:1240px;margin:0 auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap}
+header.top .brand{font-weight:700;margin-right:auto;text-decoration:none;color:var(--fg)}
+header.top nav a.sec{text-decoration:none;font-size:.95rem;color:var(--muted)}
+header.top nav a.sec:hover{color:var(--fg)}
+main{max-width:1240px;margin:0 auto;padding:0 1.2rem 4rem}
+.hero{padding:2.2rem 0 .6rem}
+.hero > p{max-width:820px}
+.hero h1{font-size:2.1rem;line-height:1.15;margin:0 0 .6rem}
+.hero p{color:#3a3a40;margin:.4rem 0}
+section.part{padding:2.4rem 0 .5rem;border-top:1px solid var(--rule);margin-top:2rem;scroll-margin-top:3.5rem}
+section.part h2{font-size:1.45rem;margin:0 0 .3rem}
+section.part .sub{color:var(--muted);margin:0 0 1rem;max-width:820px}
+.poster{position:relative;border-radius:12px;overflow:hidden;background:#0b0e1a}
+.poster img{display:block;width:100%;height:auto;cursor:zoom-in}
+.poster.light{background:#fff;border:1px solid var(--rule)}
+.tools{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.6rem 0}
+.btn{font:inherit;font-size:.9rem;padding:.4rem .8rem;border:1px solid var(--rule);border-radius:8px;background:#fff;cursor:pointer;color:var(--fg);text-decoration:none}
+.btn:hover{background:var(--soft)}
+.btn.on{background:#1d1d1f;color:#fff;border-color:#1d1d1f}
+.frame{width:100%;height:860px;border:1px solid var(--rule);border-radius:12px;display:block}
+.uses{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:1rem 0}
+@media (max-width:860px){.uses{grid-template-columns:1fr}}
+.uses .prompt{max-height:none}
+.uses h3{font-size:1rem;margin:0 0 .3rem}
+.uses p{margin:.2rem 0 .5rem;font-size:.92rem;color:#3a3a40}
+table.files{border-collapse:collapse;width:100%;font-size:.93rem;margin:.6rem 0}
+table.files td,table.files th{border-bottom:1px solid var(--rule);padding:.45rem .5rem;text-align:left;vertical-align:top}
+table.files th{font-weight:600;color:#3a3a40}
+.inmap a{cursor:pointer}
+.dv-bar{display:flex;flex-wrap:wrap;gap:.5rem .6rem;align-items:center;margin:.4rem 0 .7rem}
+.dv-bar input[type=search]{flex:1 1 280px;font:inherit;font-size:.95rem;padding:.45rem .7rem;border:1px solid var(--rule);border-radius:8px}
+.dv-bar select{font:inherit;font-size:.88rem;padding:.38rem .4rem;border:1px solid var(--rule);border-radius:8px;background:#fff;max-width:200px}
+.dv-bar label.ck{font-size:.88rem;color:var(--muted);display:flex;gap:.3rem;align-items:center}
+.dv{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:14px}
+@media (max-width:980px){.dv{grid-template-columns:1fr}}
+#grid{height:600px;width:100%}
+.ag-theme-quartz{--ag-font-family:var(--sans);--ag-font-size:13.5px;--ag-header-background-color:#f6f7f9;--ag-row-hover-color:#f2f6fb;--ag-selected-row-background-color:#e6eef8;--ag-border-radius:10px;--ag-wrapper-border-radius:10px}
+.detail{border:1px solid var(--rule);border-radius:10px;padding:14px 16px;height:600px;overflow:auto;background:#fff;font-size:.92rem}
+.detail h3{font-size:1.02rem;margin:0 0 .3rem;line-height:1.3}
+.detail .meta{color:var(--muted);font-size:.85rem;margin-bottom:.6rem}
+.detail blockquote{margin:.5rem 0;padding:.5rem .8rem;border-left:3px solid #c9ced6;background:var(--soft);border-radius:0 6px 6px 0}
+.detail .h{font-weight:600;font-size:.85rem;color:#3a3a40;margin:.9rem 0 .3rem;text-transform:uppercase;letter-spacing:.04em}
+.detail ul.links{list-style:none;padding:0;margin:0}
+.detail ul.links li{margin:.25rem 0;padding:.3rem .5rem;background:#f4f7fb;border-radius:6px}
+.detail ul.links li .ar{color:var(--muted);margin:0 .35rem}
+.detail .empty{color:var(--muted)}
+.detail .dag svg{display:block;width:100%;height:auto}
+.detail .dag{margin:.3rem 0}
+.minibtn{font:600 .78rem var(--sans);padding:.15rem .5rem;border:1px solid var(--rule);border-radius:6px;background:#fff;cursor:pointer;margin-left:.4rem;text-transform:none;letter-spacing:0}
+dialog.big{border:0;border-radius:12px;padding:18px 22px;max-width:min(1100px,94vw);width:94vw;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+dialog.big::backdrop{background:rgba(20,22,30,.45)}
+dialog.big svg{display:block;width:100%;height:auto}
+.chip{display:inline-block;font-size:.75rem;padding:.05rem .45rem;border-radius:999px;background:#eef0f3;color:#44444a;margin:.1rem .25rem .1rem 0}
+.count{font-size:.9rem;color:var(--muted)}
+.prompt{position:relative;background:#0f1320;color:#e8eaf0;border-radius:12px;padding:16px 18px;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap;max-height:420px;overflow:auto}
+.prompt .copy{position:absolute;top:10px;right:10px;font:600 .8rem var(--sans);background:#fff;color:#1d1d1f;border:0;border-radius:6px;padding:.3rem .6rem;cursor:pointer}
+.note{font-size:.88rem;color:var(--muted)}
+footer{border-top:1px solid var(--rule);margin-top:3rem;padding:1.2rem 0;color:var(--muted);font-size:.88rem}
+</style>
+<script>
+if (location.protocol === "file:") document.addEventListener("DOMContentLoaded", () => {
+  const d = document.createElement("div");
+  d.style.cssText = "background:#fff4d6;border:1px solid #ecd9a0;padding:10px 14px;margin:10px;border-radius:8px;font:15px/1.4 sans-serif";
+  d.innerHTML = "This page loads its data from files next to it, which browsers block when a page is opened straight from disk. " +
+    "Serve the folder instead: run <code>python3 -m http.server --directory site/public 8000</code> and open <a href=\"http://localhost:8000/\">http://localhost:8000/</a>.";
+  document.body.prepend(d);
+});
+</script>
+</head>
+<body>
+<header class="top"><nav>
+  <a class="brand" href="#">The Collective Theory of Change of AI Safety</a>
+  <a class="sec" href="#intro">Introduction</a>
+  <a class="sec" href="#data">Raw data</a>
+  <a class="sec" href="#yours">Prompts</a>
+</nav></header>
+<main>
+<section class="hero" id="intro">
+  <h1>The Collective Theory of Change of AI Safety</h1>
+  <p>We collected every Theory of Change (ToC) on the internet that had something to do with AI safety. You can visualize this data, as we did below, search the data to find ToCs relevant to your work, or expand your own ToC and see how it might fit into the wider AI safety community.</p>
+  <p>On this page you can see a visualization of the processed data, interact with the processed data, and view a database of the raw data. Elsewhere you can read <a href="TODO-blog-post">how the data was processed</a> and <a href="https://github.com/AverroesLabs/ai-safety-toc-map">download the data</a> yourself.</p>
+  <div class="tools"><button class="btn on" data-pv="day" type="button">Light</button><button class="btn" data-pv="night" type="button">Dark</button>
+    <a class="btn" id="psvg" href="https://github.com/AverroesLabs/ai-safety-toc-map/releases/download/v1.0/poster-day.pdf" target="_blank" rel="noopener">Print file (PDF, A0)</a></div>
+  <div class="poster light" id="pbox"><a id="plink" href="files/poster-day.png" target="_blank" rel="noopener"><img id="pimg" src="files/poster-day.webp" alt="Poster of the whole map: lines branching out of 'AI goes well' into areas such as loss of control, misuse and flourishing, with example first steps listed down both sides"></a></div>
+  <iframe class="frame" id="explorer" src="explore.html?v=3" title="Interactive map of AI safety theories of change" loading="lazy"></iframe>
+  <p class="sub" style="margin-top:1.2rem">Download the map: <a href="https://github.com/AverroesLabs/ai-safety-toc-map/raw/main/data/toc-graph.json.gz">toc-graph.json.gz</a> (65 MB, gzipped JSON; <a href="https://github.com/AverroesLabs/ai-safety-toc-map/blob/main/data/README.md">format</a>).</p>
+</section>
+
+<section class="part" id="data">
+  <h2>Raw data</h2>
+  <p class="sub">Here is the raw data of each link and the ToCs we extracted from it.</p>
+  <div class="dv-bar">
+    <input id="q" type="search" placeholder="Search titles, authors and organisations…" aria-label="Search the table">
+    <span id="sel"></span>
+    <label class="ck"><input type="checkbox" id="hassteps"> with extracted steps</label>
+    <label class="ck"><input type="checkbox" id="deep"> search passages too</label>
+    <button class="btn" id="dl" type="button">Download CSV</button>
+  </div>
+  <div class="count" id="count">Loading…</div>
+  <div class="note" id="onlybar" style="display:none;background:#eef3f9;border:1px solid #d5e1ee;border-radius:8px;padding:.4rem .7rem;margin:.3rem 0"></div>
+  <div class="dv">
+    <div id="grid" class="ag-theme-quartz"></div>
+    <div class="detail" id="detail"></div>
+  </div>
+  <p class="note">Download the data: <a href="https://github.com/AverroesLabs/ai-safety-toc-map/releases/latest">tocs.csv</a> (theories of change and passages) and <a href="https://github.com/AverroesLabs/ai-safety-toc-map/releases/latest">graphs.zip</a> (the extracted graphs).</p>
+</section>
+
+<section class="part" id="yours">
+  <h2>Prompts</h2>
+  <p class="sub">Please download and explore the data yourself, or have your agent do it. Here are two prompts that might be useful in exploring or using the data.</p>
+  <div class="uses">
+    <div><h3>Search the map</h3>
+      <p>Find sources and ToCs related to a topic you are interested in.</p>
+      <div class="prompt"><button class="copy" type="button">Copy</button>Use toc-dag/tocmap.py in this repository (toc-dag/PROMPT.md explains it) to search the Averroes Labs map of AI safety theories of change for the topic below. Try several wordings and open the best matches with `node`. Report the steps the map holds on this topic, grouped by approach; for each, who proposed it (with links to their sources), how many theories of change pass through it, and its routes up to "AI goes well". Say where the field agrees and where a step rests on one author. Only report what the tool shows.
+
+Topic:
+&lt;for example: monitoring AI agents' chain of thought&gt;</div></div>
+    <div><h3>Fill out your theory of change</h3>
+      <p>If you have a partial ToC, even just a single node, you can use the existing data to fill out your ToC.</p>
+      <div class="prompt"><button class="copy" type="button">Copy</button>Read toc-dag/PROMPT.md in this repository and follow it to fill out my theory of change using the Averroes Labs map of AI safety theories of change. Use toc-dag/tocmap.py for every fact about the map; do not guess what is in it. Where my theory of change skips a step, use a step another author wrote if the map has one, and only write your own when it does not. Draw the result with `python3 toc-dag/tocmap.py render`, open the HTML file, and tell me in plain words where my work plugs in, what it leads to, which steps you filled in and from whom, and what the map does not cover.
+
+My project or theory of change (one step, part of a theory of change, or all of it):
+&lt;describe it here&gt;</div></div>
+  </div>
+</section>
+
+<dialog class="big" id="bigdag"><div style="display:flex;justify-content:space-between;align-items:center;gap:1rem"><h3 id="bigtitle" style="margin:0;font-size:1.05rem"></h3><button class="btn" type="button" onclick="this.closest('dialog').close()">Close</button></div><div id="bigbody"></div>
+<p class="note">Square boxes are work someone does, rounded boxes are changes in the world, and the heavy outline is the author's goal. Arrows mean "leads to".</p></dialog>
+<footer><a href="https://averroeslabs.org" target="_blank" rel="noopener">Averroes Labs</a> · Built from <span id="nsrc">76,619</span> theories of change. Tell us what is wrong: open an issue on <a href="https://github.com/AverroesLabs/ai-safety-toc-map">GitHub</a>.</footer>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/ag-grid-community@32.3.3/dist/ag-grid-community.min.js"></script>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+
+// --- poster: dark or light ---
+document.querySelectorAll("[data-pv]").forEach(b => b.addEventListener("click", () => {
+  const v = b.dataset.pv;
+  document.querySelectorAll("[data-pv]").forEach(x => x.classList.toggle("on", x === b));
+  $("#pimg").src = `files/poster-${v}.webp`; $("#plink").href = `files/poster-${v}.png`; $("#psvg").href = `https://github.com/AverroesLabs/ai-safety-toc-map/releases/download/v1.0/poster-${v}.pdf`;
+  $("#pbox").classList.toggle("light", v === "day");
+}));
+
+// --- prompt: copy ---
+document.querySelectorAll(".prompt .copy").forEach(b => b.addEventListener("click", () => {
+  const t = b.parentElement.innerText.replace(/^Copy\s*/, "");
+  navigator.clipboard.writeText(t).then(() => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1500); });
+}));
+
+// --- the raw data table (AG Grid Community) ---
+let D, api, chunks = {}, passages = null;
+const FILTERS = [["topic", "Topic"], ["scope", "Scope"], ["platform", "Platform"], ["stated", "Stated"], ["whose", "Whose"]];
+const sel = {};
+function chunk(n) { return chunks[n] ??= fetch(`data/tocs/${String(n).padStart(3, "0")}.json`).then(r => r.json()); }
+
+// The table's data (9 MB, 1.4 MB compressed) loads only when the table comes near the screen, or when a link asks for it.
+let gridReady = null;
+function loadGrid() { return gridReady ??= fetch("data/tocs-grid.json").then(r => r.json()).then(d => {
+  D = d;
+  const C = Object.fromEntries(d.cols.map((c, i) => [c, i]));
+  const rows = d.rows.map((r, i) => ({i, title: r[C.title], author: r[C.author], org: r[C.org], date: r[C.date],
+    topic: d.cats.topic[r[C.topic]], scope: d.cats.scope[r[C.scope]], platform: d.cats.platform[r[C.platform]],
+    stated: d.cats.stated[r[C.stated]], whose: d.cats.whose[r[C.whose]], repeats: r[C.repeats], in_map: r[C.in_map], steps: r[C.steps]}));
+  $("#sel").innerHTML = FILTERS.map(([k, t]) => `<select data-k="${k}" aria-label="${t}"><option value="">${t}: all</option>${
+    [...d.cats[k]].sort().map(v => `<option>${esc(v)}</option>`).join("")}</select>`).join(" ");
+  document.querySelectorAll("#sel select").forEach(s => s.addEventListener("change", () => { sel[s.dataset.k] = s.value; api.onFilterChanged(); }));
+  const opts = {
+    rowData: rows,
+    columnDefs: [
+      {field: "title", headerName: "Title", flex: 3, minWidth: 260, tooltipField: "title"},
+      {field: "author", headerName: "Author", flex: 1.2, minWidth: 120},
+      {field: "org", headerName: "Organisation", flex: 1, minWidth: 110},
+      {field: "date", headerName: "Date", width: 112, sort: "desc"},
+      {field: "topic", headerName: "Topic", width: 170},
+      {field: "scope", headerName: "Scope", width: 100},
+      {field: "platform", headerName: "Platform", width: 140},
+      {field: "stated", headerName: "Stated", width: 95},
+      {field: "whose", headerName: "Whose", width: 150},
+      {field: "steps", headerName: "Steps", width: 88, type: "numericColumn", valueFormatter: p => p.value || "", filter: "agNumberColumnFilter"},
+      {field: "repeats", headerName: "Repeats", width: 98, type: "numericColumn", valueFormatter: p => p.value || "", filter: "agNumberColumnFilter"},
+      {field: "passage", hide: true, getQuickFilterText: p => passages ? passages[p.data.i] : ""},
+    ],
+    defaultColDef: {sortable: true, resizable: true, filter: "agTextColumnFilter", floatingFilter: false},
+    rowSelection: "single", animateRows: false, tooltipShowDelay: 400, cacheQuickFilter: true,
+    getRowId: p => String(p.data.i),
+    isExternalFilterPresent: () => Object.values(sel).some(Boolean) || $("#hassteps").checked || !!only,
+    doesExternalFilterPass: n => Object.entries(sel).every(([k, v]) => !v || n.data[k] === v) && (!$("#hassteps").checked || n.data.steps > 0) &&
+                               (!only || only.has(n.data.i)),
+    onModelUpdated: () => api && ($("#count").textContent = `${api.getDisplayedRowCount().toLocaleString()} of ${rows.length.toLocaleString()} theories of change`),
+    onRowClicked: e => show(e.data),
+  };
+  api = agGrid.createGrid($("#grid"), opts);
+  $("#count").textContent = `${rows.length.toLocaleString()} theories of change`;
+}); }
+new IntersectionObserver((es, ob) => { if (es.some(e => e.isIntersecting)) { ob.disconnect(); loadGrid(); } }, {rootMargin: "1200px"})
+  .observe($("#grid"));
+if (/(^|[#&])(row|through)=/.test(location.hash)) loadGrid().then(fromHash);
+
+// --- links from the map: open one theory of change, or show those passing through a node ---
+let only = null;
+function clearOnly() { only = null; $("#onlybar").style.display = "none"; api.onFilterChanged(); }
+function showRows(rows, label, total) {
+  only = new Set(rows); api.onFilterChanged();
+  const n = rows.length.toLocaleString(), more = total && total > rows.length;
+  $("#onlybar").innerHTML = (more ? `Showing the ${n} of ${total.toLocaleString()} theories of change passing through “${esc(label)}” that have the most steps there.`
+                                  : `Showing the ${n} theories of change that pass through “${esc(label)}”.`) + ` <a href="#" id="clearonly">Show all</a>`;
+  $("#onlybar").style.display = "block"; $("#data").scrollIntoView({behavior: "smooth"});
+}
+function openRow(i) {
+  if (only && !only.has(i)) clearOnly();
+  let node = api.getRowNode(String(i));
+  if (node && !node.displayed) { Object.keys(sel).forEach(k => sel[k] = ""); document.querySelectorAll("#sel select").forEach(x => x.value = ""); $("#hassteps").checked = false; $("#q").value = ""; api.setGridOption("quickFilterText", ""); api.onFilterChanged(); node = api.getRowNode(String(i)); }
+  if (!node) return;
+  api.ensureNodeVisible(node, "middle"); node.setSelected(true); show(node.data); $("#data").scrollIntoView({behavior: "smooth"});
+}
+window.addEventListener("message", e => {
+  const m = e.data || {};
+  loadGrid().then(() => { if (m.type === "toc") openRow(m.row); else if (m.type === "through") showThrough(m.n, m.s, m.label); });
+});
+async function showThrough(n, s, label) {                   // every ToC with a step at map node n (shard s) or beneath it
+  const th = await (await fetch(`data/map/th/${s}.json`)).json();
+  showRows(th[n] || [], label);
+}
+function fromHash() {                                        // index.html#row=12 or #through=<node>&s=<shard>&label=...
+  const h = new URLSearchParams(location.hash.slice(1));
+  if (h.get("row")) openRow(+h.get("row"));
+  else if (h.get("through")) showThrough(+h.get("through"), +h.get("s"), h.get("label") || "a node in the map");
+}
+document.addEventListener("click", e => { if (e.target.id === "clearonly") { e.preventDefault(); clearOnly(); } });
+
+let tq;
+$("#q").addEventListener("input", () => { clearTimeout(tq); tq = setTimeout(() => api.setGridOption("quickFilterText", $("#q").value), 200); });
+$("#hassteps").addEventListener("change", () => api.onFilterChanged());
+$("#deep").addEventListener("change", async e => {
+  if (!e.target.checked || passages) { api.resetQuickFilter(); return; }
+  $("#count").textContent = "Loading the passages…";
+  const n = Math.ceil(D.rows.length / D.chunk);
+  const all = (await Promise.all(Array.from({length: n}, (_, k) => chunk(k)))).flat();
+  passages = all.map(r => r[1] + " " + r[2] + " " + r[3]);
+  api.resetQuickFilter(); api.setGridOption("quickFilterText", $("#q").value);
+});
+
+async function show(r) {
+  const [id, who, context, excerpt, url, st] = (await chunk(Math.floor(r.i / D.chunk)))[r.i % D.chunk];
+  current = {st, title: r.title};
+  $("#detail").innerHTML = `<h3><a href="${esc(url)}" target="_blank" rel="noopener">${esc(r.title)}</a></h3>
+    <div class="meta">${esc([r.author, r.org, r.date].filter(Boolean).join(" · "))}</div>
+    <div>${[r.topic, r.scope, r.stated, r.whose, r.platform].map(v => `<span class="chip">${esc(v)}</span>`).join("")}${r.in_map ? '<span class="chip" style="background:#DCE6F2">In the map</span>' : ""}</div>
+    ${who ? `<div class="h">Whose theory of change</div><div>${esc(who)}</div>` : ""}
+    <div class="h">The passage</div><blockquote>${esc(excerpt)}</blockquote>
+    <a href="${esc(url)}" target="_blank" rel="noopener">Read it at the source →</a>
+    <div class="h">Steps we extracted${st ? `<button class="minibtn" type="button" id="enl">Enlarge</button>` : ""}</div>${st ? `<div class="dag">${dag(st, 340)}</div>` : `<p class="empty">Not an AI safety theory of change, so not extracted.</p>`}
+    ${st && st.nodes.some(x => x.length > 2) ? `<div class="h">Where each step went in the map</div><ul class="links inmap">${st.nodes.map(([l, t, n, sh]) => n !== undefined ? `<li><a data-n="${n}" data-s="${sh}">${esc(l)}</a></li>` : `<li class="note">${esc(l)}: left out of the map (too general, or a threat rather than an aim)</li>`).join("")}</ul>` : ""}
+    ${context ? `<div class="h">Context</div><div class="note">${esc(context)}</div>` : ""}
+    <div class="note" style="margin-top:.8rem">ID: <code>${esc(id)}</code></div>`;
+}
+
+// --- a theory of change's own graph, drawn top to bottom: work at the top, the goal at the bottom ---
+let current = null;
+function dag(st, W) {
+  // Layered drawing, top to bottom (Sugiyama style). Steps get ranks by longest path, each rank wraps into rows of
+  // at most `per` boxes, and a link that crosses rows gets a waypoint in every row it passes, so it runs in its own
+  // lane between boxes instead of behind them. Arrow ends are spread along each box's edge.
+  const n = st.nodes.length, succ = Array.from({length: n}, () => []), pred = Array.from({length: n}, () => []);
+  // feedback loops: links that close a cycle are drawn apart, as an arc round the right side
+  const adj = Array.from({length: n}, () => []); st.links.forEach(([a, b]) => adj[a].push(b));
+  const state = new Array(n).fill(0), back = new Set();
+  const dfs = x => { state[x] = 1; adj[x].forEach(y => { if (state[y] === 1) back.add(x + ">" + y); else if (!state[y]) dfs(y); }); state[x] = 2; };
+  for (let i = 0; i < n; i++) if (!state[i] && !st.links.some(([a, b]) => b === i)) dfs(i);
+  for (let i = 0; i < n; i++) if (!state[i]) dfs(i);
+  const links = st.links.filter(([a, b]) => !back.has(a + ">" + b)), loops = st.links.filter(([a, b]) => back.has(a + ">" + b));
+  const W0 = W; if (loops.length) W -= 16 + 8 * loops.length;
+  links.forEach(([a, b]) => { succ[a].push(b); pred[b].push(a); });
+  const rank = new Array(n).fill(-1);
+  const rk = (x, seen = new Set()) => { if (rank[x] >= 0) return rank[x]; seen.add(x);
+    const ps = pred[x].filter(p => !seen.has(p)); rank[x] = ps.length ? 1 + Math.max(...ps.map(p => rk(p, seen))) : 0; return rank[x]; };
+  for (let i = 0; i < n; i++) rk(i);
+  for (let k = 0; k < n; k++) for (let i = 0; i < n; i++)   // pull steps down, next to what they lead to
+    if (succ[i].length && st.nodes[i][1] !== "g") { const w = Math.min(...succ[i].map(j => rank[j])) - 1; if (w > rank[i]) rank[i] = w; }
+  const top = Math.max(...rank);
+  st.nodes.forEach((v, i) => { if (v[1] === "g" && !succ[i].length) rank[i] = top; });
+  const per = W < 500 ? 2 : 4, DW = 14, gapX = 10, gapY = 30, fs = W < 500 ? 11 : 12.5;
+  // rows: each rank, ordered by where its predecessors sit, wrapped into rows of `per`
+  const layers = []; rank.forEach((r, i) => (layers[r] ||= []).push(i));
+  const order = {}; const rows = [];
+  layers.filter(Boolean).forEach(L => {
+    L.sort((a, b) => { const m = x => pred[x].length ? pred[x].reduce((s, y) => s + (order[y] ?? 0), 0) / pred[x].length : 0; return m(a) - m(b); });
+    for (let i = 0; i < L.length; i += per) { const R = L.slice(i, i + per); R.forEach((x, k) => order[x] = k / Math.max(1, R.length - 1)); rows.push(R); }
+  });
+  const rowOf = {}; rows.forEach((R, r) => R.forEach(x => rowOf[x] = r));
+  // waypoints ("d…") for links that cross rows
+  const paths = [];
+  links.forEach(([a, b]) => {
+    const p = [a];
+    for (let r = rowOf[a] + 1; r < rowOf[b]; r++) { const d = `d${a}_${b}_${r}`; rows[r].push(d); p.push(d); }
+    p.push(b); paths.push(p);
+  });
+  const up = {}, dn = {};   // neighbours across rows, waypoints included
+  paths.forEach(p => { for (let k = 0; k + 1 < p.length; k++) { (dn[p[k]] ||= []).push(p[k + 1]); (up[p[k + 1]] ||= []).push(p[k]); } });
+  const isD = x => typeof x === "string";
+  // order each row by the mean position of its neighbours, sweeping down and up a few times
+  const posIdx = {}; rows.forEach(R => R.forEach((x, k) => posIdx[x] = k / Math.max(1, R.length - 1)));
+  for (let sweep = 0; sweep < 6; sweep++) {
+    const rs = sweep % 2 ? [...rows.keys()].reverse() : [...rows.keys()];
+    rs.forEach(r => {
+      const nb = x => (sweep % 2 ? dn[x] : up[x]) || [];
+      const bary = x => { const q = nb(x); return q.length ? q.reduce((s, y) => s + posIdx[y], 0) / q.length : posIdx[x]; };
+      rows[r].sort((a, b) => bary(a) - bary(b));
+      rows[r].forEach((x, k) => posIdx[x] = k / Math.max(1, rows[r].length - 1));
+    });
+  }
+  // sizes and positions
+  const wrap = (t, w) => { const cpl = Math.max(10, Math.floor(w / (fs * 0.56))), out = []; let line = "";
+    t.split(" ").forEach(word => { if ((line + " " + word).trim().length > cpl) { if (line) out.push(line); line = word; } else line = (line + " " + word).trim(); });
+    if (line) out.push(line); if (out.length > 6) { out.length = 6; out[5] += "…"; } return out; };
+  const box = {}, band = []; let y = loops.length ? 8 + gapY * 0.6 : 8;   // room above and below for loop arcs
+  const minBW = W < 500 ? 96 : 130;
+  const maxBW = W < 500 ? 168 : 250;
+  const natural = x => Math.max(minBW, Math.min(maxBW, st.nodes[x][0].length / 3 * fs * 0.56 + 18));   // about three lines of text
+  const plan = rows.map(R => {   // widths first: each box sized to its label; lanes narrow and boxes shrink together if a row is crowded
+    const real = R.filter(x => !isD(x)), nd = R.length - real.length;
+    const gx = R.length > 6 ? 5 : gapX;
+    const dw = nd ? Math.max(3, Math.min(DW, (W - real.length * minBW - (R.length - 1) * gx - 4) / nd)) : 0;
+    const room = W - nd * dw - (R.length - 1) * gx - 4;
+    const want = real.map(natural), sum = want.reduce((a, b) => a + b, 0);
+    const k = sum > room ? room / sum : 1;
+    const bws = {}; real.forEach((x, i) => bws[x] = Math.max(minBW, want[i] * k));
+    return {real, nd, gx, dw, bws, total: real.reduce((t, x) => t + bws[x], 0) + nd * dw + (R.length - 1) * gx};
+  });
+  const Wd = Math.max(W, ...plan.map(q => q.total + 4));   // the drawing widens (and scales down) only if it must
+  // horizontal placement: start centred, then pull every box and lane towards the mean of its neighbours, sweeping
+  // down and up the rows. Order and gaps are kept (so crossings do not change); a one-to-one link ends up straight.
+  const wid = (id, ri) => isD(id) ? plan[ri].dw : plan[ri].bws[id];
+  const cxs = {};
+  rows.forEach((R, ri) => { let x = (Wd - plan[ri].total) / 2; R.forEach(id => { const w = wid(id, ri); cxs[id] = x + w / 2; x += w + plan[ri].gx; }); });
+  const fit = (R, ri, want) => {   // closest positions to `want` that keep order, gaps and the frame
+    const w = R.map(id => wid(id, ri)), g = plan[ri].gx, m = R.length;
+    const A = [], B = [];
+    for (let i = 0; i < m; i++) A[i] = i ? Math.max(want[i], A[i - 1] + (w[i - 1] + w[i]) / 2 + g) : want[i];
+    for (let i = m - 1; i >= 0; i--) B[i] = i < m - 1 ? Math.min(want[i], B[i + 1] - (w[i + 1] + w[i]) / 2 - g) : want[i];
+    const c = A.map((v, i) => (v + B[i]) / 2);
+    for (let i = 0; i < m; i++) c[i] = Math.max(c[i], i ? c[i - 1] + (w[i - 1] + w[i]) / 2 + g : 2 + w[0] / 2);
+    for (let i = m - 1; i >= 0; i--) c[i] = Math.min(c[i], i < m - 1 ? c[i + 1] - (w[i + 1] + w[i]) / 2 - g : Wd - 2 - w[i] / 2);
+    return c;
+  };
+  for (let sweep = 0; sweep < 12; sweep++) {
+    const downward = sweep % 2 === 0, both = sweep >= 8;
+    const order_ = downward ? [...rows.keys()] : [...rows.keys()].reverse();
+    order_.forEach(ri => {
+      const R = rows[ri];
+      const want = R.map(id => { const q = both ? (up[id] || []).concat(dn[id] || []) : (downward ? up[id] : dn[id]) || [];
+        if (!q.length) return cxs[id];
+        const v = q.map(z => cxs[z]).sort((a, b) => a - b), h_ = v.length >> 1;   // median: one link stays straight
+        return v.length % 2 ? v[h_] : (v[h_ - 1] + v[h_]) / 2; });
+      fit(R, ri, want).forEach((c, k) => cxs[R[k]] = c);
+    });
+  }
+  rows.forEach((R, ri) => {
+    const {real} = plan[ri];
+    const L = {}; real.forEach(x => L[x] = wrap(st.nodes[x][0], plan[ri].bws[x] - 12));
+    const h = real.length ? Math.max(...real.map(x => L[x].length)) * fs * 1.25 + 14 : 16;
+    R.forEach(id => { const w = wid(id, ri), x = cxs[id] - w / 2;
+      box[id] = isD(id) ? {x, y, w, h, d: true} : {x, y: y + (h - (L[id].length * fs * 1.25 + 14)) / 2, w, h: L[id].length * fs * 1.25 + 14, lines: L[id]}; });
+    band[ri] = {y, h};
+    y += h + gapY;
+  });
+  const H = y - gapY + 8 + (loops.length ? gapY * 0.6 : 0);
+  // ports: spread arrow ends along the bottom (out) and top (in) of each box, ordered left to right
+  const outP = {}, inP = {};
+  // ports: each arrow end aims at the box it connects to (clamped inside this box), then ends on one side are kept
+  // at least `sep` apart, in left-to-right order, so two boxes that overlap horizontally get a straight link
+  const cx = id => box[id].x + box[id].w / 2;
+  const aim = (list, b, key) => {
+    const sep = Math.min(12, (b.w - 16) / Math.max(1, list.length - 1)), lo = b.x + 8, hi = b.x + b.w - 8;
+    list.sort((u, v) => key(u) - key(v));
+    const want = list.map(sg => Math.max(lo, Math.min(hi, key(sg))));
+    const A = [], B = [], m = list.length;
+    for (let i = 0; i < m; i++) A[i] = i ? Math.max(want[i], A[i - 1] + sep) : want[i];
+    for (let i = m - 1; i >= 0; i--) B[i] = i < m - 1 ? Math.min(want[i], B[i + 1] - sep) : want[i];
+    list.forEach((sg, i) => sg.px = Math.max(lo, Math.min(hi, (A[i] + B[i]) / 2)));
+  };
+  const segs = paths.map(p => ({p}));
+  for (const sg of segs) { (outP[sg.p[0]] ||= []).push(sg); (inP[sg.p[sg.p.length - 1]] ||= []).push(sg); }
+  Object.entries(outP).forEach(([a, l]) => { aim(l, box[a], sg => cx(sg.p[1])); l.forEach(sg => sg.x0 = sg.px); });
+  Object.entries(inP).forEach(([b, l]) => { aim(l, box[b], sg => sg.p.length > 2 ? cx(sg.p[sg.p.length - 2]) : sg.x0); l.forEach(sg => sg.x1 = sg.px); });
+  const mid = "m" + Math.random().toString(36).slice(2, 7);
+  const Wtot = Wd + (W0 - W);
+  let o = `<svg viewBox="0 0 ${Wtot} ${H}" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+    <defs><marker id="${mid}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#5f5f66"/></marker>
+    <marker id="${mid}l" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#7D5A73"/></marker></defs>`;
+  loops.forEach(([a, b], k) => {   // a loop back up: down into the gap below a's row, right to the margin, up, and into b from above
+    const A = box[a], B = box[b], lane = Wd + 10 + 8 * k, r = 5;
+    const sx = A.x + A.w - 10 - 4 * k, tx = B.x + B.w - 10 - 4 * k;
+    const gy1 = band[rowOf[a]].y + band[rowOf[a]].h + gapY * (0.3 + 0.1 * k), gy2 = band[rowOf[b]].y - gapY * (0.3 + 0.1 * k);
+    o += `<path d="M${sx},${A.y + A.h} L${sx},${gy1 - r} Q${sx},${gy1} ${sx + r},${gy1} L${lane - r},${gy1} Q${lane},${gy1} ${lane},${gy1 - r}
+      L${lane},${gy2 + r} Q${lane},${gy2} ${lane - r},${gy2} L${tx + r},${gy2} Q${tx},${gy2} ${tx},${gy2 + r} L${tx},${B.y - 2}"
+      fill="none" stroke="#7D5A73" stroke-width="1.25" stroke-dasharray="5,3" marker-end="url(#${mid}l)"><title>Loops back: the author's route repeats</title></path>`;
+  });
+  for (const sg of segs) {
+    const p = sg.p, a = box[p[0]], b = box[p[p.length - 1]];
+    const pts = [[sg.x0, a.y + a.h]];
+    for (let k = 1; k + 1 < p.length; k++) { const d = box[p[k]]; pts.push([d.x + d.w / 2, d.y]); pts.push([d.x + d.w / 2, d.y + d.h]); }
+    pts.push([sg.x1, b.y - 2]);
+    let dpath = `M${pts[0][0]},${pts[0][1]}`;
+    for (let k = 0; k + 1 < pts.length; k++) {
+      const [x1, y1] = pts[k], [x2, y2] = pts[k + 1];
+      if (x1 === x2 && k % 2 === 1) { dpath += ` L${x2},${y2}`; continue; }   // straight through a waypoint's row
+      const kk = (y2 - y1) / 2; dpath += ` C${x1},${y1 + kk} ${x2},${y2 - kk} ${x2},${y2}`;
+    }
+    o += `<path d="${dpath}" fill="none" stroke="#7a7a80" stroke-width="1.25" marker-end="url(#${mid})"/>`;
+  }
+  st.nodes.forEach(([label, t], i) => { const b = box[i];
+    const rx = t === "g" ? Math.min(b.h / 2, 16) : t === "a" ? 2 : 10;
+    const fill = t === "g" ? "#fff" : "#DCE6F2", line = t === "g" ? "#1d1d1f" : "#34557F", sw = t === "g" ? 2.2 : 1.1;
+    o += `<g><title>${esc(label)}</title><rect x="${b.x}" y="${b.y}" width="${b.w}" height="${b.h}" rx="${rx}" fill="${fill}" stroke="${line}" stroke-width="${sw}"/>`;
+    const y0 = b.y + b.h / 2 - (b.lines.length - 1) * fs * 0.625 + fs * 0.35;
+    b.lines.forEach((l, k) => o += `<text x="${b.x + b.w / 2}" y="${y0 + k * fs * 1.25}" font-size="${fs}" text-anchor="middle" fill="#1d1d1f">${esc(l)}</text>`);
+    o += "</g>"; });
+  return o + "</svg>";
+}
+$("#detail").addEventListener("click", e => {
+  const a = e.target.closest(".inmap a[data-n]");
+  if (a) { $("#explorer").src = `explore.html?v=3#n=${a.dataset.n}&s=${a.dataset.s}`; $("#explore").scrollIntoView({behavior: "smooth"}); return; }
+  if (e.target.id !== "enl" || !current) return;
+  $("#bigtitle").textContent = current.title; $("#bigbody").innerHTML = dag(current.st, 980); $("#bigdag").showModal();
+});
+
+$("#dl").addEventListener("click", () => api.exportDataAsCsv({fileName: "theories-of-change.csv", columnKeys: ["title", "author", "org", "date", "topic", "scope", "platform", "stated", "whose", "steps", "repeats"]}));
+</script>
+</body>
+</html>

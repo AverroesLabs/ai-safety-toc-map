@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore the map of AI safety theories of change</title>
+<style>
+  :root { --ink:#1f1f1f; --sub:#666; --line:#e6e3de; --bg:#fff; --hi:#f6f3ee; --x:#c8553d; --f:#3f8f6b; --s:#7d5a9e; --u:#3f7f9f; }
+  * { box-sizing: border-box; }
+  body { margin:0; font: 15px/1.45 "Latin Modern Roman","CMU Serif",Georgia,serif; color:var(--ink); background:var(--bg); }
+  #wrap { display:grid; grid-template-columns: minmax(0,1.35fr) minmax(0,1fr); gap:0; height:100vh; }
+  #left { border-right:1px solid var(--line); display:flex; flex-direction:column; min-height:0; }
+  #bar { padding:10px 12px; border-bottom:1px solid var(--line); position:relative; }
+  #q { width:100%; padding:8px 10px; font:inherit; border:1px solid #cfcac2; border-radius:6px; }
+  #hint { color:var(--sub); font-size:12.5px; margin-top:4px; }
+  #results { position:absolute; left:12px; right:12px; top:52px; background:#fff; border:1px solid #cfcac2; border-radius:6px;
+             max-height:60vh; overflow:auto; z-index:5; display:none; box-shadow:0 6px 18px rgba(0,0,0,.08); }
+  #results div { padding:6px 10px; cursor:pointer; border-bottom:1px solid #f1eee9; }
+  #results div:hover, #results div.sel { background:var(--hi); }
+  #tree { overflow:auto; padding:6px 4px 40px; flex:1; min-height:0; }
+  .row { display:flex; align-items:baseline; gap:6px; padding:2px 6px; border-radius:4px; cursor:pointer; border-left:4px solid transparent; }
+  .row.c { border-left-color:var(--rc); background:var(--rt); }
+  .row:hover, .row.c:hover { background:var(--hi); }
+  .row.cur, .row.c.cur { background:#efe8dc; }
+  .tg { width:14px; flex:none; color:#999; font-size:11px; }
+  .lb { flex:1; min-width:0; }
+  .n { color:var(--sub); font-size:12px; flex:none; }
+  .kids { margin-left:16px; border-left:1px solid #eee; }
+  .more { color:var(--u); font-size:13px; padding:2px 26px; cursor:pointer; }
+  .morebtn { font:inherit; font-size:13px; color:var(--u); background:none; border:1px solid #c9d3df; border-radius:6px; padding:3px 10px; cursor:pointer; margin:2px 0 8px; }
+  .t > .lb { font-weight:bold; }
+  #right { overflow:auto; padding:16px 20px 40px; }
+  #right h2 { font-size:1.25rem; margin:.2rem 0 .4rem; line-height:1.25; }
+  .path { font-size:13px; color:var(--sub); }
+  .path a, .lnk { color:var(--u); cursor:pointer; text-decoration:none; }
+  .path a:hover, .lnk:hover { text-decoration:underline; }
+  .meta { font-size:13px; color:var(--sub); margin:.3rem 0 .8rem; }
+  .src { border-top:1px solid #f0ede8; padding:.55rem 0; font-size:14px; }
+  .src .q { color:#333; margin:.2rem 0 0; font-style:italic; }
+  .src .who { color:var(--sub); font-size:12.5px; }
+  h3 { font-size:14px; margin:1.1rem 0 .3rem; text-transform:uppercase; letter-spacing:.04em; color:#555; }
+  ul { padding-left:1.1rem; margin:.2rem 0; } li { margin:.15rem 0; }
+  .empty { color:var(--sub); font-style:italic; }
+  @media (max-width: 800px) { #wrap { grid-template-columns:1fr; height:auto; } #left { height:70vh; } }
+</style>
+<script>
+if (location.protocol === "file:") document.addEventListener("DOMContentLoaded", () => {
+  const d = document.createElement("div");
+  d.style.cssText = "background:#fff4d6;border:1px solid #ecd9a0;padding:10px 14px;margin:10px;border-radius:8px;font:15px/1.4 sans-serif";
+  d.innerHTML = "This page loads its data from files next to it, which browsers block when a page is opened straight from disk. " +
+    "Serve the folder instead: run <code>python3 -m http.server --directory site/public 8000</code> and open <a href=\"http://localhost:8000/\">http://localhost:8000/</a>.";
+  document.body.prepend(d);
+});
+</script>
+</head>
+<body>
+<div id="wrap">
+  <div id="left">
+    <div id="bar">
+      <input id="q" placeholder="Search the map (for example: chain of thought monitoring)" autocomplete="off">
+      <div id="hint"></div>
+      <div id="results"></div>
+    </div>
+    <div id="tree"></div>
+  </div>
+  <div id="right"><p class="empty">Choose a step or an area to see where it sits, who proposed it and what it leads to.</p></div>
+</div>
+<script>
+const BASE = "data/map/";
+let IDX = null, SEARCH = null;
+const TREES = {}, DETS = {}, PENDING = {};
+const BRANCH_COL = {"X-risk": "var(--x)", "Flourishing": "var(--f)", "S-risk": "var(--s)", "Support": "var(--u)"};
+// Rows take the colour their part of the map has on the poster (data/poster-colours.json, from
+// scripts/phase3/poster_colours.py): a node's own hue where the poster names it, else its nearest coloured ancestor's.
+// Support is not on the poster, so its rows stay plain.
+let PC = null; const HUE = new Map();
+function lineCol(h) {
+  let [L, C] = PC.line; const [c0, c1, dL, dC] = PC.cool;
+  if (h >= c0 && h <= c1) { L -= dL; C += dC; }
+  return `oklch(${L} ${C} ${h})`;
+}
+function hueFor(label, parentHue, parentIsRoot) {
+  if (parentIsRoot) return PC?.branches[short(label)] ?? null;
+  if (parentHue == null || !PC) return null;
+  return PC.hues[label] ?? parentHue;
+}
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const short = l => l.includes(":") && l.indexOf(":") < 40 ? l.slice(0, l.indexOf(":")) : l;
+const fmt = n => n.toLocaleString("en-GB");
+async function getJSON(u) { const r = await fetch(u); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }
+async function tree(s) { if (TREES[s]) return TREES[s]; PENDING["t" + s] ??= getJSON(`${BASE}t/${s}.json`); return TREES[s] = await PENDING["t" + s]; }
+async function dets(s) { if (DETS[s]) return DETS[s]; PENDING["d" + s] ??= getJSON(`${BASE}d/${s}.json`); return DETS[s] = await PENDING["d" + s]; }
+// which shard holds node n, given the shard of the node it was reached from
+const shardOf = (n, from) => IDX.nodes[n] ? IDX.nodes[n].s : from;
+async function rec(n, s) { const t = await tree(s); return t[n]; }
+const TOCS = {};                                             // chunks of [toc id, title, author] in the database's row order
+async function tocIndex(rows) {                              // {row: [toc id, title, author]} for the rows asked for
+  const C = 1000, out = {};
+  for (const c of new Set(rows.map(i => Math.floor(i / C)))) TOCS[c] ??= getJSON(`data/toc-index/${String(c).padStart(3, "0")}.json`);
+  for (const i of rows) out[i] = (await TOCS[Math.floor(i / C)])[i % C];
+  return out;
+}
+const inPage = window.parent !== window;                     // inside the page, beside the database viewer
+function toDatabase(msg) {                                   // open one row, or show a set of rows, in the database viewer
+  if (inPage) window.parent.postMessage(msg, "*");
+  else window.open("index.html#" + (msg.type === "toc" ? "row=" + msg.row
+                    : `through=${msg.n}&s=${msg.s}&label=${encodeURIComponent(msg.label)}`) + "", "_blank");
+}
+
+async function pathTo(n, s) {                                // [[num, shard], ...] from the root down to n
+  const out = [[n, s]]; let cur = n, cs = s;
+  for (let i = 0; i < 60; i++) {
+    const r = await rec(cur, cs); if (!r || r[7] == null) break;
+    const p = r[7], ps = shardOf(p, cs); out.unshift([p, ps]); cur = p; cs = ps;
+  }
+  return out;
+}
+function branchOf(path) { const b = path[1] ? (TREES[path[1][1]]?.[path[1][0]]?.[0] || "") : ""; return short(b); }
+
+// ---------------------------------------------------------------- tree view
+// r[6] is the node's children, r[2] the number of nodes in its subtree (everything beneath it)
+const sizes = (r, long) => r[6].length ? `${fmt(r[6].length)} ${r[6].length === 1 ? "child" : "children"} · ${fmt(r[2])} ${long ? "nodes in its subtree" : "in subtree"}` : "";
+const open = new Set();
+function rowHTML(n, s, r) {
+  const k = r[1], hasKids = r[6].length > 0, h = HUE.get(n);
+  const st = h == null ? "" : ` style="--rc:${lineCol(h)};--rt:oklch(0.975 0.022 ${h})"`;
+  return `<div class="row ${k}${h == null ? "" : " c"}" data-n="${n}" data-s="${s}"${st}><span class="tg">${hasKids ? (open.has(n) ? "▾" : "▸") : ""}</span>` +
+         `<span class="lb">${esc(r[0])}</span>` +
+         `<span class="n">${sizes(r)}${r[3] > 1 && k !== "t" ? " · " + r[3] + " authors" : ""}</span></div>`;
+}
+async function renderKids(el, n, s, limit = 60) {
+  const r = await rec(n, s); const kids = r[6];
+  let html = "";
+  for (const c of kids.slice(0, limit)) {
+    const cs = shardOf(c, s); const cr = await rec(c, cs);
+    if (!cr) continue;
+    if (!HUE.has(c)) HUE.set(c, hueFor(cr[0], HUE.get(n), n === IDX.root));
+    html += `<div class="node">${rowHTML(c, cs, cr)}<div class="kids" style="display:none"></div></div>`;
+  }
+  if (kids.length > limit) html += `<div class="more" data-n="${n}" data-s="${s}" data-l="${limit + 100}">Show ${fmt(Math.min(100, kids.length - limit))} more of ${fmt(kids.length - limit)}…</div>`;
+  el.innerHTML = html;
+}
+async function toggle(rowEl, force) {
+  const n = +rowEl.dataset.n, s = +rowEl.dataset.s, box = rowEl.nextElementSibling;
+  const r = await rec(n, s); if (!r[6].length) return;
+  const willOpen = force ?? !open.has(n);
+  if (willOpen) { open.add(n); if (!box.dataset.done) { box.innerHTML = '<div class="more">Loading…</div>'; await renderKids(box, n, s); box.dataset.done = 1; } box.style.display = ""; }
+  else { open.delete(n); box.style.display = "none"; }
+  rowEl.querySelector(".tg").textContent = willOpen ? "▾" : "▸";
+}
+document.getElementById("tree").addEventListener("click", async e => {
+  const more = e.target.closest(".more[data-n]");
+  if (more) { await renderKids(more.parentElement, +more.dataset.n, +more.dataset.s, +more.dataset.l); return; }
+  const row = e.target.closest(".row"); if (!row) return;
+  await toggle(row); show(+row.dataset.n, +row.dataset.s);           // a click anywhere on the row opens or closes it
+});
+
+async function reveal(n, s) {                                // open the tree down to n and select it
+  const path = await pathTo(n, s);
+  let box = document.getElementById("tree");
+  for (const [pn, ps] of path) {
+    let row = box.querySelector(`:scope > .node > .row[data-n="${pn}"]`);
+    if (!row && box.id !== "tree") {                        // beyond the first rows of a long list
+      await renderKids(box, +box.previousElementSibling.dataset.n, +box.previousElementSibling.dataset.s, 100000);
+      row = box.querySelector(`:scope > .node > .row[data-n="${pn}"]`);
+    }
+    if (!row) break;
+    if (pn !== n) await toggle(row, true);
+    box = row.nextElementSibling;
+    if (pn === n) { document.querySelectorAll(".row.cur").forEach(x => x.classList.remove("cur")); row.classList.add("cur"); row.scrollIntoView({block: "center"}); }
+  }
+  show(n, s);
+}
+
+// ---------------------------------------------------------------- detail view
+const tocLi = (ti, i) => `<li><a class="lnk" data-row="${i}">${esc(ti[i][1])}</a> <span class="n">${esc(ti[i][2] || "")}</span></li>`;
+const THS = {};                                              // every ToC passing through each node (map/th/<shard>.json)
+async function through(n, s) { THS[s] ??= getJSON(`${BASE}th/${s}.json`); return (await THS[s])[n] || []; }
+async function show(n, s) {
+  document.querySelectorAll(".row.cur").forEach(x => x.classList.remove("cur"));
+  document.querySelector(`.row[data-n="${n}"]`)?.classList.add("cur");
+  lastHash = "#n=" + n + "&s=" + s; history.replaceState(null, "", lastHash);
+  const r = await rec(n, s), path = await pathTo(n, s);
+  const R = document.getElementById("right");
+  const col = HUE.get(n) != null ? lineCol(HUE.get(n)) : (BRANCH_COL[branchOf(path)] || "var(--ink)");
+  let h = `<div class="path">` + path.slice(0, -1).map(([pn, ps]) => `<a data-n="${pn}" data-s="${ps}">${esc(short(TREES[ps][pn][0]))}</a>`).join(" › ") + `</div>`;
+  h += `<h2 style="border-left:4px solid ${col};padding-left:10px">${esc(r[0])}</h2>`;
+  h += `<div class="meta">${r[1] === "t" ? "Area written by hand" : r[1] === "f" ? "Family of similar work, grouped by a model" : r[1] === "g" ? "Group named by a model" : "Step from published theories of change"}` +
+       (r[6].length ? ` · ${sizes(r, true)}` : "") + (r[3] && r[1] !== "t" ? ` · ${r[3]} author${r[3] > 1 ? "s" : ""}` : "") +
+       (r[4] && r[1] !== "t" ? ` · ${r[4]} theor${r[4] > 1 ? "ies" : "y"} of change` : "") + `</div>`;
+  if (r[1] === "t" && IDX.nodes[n]?.d) h += `<p>${esc(IDX.nodes[n].d)}</p>`;
+  if (r[1] !== "t") {
+    const d = (await dets(s))[n] || {};
+    if (d.d) h += `<p>${esc(d.d)}</p>`;
+    if (d.o) h += `<p class="meta">Originally written: “${esc(d.o)}”</p>`;
+    if (d.a?.length) h += `<h3>Also leads to</h3><ul>` + d.a.map(([an, al, as]) => `<li><a class="lnk" data-n="${an}" data-s="${as}">${esc(al)}</a></li>`).join("") + `</ul>`;
+    if (d.m?.length) h += `<h3>Other authors' wordings merged here</h3><ul>` + d.m.map(x => `<li>${esc(x)}</li>`).join("") + `</ul>`;
+    if (d.src?.length) {
+      h += `<h3>Sources${d.ns > d.src.length ? ` (${d.src.length} of ${d.ns})` : ""}</h3>`;
+      for (const [t, by, date, url, q, row] of d.src)
+        h += `<div class="src"><a class="lnk" href="${esc(url)}" target="_blank" rel="noopener">${esc(t || url)}</a>` +
+             `<div class="who">${esc([by, date].filter(Boolean).join(", "))}` +
+             (row >= 0 ? ` · <a class="lnk" data-row="${row}">its theory of change in the database</a>` : "") + `</div>` +
+             (q ? `<p class="q">“${esc(q)}”</p>` : "") + `</div>`;
+    }
+  }
+  const thru = r[1] === "t" ? IDX.nodes[n] : ((await dets(s))[n] || {});
+  if (thru.nt) {
+    const ti = await tocIndex(thru.t);
+    h += `<h3>Theories of change that pass through here (${fmt(thru.nt)})</h3>` +
+         `<p class="meta">` +
+         `<a class="lnk" id="showall" data-n="${n}" data-s="${s}" data-label="${esc(short(r[0]))}" data-total="${thru.nt}">Show all ${fmt(thru.nt)} in the database</a></p>` +
+         `<ul id="thru">` + thru.t.map(i => tocLi(ti, i)).join("") + `</ul>` +
+         (thru.nt > thru.t.length ? `<button class="morebtn" id="morethru" data-n="${n}" data-s="${s}" data-shown="${thru.t.length}">Show 10 more</button>` : "");
+  }
+  R.innerHTML = h; R.scrollTop = 0;
+}
+document.getElementById("right").addEventListener("click", async e => {
+  const mb = e.target.closest("#morethru");
+  if (mb) {
+    mb.disabled = true; mb.textContent = "Loading…";
+    const rows = await through(+mb.dataset.n, +mb.dataset.s), k = +mb.dataset.shown, ti = await tocIndex(rows.slice(k, k + 10));
+    document.getElementById("thru").insertAdjacentHTML("beforeend", rows.slice(k, k + 10).map(i => tocLi(ti, i)).join(""));
+    mb.dataset.shown = k + 10; mb.disabled = false; mb.textContent = "Show 10 more";
+    if (k + 10 >= rows.length) mb.remove();
+    return;
+  }
+  const all = e.target.closest("#showall");
+  if (all) { e.preventDefault(); toDatabase({type: "through", n: +all.dataset.n, s: +all.dataset.s, label: all.dataset.label, total: +all.dataset.total}); return; }
+  const t = e.target.closest("a[data-row]");
+  if (t) { e.preventDefault(); toDatabase({type: "toc", row: +t.dataset.row}); return; }
+  const a = e.target.closest("a[data-n]"); if (!a) return; e.preventDefault(); reveal(+a.dataset.n, +a.dataset.s);
+});
+
+// ---------------------------------------------------------------- search
+const q = document.getElementById("q"), res = document.getElementById("results");
+let tmr = null, sel = -1, hits = [];
+q.addEventListener("focus", async () => { if (!SEARCH) { document.getElementById("hint").textContent = "Loading…"; SEARCH = await getJSON(BASE + "search.json"); SEARCH.forEach(r => r.lc = r[0].toLowerCase()); document.getElementById("hint").textContent = ""; if (q.value) run(); } });
+q.addEventListener("input", () => { clearTimeout(tmr); tmr = setTimeout(run, 160); });
+q.addEventListener("keydown", e => {
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); sel = Math.max(0, Math.min(hits.length - 1, sel + (e.key === "ArrowDown" ? 1 : -1))); paint(); }
+  else if (e.key === "Enter" && hits[sel]) pick(hits[sel]); else if (e.key === "Escape") res.style.display = "none";
+});
+document.addEventListener("click", e => { if (!e.target.closest("#bar")) res.style.display = "none"; });
+function run() {
+  if (!SEARCH) return;
+  const words = q.value.toLowerCase().split(/\s+/).filter(w => w.length > 1);
+  if (!words.length) { res.style.display = "none"; return; }
+  hits = [];
+  for (let i = 0; i < SEARCH.length; i++) { const r = SEARCH[i]; if (words.every(w => r.lc.includes(w))) hits.push(i); }
+  hits.sort((a, b) => (SEARCH[a][2] === "t" ? -1e9 : 0) - (SEARCH[b][2] === "t" ? -1e9 : 0) || SEARCH[b][3] - SEARCH[a][3]);
+  const total = hits.length; hits = hits.slice(0, 60); sel = 0; paint(total);
+}
+function paint(total) {
+  res.innerHTML = hits.map((i, j) => `<div class="${j === sel ? "sel" : ""}" data-i="${i}">${esc(SEARCH[i][0])} <span class="n">${SEARCH[i][3] ? fmt(SEARCH[i][3]) + " in subtree" : ""}</span></div>`).join("") +
+    (total > hits.length ? `<div class="n" style="cursor:default">${fmt(total)} matches; showing the biggest ${hits.length}. Add words to narrow it.</div>` : "") +
+    (!hits.length ? `<div class="n" style="cursor:default">No step contains all those words.</div>` : "");
+  res.style.display = "block";
+}
+res.addEventListener("click", e => { const d = e.target.closest("div[data-i]"); if (d) pick(+d.dataset.i); });
+function pick(i) { res.style.display = "none"; reveal(i, SEARCH[i][1]); }
+
+// ---------------------------------------------------------------- start
+(async () => {
+  IDX = await getJSON(BASE + "index.json");
+  try { PC = await getJSON("data/poster-colours.json"); } catch (e) { PC = null; }
+  const root = IDX.root, rs = IDX.nodes[root].s, r = await rec(root, rs);
+  const T = document.getElementById("tree");
+  T.innerHTML = `<div class="node">${rowHTML(root, rs, r)}<div class="kids"></div></div>`;
+  open.add(root); await renderKids(T.querySelector(".kids"), root, rs); T.querySelector(".kids").dataset.done = 1;
+  T.querySelector(".row .tg").textContent = "▾";
+  const m = location.hash.match(/n=(\d+)&s=(\d+)/);
+  if (m) reveal(+m[1], +m[2]); else show(root, rs);
+})();
+let lastHash = location.hash;
+window.addEventListener("hashchange", () => {                 // the page around the explorer links into it by hash
+  if (location.hash === lastHash) return;
+  const m = location.hash.match(/n=(\d+)&s=(\d+)/); if (m && IDX) reveal(+m[1], +m[2]);
+});
+</script>
+</body>
+</html>
