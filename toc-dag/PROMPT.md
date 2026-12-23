@@ -30,7 +30,12 @@ Where a step hangs was decided by a model. One pattern to watch: a step many aut
 
 ## Searching the map
 
-For a topic, search with several wordings (the field's usual names, synonyms, what the work is for), open the best hits with `node` (it prints the routes up, the first level of what feeds the step, who states it and the theories of change beneath it), and use `down` to go deeper, to find the step most of the topic hangs from. Report what the tool shows: the steps, grouped by approach; who proposed each (its sources, or the theories of change passing through it); how many theories of change pass through; and the routes up to "AI goes well" (every branch the step serves). Similar steps may sit in two places when authors put them on different routes; say so rather than merging them yourself. Say where the field agrees (many theories of change through a step) and where a step rests on one author.
+For a topic, search with several wordings (the field's usual names, synonyms, what the work is for), open the best hits with `node` (it prints the routes up, the first level of what feeds the step, who states it and the theories of change beneath it), and use `down` to go deeper, to find the step most of the topic hangs from. The person wants three things, so report them in this order:
+1. **The thinking around the topic.** The main approaches the map holds, each in a sentence or two in plain words, and what feeds into each: the kinds of work authors expect to bring it about, a level or two down.
+2. **Sources to read.** For each approach, the most relevant theories of change, with title, authors and link, the ones stating the step first and then the best of those beneath it. Prefer a short list of the most relevant over a long one.
+3. **Why it matters for AI safety.** The routes from the topic up to "AI goes well", in plain words: what the topic is meant to bring about, and through which risks or goals (every branch it serves). Give the number of theories of change that pass through the main steps, so the person can see how much of the field the topic touches.
+
+Similar steps may sit in two places when authors put them on different routes; mention it where it matters, rather than merging them yourself.
 
 ## Placing or filling out a theory of change
 
