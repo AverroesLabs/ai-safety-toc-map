@@ -4,73 +4,70 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Collective Theory of Change of AI Safety: the map and the data</title>
-<meta name="description" content="Every theory of change for AI safety we could find, joined into one map: a poster, an interactive map of 217,000 steps, the raw data with each theory of change drawn as a graph, prompts for using the map with your own AI, and the data and code.">
+<meta name="description" content="Every theory of change for AI safety we could find, joined into one map: a poster, an interactive map of 215,000 steps, the raw data with each theory of change drawn as a graph, prompts for using the map with your own AI, and the data and code.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ag-grid-community@32.3.3/styles/ag-grid.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ag-grid-community@32.3.3/styles/ag-theme-quartz.css">
+<link rel="stylesheet" href="files/site.css">
 <style>
-:root{--fg:#1d1d1f;--muted:#5a5a60;--rule:#e2e2e6;--link:#34557F;--soft:#f6f7f9;--sans:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
-*{box-sizing:border-box}
-body{margin:0;font:16px/1.55 var(--sans);color:var(--fg);background:#fff}
-a{color:var(--link)}
-header.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
-header.top nav{max-width:1240px;margin:0 auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap}
-header.top .brand{font-weight:700;margin-right:auto;text-decoration:none;color:var(--fg)}
-header.top nav a.sec{text-decoration:none;font-size:.95rem;color:var(--muted)}
-header.top nav a.sec:hover{color:var(--fg)}
-main{max-width:1240px;margin:0 auto;padding:0 1.2rem 4rem}
-.hero{padding:2.2rem 0 .6rem}
-.hero > p{max-width:820px}
-.hero h1{font-size:2.1rem;line-height:1.15;margin:0 0 .6rem}
-.hero p{color:#3a3a40;margin:.4rem 0}
-section.part{padding:2.4rem 0 .5rem;border-top:1px solid var(--rule);margin-top:2rem;scroll-margin-top:3.5rem}
-section.part h2{font-size:1.45rem;margin:0 0 .3rem}
-section.part .sub{color:var(--muted);margin:0 0 1rem;max-width:820px}
-.poster{position:relative;border-radius:12px;overflow:hidden;background:#0b0e1a}
+/* The tool in the Averroes Labs site's style (files/site.css: fonts, header, footer), wider for the map and table. */
+:root{--fg:var(--ink);--muted:var(--soft);--rule:#000;--hair:0.6px solid var(--ink);--tint:#f5f5f3}
+body{margin:0;color:var(--ink);background:var(--paper);font-family:var(--serif);font-size:18px;line-height:1.55;
+  font-kerning:normal;font-variant-ligatures:common-ligatures;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.page{max-width:76rem;margin:0 auto;padding:3rem 1.5rem 2.5rem}
+a{color:var(--ink);text-decoration-thickness:0.6px;text-underline-offset:3px}
+main{padding:0 0 1rem}
+.hero{padding:3rem 0 .4rem}
+.hero > p{max-width:44rem}
+.hero h1{font-family:"LM Roman Display",var(--serif);font-weight:400;font-size:2.3rem;line-height:1.15;margin:0 0 1.6rem;text-wrap:balance}
+.hero p{margin:.5rem 0;text-wrap:pretty}
+section.part{padding:2.2rem 0 .5rem;border-top:var(--hair);margin-top:2.6rem;scroll-margin-top:1rem}
+section.part h2{font-weight:700;font-size:1.25rem;margin:0 0 .5rem}
+section.part .sub{margin:0 0 1rem;max-width:44rem}
+.poster{position:relative;overflow:hidden;background:#0b0e1a;border:var(--hair)}
 .poster img{display:block;width:100%;height:auto;cursor:zoom-in}
-.poster.light{background:#fff;border:1px solid var(--rule)}
-.tools{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.6rem 0}
-.btn{font:inherit;font-size:.9rem;padding:.4rem .8rem;border:1px solid var(--rule);border-radius:8px;background:#fff;cursor:pointer;color:var(--fg);text-decoration:none}
-.btn:hover{background:var(--soft)}
-.btn.on{background:#1d1d1f;color:#fff;border-color:#1d1d1f}
-.frame{width:100%;height:860px;border:1px solid var(--rule);border-radius:12px;display:block}
-.uses{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:1rem 0}
+.poster.light{background:#fff}
+.tools{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:1.2rem 0 .7rem}
+.btn{font-family:"LM Roman Caps",var(--serif);font-size:.85rem;letter-spacing:.08em;padding:.3rem .75rem;border:var(--hair);border-radius:0;background:var(--paper);cursor:pointer;color:var(--ink);text-decoration:none}
+.btn:hover{background:var(--tint)}
+.btn.on{background:var(--ink);color:var(--paper)}
+.frame{width:100%;height:860px;border:var(--hair);display:block;margin-top:.6rem}
+.uses{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;margin:1.2rem 0}
 @media (max-width:860px){.uses{grid-template-columns:1fr}}
 .uses .prompt{max-height:none}
-.uses h3{font-size:1rem;margin:0 0 .3rem}
-.uses p{margin:.2rem 0 .5rem;font-size:.92rem;color:#3a3a40}
-table.files{border-collapse:collapse;width:100%;font-size:.93rem;margin:.6rem 0}
-table.files td,table.files th{border-bottom:1px solid var(--rule);padding:.45rem .5rem;text-align:left;vertical-align:top}
-table.files th{font-weight:600;color:#3a3a40}
+.uses h3{font-size:1rem;font-weight:700;margin:0 0 .3rem}
+.uses p{margin:.2rem 0 .6rem;font-size:.95rem}
 .inmap a{cursor:pointer}
-.dv-bar{display:flex;flex-wrap:wrap;gap:.5rem .6rem;align-items:center;margin:.4rem 0 .7rem}
-.dv-bar input[type=search]{flex:1 1 280px;font:inherit;font-size:.95rem;padding:.45rem .7rem;border:1px solid var(--rule);border-radius:8px}
-.dv-bar select{font:inherit;font-size:.88rem;padding:.38rem .4rem;border:1px solid var(--rule);border-radius:8px;background:#fff;max-width:200px}
-.dv-bar label.ck{font-size:.88rem;color:var(--muted);display:flex;gap:.3rem;align-items:center}
-.dv{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:14px}
+.dv-bar{display:flex;flex-wrap:wrap;gap:.5rem .7rem;align-items:center;margin:.4rem 0 .7rem}
+.dv-bar input[type=search]{flex:1 1 280px;font:inherit;font-size:.95rem;padding:.35rem .6rem;border:var(--hair);border-radius:0}
+.dv-bar select{font:inherit;font-size:.85rem;padding:.25rem .35rem;border:var(--hair);border-radius:0;background:var(--paper);max-width:200px}
+.dv-bar label.ck{font-size:.88rem;display:flex;gap:.3rem;align-items:center}
+.dv{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:1rem}
 @media (max-width:980px){.dv{grid-template-columns:1fr}}
 #grid{height:600px;width:100%}
-.ag-theme-quartz{--ag-font-family:var(--sans);--ag-font-size:13.5px;--ag-header-background-color:#f6f7f9;--ag-row-hover-color:#f2f6fb;--ag-selected-row-background-color:#e6eef8;--ag-border-radius:10px;--ag-wrapper-border-radius:10px}
-.detail{border:1px solid var(--rule);border-radius:10px;padding:14px 16px;height:600px;overflow:auto;background:#fff;font-size:.92rem}
-.detail h3{font-size:1.02rem;margin:0 0 .3rem;line-height:1.3}
+#grid.ag-theme-quartz{--ag-font-family:var(--serif);--ag-font-size:14.5px;--ag-foreground-color:#000;--ag-header-background-color:#fff;--ag-header-foreground-color:#000;
+  --ag-border-color:#000;--ag-row-border-color:#e4e4e0;--ag-row-hover-color:var(--tint);--ag-selected-row-background-color:#e9efe9;
+  --ag-border-radius:0;--ag-wrapper-border-radius:0;--ag-header-font-weight:700;--ag-wrapper-border:0.6px solid #000}
+.detail{border:var(--hair);padding:14px 16px;height:600px;overflow:auto;background:var(--paper);font-size:.95rem}
+.detail h3{font-size:1.05rem;margin:0 0 .3rem;line-height:1.3}
 .detail .meta{color:var(--muted);font-size:.85rem;margin-bottom:.6rem}
-.detail blockquote{margin:.5rem 0;padding:.5rem .8rem;border-left:3px solid #c9ced6;background:var(--soft);border-radius:0 6px 6px 0}
-.detail .h{font-weight:600;font-size:.85rem;color:#3a3a40;margin:.9rem 0 .3rem;text-transform:uppercase;letter-spacing:.04em}
+.detail blockquote{margin:.5rem 0;padding:.4rem .8rem;border-left:2px solid var(--ink);font-style:italic}
+.detail .h{font-family:"LM Roman Caps",var(--serif);font-size:.85rem;letter-spacing:.08em;margin:.9rem 0 .3rem}
 .detail ul.links{list-style:none;padding:0;margin:0}
-.detail ul.links li{margin:.25rem 0;padding:.3rem .5rem;background:#f4f7fb;border-radius:6px}
+.detail ul.links li{margin:.25rem 0;padding:.25rem 0;border-bottom:0.6px solid #e4e4e0}
 .detail ul.links li .ar{color:var(--muted);margin:0 .35rem}
 .detail .empty{color:var(--muted)}
 .detail .dag svg{display:block;width:100%;height:auto}
 .detail .dag{margin:.3rem 0}
-.minibtn{font:600 .78rem var(--sans);padding:.15rem .5rem;border:1px solid var(--rule);border-radius:6px;background:#fff;cursor:pointer;margin-left:.4rem;text-transform:none;letter-spacing:0}
-dialog.big{border:0;border-radius:12px;padding:18px 22px;max-width:min(1100px,94vw);width:94vw;box-shadow:0 10px 40px rgba(0,0,0,.25)}
-dialog.big::backdrop{background:rgba(20,22,30,.45)}
+.minibtn{font-family:"LM Roman Caps",var(--serif);font-size:.75rem;letter-spacing:.06em;padding:.1rem .45rem;border:var(--hair);border-radius:0;background:var(--paper);cursor:pointer;margin-left:.4rem}
+dialog.big{border:var(--hair);border-radius:0;padding:18px 22px;max-width:min(1100px,94vw);width:94vw}
+dialog.big::backdrop{background:rgba(0,0,0,.35)}
 dialog.big svg{display:block;width:100%;height:auto}
-.chip{display:inline-block;font-size:.75rem;padding:.05rem .45rem;border-radius:999px;background:#eef0f3;color:#44444a;margin:.1rem .25rem .1rem 0}
+.chip{display:inline-block;font-size:.78rem;padding:0 .4rem;border:0.6px solid #999;color:var(--ink);margin:.1rem .25rem .1rem 0}
 .count{font-size:.9rem;color:var(--muted)}
-.prompt{position:relative;background:#0f1320;color:#e8eaf0;border-radius:12px;padding:16px 18px;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap;max-height:420px;overflow:auto}
-.prompt .copy{position:absolute;top:10px;right:10px;font:600 .8rem var(--sans);background:#fff;color:#1d1d1f;border:0;border-radius:6px;padding:.3rem .6rem;cursor:pointer}
+.prompt{position:relative;background:var(--tint);color:var(--ink);border:var(--hair);padding:2.4rem 18px 16px;font:14px/1.55 var(--mono);white-space:pre-wrap;max-height:420px;overflow:auto}
+.prompt .copy{position:absolute;top:8px;right:8px;font-family:"LM Roman Caps",var(--serif);font-size:.8rem;letter-spacing:.08em;background:var(--paper);color:var(--ink);border:var(--hair);border-radius:0;padding:.15rem .55rem;cursor:pointer}
 .note{font-size:.88rem;color:var(--muted)}
-footer{border-top:1px solid var(--rule);margin-top:3rem;padding:1.2rem 0;color:var(--muted);font-size:.88rem}
+footer .inner a{color:var(--soft)}
 </style>
 <script>
 if (location.protocol === "file:") document.addEventListener("DOMContentLoaded", () => {
@@ -83,12 +80,19 @@ if (location.protocol === "file:") document.addEventListener("DOMContentLoaded",
 </script>
 </head>
 <body>
-<header class="top"><nav>
-  <a class="brand" href="#">The Collective Theory of Change of AI Safety</a>
-  <a class="sec" href="#intro">Introduction</a>
-  <a class="sec" href="#data">Raw data</a>
-  <a class="sec" href="#yours">Prompts</a>
-</nav></header>
+<div class="page">
+<header>
+  <div class="inner">
+    <a class="name home" href="/">Averroes Labs</a>
+    <span class="right"><a class="nav" href="/blog/">Blog</a><details class="menu current"><summary>Tools</summary><div class="menu-list"><a href="/ai-safety-toc-map/" aria-current="page">ToC map</a><a href="/letters/">Letters</a></div></details><span class="place">Cambridge, Massachusetts</span></span>
+  </div>
+  <div class="hatch" aria-hidden="true"></div>
+</header>
+<script>
+  /* close the Tools menu on a click elsewhere or on Escape (as on the site) */
+  document.addEventListener("click", function (e) { document.querySelectorAll("details.menu[open]").forEach(function (d) { if (!d.contains(e.target)) d.removeAttribute("open"); }); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") document.querySelectorAll("details.menu[open]").forEach(function (d) { d.removeAttribute("open"); d.querySelector("summary").focus(); }); });
+</script>
 <main>
 <section class="hero" id="intro">
   <h1>The Collective Theory of Change of AI Safety</h1>
@@ -97,7 +101,7 @@ if (location.protocol === "file:") document.addEventListener("DOMContentLoaded",
   <div class="tools"><button class="btn on" data-pv="day" type="button">Light</button><button class="btn" data-pv="night" type="button">Dark</button>
     <a class="btn" id="psvg" href="https://github.com/AverroesLabs/ai-safety-toc-map/releases/download/v1.0/poster-day.pdf" target="_blank" rel="noopener">Print file (PDF, A0)</a></div>
   <div class="poster light" id="pbox"><a id="plink" href="files/poster-day.png" target="_blank" rel="noopener"><img id="pimg" src="files/poster-day.webp" alt="Poster of the whole map: lines branching out of 'AI goes well' into areas such as loss of control, misuse and flourishing, with example first steps listed down both sides"></a></div>
-  <iframe class="frame" id="explorer" src="explore.html?v=3" title="Interactive map of AI safety theories of change" loading="lazy"></iframe>
+  <iframe class="frame" id="explorer" src="explore.html?v=4" title="Interactive map of AI safety theories of change" loading="lazy"></iframe>
   <p class="sub" style="margin-top:1.2rem">Download the map: <a href="https://github.com/AverroesLabs/ai-safety-toc-map/raw/main/data/toc-graph.json.gz">toc-graph.json.gz</a> (65 MB, gzipped JSON; <a href="https://github.com/AverroesLabs/ai-safety-toc-map/blob/main/data/README.md">format</a>).</p>
 </section>
 
@@ -141,8 +145,14 @@ My project or theory of change (one step, part of a theory of change, or all of 
 
 <dialog class="big" id="bigdag"><div style="display:flex;justify-content:space-between;align-items:center;gap:1rem"><h3 id="bigtitle" style="margin:0;font-size:1.05rem"></h3><button class="btn" type="button" onclick="this.closest('dialog').close()">Close</button></div><div id="bigbody"></div>
 <p class="note">Square boxes are work someone does, rounded boxes are changes in the world, and the heavy outline is the author's goal. Arrows mean "leads to".</p></dialog>
-<footer><a href="https://averroeslabs.org" target="_blank" rel="noopener">Averroes Labs</a> · Built from <span id="nsrc">76,619</span> theories of change. Tell us what is wrong: open an issue on <a href="https://github.com/AverroesLabs/ai-safety-toc-map">GitHub</a>.</footer>
 </main>
+<footer>
+  <div class="inner">
+    <span><a href="https://averroeslabs.org" target="_blank" rel="noopener">Averroes Labs</a> · Built from <span id="nsrc">76,619</span> theories of change. Tell us what is wrong: open an issue on <a href="https://github.com/AverroesLabs/ai-safety-toc-map">GitHub</a>.</span>
+    <span>averroeslabs.org</span>
+  </div>
+</footer>
+</div>
 
 <script src="https://cdn.jsdelivr.net/npm/ag-grid-community@32.3.3/dist/ag-grid-community.min.js"></script>
 <script>
@@ -436,7 +446,7 @@ function dag(st, W) {
 }
 $("#detail").addEventListener("click", e => {
   const a = e.target.closest(".inmap a[data-n]");
-  if (a) { $("#explorer").src = `explore.html?v=3#n=${a.dataset.n}&s=${a.dataset.s}`; $("#explore").scrollIntoView({behavior: "smooth"}); return; }
+  if (a) { $("#explorer").src = `explore.html?v=4#n=${a.dataset.n}&s=${a.dataset.s}`; $("#explore").scrollIntoView({behavior: "smooth"}); return; }
   if (e.target.id !== "enl" || !current) return;
   $("#bigtitle").textContent = current.title; $("#bigbody").innerHTML = dag(current.st, 980); $("#bigdag").showModal();
 });
