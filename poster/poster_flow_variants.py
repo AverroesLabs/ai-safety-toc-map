@@ -1338,8 +1338,12 @@ def render(cv, G, design, inches, dpi, out, png_only):
             if "_names" not in ST:
                 ST["_names"] = {k_: v_ for k_, v_ in json.load(open(ST["label_names"])).items() if not k_.startswith("_")}
             t_ = l["txt"]
-            for o_, n_ in ST["_names"].items():
-                t_ = t_.replace(o_, n_)
+            if t_ in ST["_names"]:                           # a whole label ("Misuse" -> "Avoid misuse")
+                t_ = ST["_names"][t_]
+            else:                                            # a long phrase inside a label
+                for o_, n_ in ST["_names"].items():
+                    if len(o_) > 25:
+                        t_ = t_.replace(o_, n_)
             txt = wrap(t_, 22)
         show_ = man_.get(key_, {}).get("show", l.get("default", True))
         col_ = oklch(*PAL["label"], hue_of(l["col"]))           # in this palette, whatever palette the layout was made in
@@ -1583,14 +1587,15 @@ def render(cv, G, design, inches, dpi, out, png_only):
         u = math.hypot(hx, hy) or 1
         bx, by = hx + 0.07 * hx / u, hy + 0.07 * hy / u
         key = "B:" + b["name"]
+        bname_ = ST.get("_names", {}).get(b["name"], b["name"])   # poster-only name ("X-risk" -> "Avoid X-risk")
         if key in manual:
             bx, by = manual[key]["x"], manual[key]["y"]
         fsb = f * ST.get("branch_scale", 1.0) * (18 + 24 * (b["size"] / total) ** 0.5)
-        cv.export.append(dict(key=key, kind="branch", txt=b["name"], x=bx, y=by, nx=hx, ny=hy, fs=fsb,
+        cv.export.append(dict(key=key, kind="branch", txt=bname_, x=bx, y=by, nx=hx, ny=hy, fs=fsb,
                               color=matplotlib.colors.to_hex(PAL["branch"]), box=0))
         if not ST.get("labels_off"):
             bb_ = ST.get("branch_box", 0.0)                 # branch_box: the same see-through box as the other labels
-            ax.text(bx, by, b["name"], ha="center", va="center", fontsize=fsb, color=PAL["branch"], zorder=7,
+            ax.text(bx, by, bname_, ha="center", va="center", fontsize=fsb, color=PAL["branch"], zorder=7,
                     bbox=dict(boxstyle="round,pad=0.25", fc=PAL["bg"], ec="none", alpha=bb_) if bb_ > 0 else None,
                     path_effects=None if bb_ > 0 else halo(6))
     ax.text(0, 0.022, "AI goes well", ha="center", va="bottom", fontsize=ST.get("root_fs", 46) * f, color=PAL["root_ink"], zorder=8, fontname="cmb10",
@@ -1598,7 +1603,7 @@ def render(cv, G, design, inches, dpi, out, png_only):
     # title, top left, with the year and the Averroes Labs mark beneath (the logo's boxed A begins the name)
     ink = PAL["ink"]
     # (2026-12-23, reader feedback: capitalise Change, and say what the map is for readers who do not know the term)
-    fig.text(0.035, 0.975, ST.get("title", "Theory of Change"), ha="left", va="top", fontsize=96 * f, color=ink)
+    fig.text(0.035, 0.975, ST.get("title", "Theories of Change $-$ AI Safety"), ha="left", va="top", fontsize=96 * f, color=ink)
     fig.text(0.037, 0.975 - 112 * f / (72 * fig.get_size_inches()[1]), ST.get("subtitle", "A roadmap of AI safety, 2026"),
              ha="left", va="top", fontsize=44 * f, color=PAL["sub"])
     H = fig.get_size_inches()[1] * 72                        # page height in points
