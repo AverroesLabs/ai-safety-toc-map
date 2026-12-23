@@ -101,7 +101,7 @@ if (location.protocol === "file:") document.addEventListener("DOMContentLoaded",
   <div class="tools"><button class="btn on" data-pv="day" type="button">Light</button><button class="btn" data-pv="night" type="button">Dark</button>
     <a class="btn" id="psvg" href="https://github.com/AverroesLabs/ai-safety-toc-map/releases/download/v1.0/poster-day.pdf" target="_blank" rel="noopener">Print file (PDF, A0)</a></div>
   <div class="poster light" id="pbox"><a id="plink" href="files/poster-day.png" target="_blank" rel="noopener"><img id="pimg" src="files/poster-day.webp" alt="Poster of the whole map: lines branching out of 'AI goes well' into areas such as loss of control, misuse and flourishing, with example first steps listed down both sides"></a></div>
-  <iframe class="frame" id="explorer" src="explore.html?v=4" title="Interactive map of AI safety theories of change" loading="lazy"></iframe>
+  <iframe class="frame" id="explorer" src="explore.html?v=de135b313d" title="Interactive map of AI safety theories of change" loading="lazy"></iframe>
   <p class="sub" style="margin-top:1.2rem">Download the map: <a href="https://github.com/AverroesLabs/ai-safety-toc-map/raw/main/data/toc-graph.json.gz">toc-graph.json.gz</a> (65 MB, gzipped JSON; <a href="https://github.com/AverroesLabs/ai-safety-toc-map/blob/main/data/README.md">format</a>).</p>
 </section>
 
@@ -157,6 +157,7 @@ My project or theory of change (one step, part of a theory of change, or all of 
 <script src="https://cdn.jsdelivr.net/npm/ag-grid-community@32.3.3/dist/ag-grid-community.min.js"></script>
 <script>
 const $ = s => document.querySelector(s);
+const DATA_V = "de135b313d", vurl = u => u + "?v=" + DATA_V;   // this build's data (see explore.html)
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 
 // --- poster: dark or light ---
@@ -177,11 +178,11 @@ document.querySelectorAll(".prompt .copy").forEach(b => b.addEventListener("clic
 let D, api, chunks = {}, passages = null;
 const FILTERS = [["topic", "Topic"], ["scope", "Scope"], ["platform", "Platform"], ["stated", "Stated"], ["whose", "Whose"]];
 const sel = {};
-function chunk(n) { return chunks[n] ??= fetch(`data/tocs/${String(n).padStart(3, "0")}.json`).then(r => r.json()); }
+function chunk(n) { return chunks[n] ??= fetch(vurl(`data/tocs/${String(n).padStart(3, "0")}.json`)).then(r => r.json()); }
 
 // The table's data (9 MB, 1.4 MB compressed) loads only when the table comes near the screen, or when a link asks for it.
 let gridReady = null;
-function loadGrid() { return gridReady ??= fetch("data/tocs-grid.json").then(r => r.json()).then(d => {
+function loadGrid() { return gridReady ??= fetch(vurl("data/tocs-grid.json")).then(r => r.json()).then(d => {
   D = d;
   const C = Object.fromEntries(d.cols.map((c, i) => [c, i]));
   const rows = d.rows.map((r, i) => ({i, title: r[C.title], author: r[C.author], org: r[C.org], date: r[C.date],
@@ -244,7 +245,7 @@ window.addEventListener("message", e => {
   loadGrid().then(() => { if (m.type === "toc") openRow(m.row); else if (m.type === "through") showThrough(m.n, m.s, m.label); });
 });
 async function showThrough(n, s, label) {                   // every ToC with a step at map node n (shard s) or beneath it
-  const th = await (await fetch(`data/map/th/${s}.json`)).json();
+  const th = await (await fetch(vurl(`data/map/th/${s}.json`))).json();
   showRows(th[n] || [], label);
 }
 function fromHash() {                                        // index.html#row=12 or #through=<node>&s=<shard>&label=...
@@ -446,7 +447,7 @@ function dag(st, W) {
 }
 $("#detail").addEventListener("click", e => {
   const a = e.target.closest(".inmap a[data-n]");
-  if (a) { $("#explorer").src = `explore.html?v=4#n=${a.dataset.n}&s=${a.dataset.s}`; $("#explore").scrollIntoView({behavior: "smooth"}); return; }
+  if (a) { $("#explorer").src = `explore.html?v=${DATA_V}#n=${a.dataset.n}&s=${a.dataset.s}`; $("#explore").scrollIntoView({behavior: "smooth"}); return; }
   if (e.target.id !== "enl" || !current) return;
   $("#bigtitle").textContent = current.title; $("#bigbody").innerHTML = dag(current.st, 980); $("#bigdag").showModal();
 });
