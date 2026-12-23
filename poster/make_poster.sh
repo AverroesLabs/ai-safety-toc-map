@@ -43,5 +43,5 @@ done
 ls -la "$OUT"
 
 # 5. The poster's colours for the web explorer, which colours each row as its part of the map is on the poster.
-$PY poster/poster_colours.py "$WORK/layout.pkl" $OUT/poster-colours.json
+mkdir -p site/public/data && $PY poster/poster_colours.py "$WORK/layout.pkl" $OUT/poster-colours.json
 

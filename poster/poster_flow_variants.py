@@ -1559,7 +1559,9 @@ def render(cv, G, design, inches, dpi, out, png_only):
             else:
                 tx, ty, ha, va, rot = l["p"], yb_, "left", "center", 90
             end = end_of(l)
-            ax.plot([l["ex"], end[0]], [l["ey"], end[1]], color=l["col"], lw=0.45 * f, alpha=0.35, zorder=2.6)
+            # leader lines from the edge text to its dot (2026-12-23, readers found the old 0.45 / 35% ones hard to see)
+            ax.plot([l["ex"], end[0]], [l["ey"], end[1]], color=l["col"], lw=ST.get("leaf_line_lw", 0.9) * f,
+                    alpha=ST.get("leaf_line_alpha", 0.75), zorder=2.6)
             under_ = False                                   # a leader line's end dot under a map label would read as
             for b_ in cv.export:                             # punctuation in the label: leave the dot out there
                 if b_.get("kind") != "label" or not b_.get("show", True):
@@ -1595,8 +1597,10 @@ def render(cv, G, design, inches, dpi, out, png_only):
             bbox=dict(boxstyle="round,pad=0.2", fc=PAL["bg"], ec="none", alpha=0.85))
     # title, top left, with the year and the Averroes Labs mark beneath (the logo's boxed A begins the name)
     ink = PAL["ink"]
-    fig.text(0.035, 0.975, "Theory of change $-$ AI safety", ha="left", va="top", fontsize=96 * f, color=ink)
-    fig.text(0.037, 0.975 - 112 * f / (72 * fig.get_size_inches()[1]), "2026", ha="left", va="top", fontsize=44 * f, color=PAL["sub"])
+    # (2026-12-23, reader feedback: capitalise Change, and say what the map is for readers who do not know the term)
+    fig.text(0.035, 0.975, ST.get("title", "Theory of Change"), ha="left", va="top", fontsize=96 * f, color=ink)
+    fig.text(0.037, 0.975 - 112 * f / (72 * fig.get_size_inches()[1]), ST.get("subtitle", "A roadmap of AI safety, 2026"),
+             ha="left", va="top", fontsize=44 * f, color=PAL["sub"])
     H = fig.get_size_inches()[1] * 72                        # page height in points
     Wp = fig.get_size_inches()[0] * 72
     side = 20 * f                                            # the logo square, in points
