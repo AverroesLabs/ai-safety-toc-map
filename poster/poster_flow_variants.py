@@ -1563,9 +1563,10 @@ def render(cv, G, design, inches, dpi, out, png_only):
             else:
                 tx, ty, ha, va, rot = l["p"], yb_, "left", "center", 90
             end = end_of(l)
-            # leader lines from the edge text to its dot (2026-12-23, readers found the old 0.45 / 35% ones hard to see)
-            ax.plot([l["ex"], end[0]], [l["ey"], end[1]], color=l["col"], lw=ST.get("leaf_line_lw", 0.9) * f,
-                    alpha=ST.get("leaf_line_alpha", 0.75), zorder=2.6)
+            # leader lines from the edge text to its dot (2026-12-23: readers found 0.45 / 35% hard to see, and 0.9 / 75%
+            # made the poster busy, so halfway between)
+            ax.plot([l["ex"], end[0]], [l["ey"], end[1]], color=l["col"], lw=ST.get("leaf_line_lw", 0.65) * f,
+                    alpha=ST.get("leaf_line_alpha", 0.55), zorder=2.6)
             under_ = False                                   # a leader line's end dot under a map label would read as
             for b_ in cv.export:                             # punctuation in the label: leave the dot out there
                 if b_.get("kind") != "label" or not b_.get("show", True):
