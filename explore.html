@@ -88,10 +88,15 @@ function hueFor(label, parentHue, parentIsRoot) {
 }
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const short = l => l.includes(":") && l.indexOf(":") < 40 ? l.slice(0, l.indexOf(":")) : l;
+// The risk areas are named for what they avoid, as on the poster (scripts/phase3/poster_label_names.json), so a risk
+// does not seem to flow into "AI goes well". Display only: colours and search use the map's own labels.
+const AVOID = {"X-risk": "Avoid X-risk", "S-risk": "Avoid S-risk", "Loss of control": "Avoid loss of control", "Misuse": "Avoid misuse",
+  "Concentration of power": "Avoid concentration of power", "Accidents": "Avoid accidents", "Disempowerment": "Avoid disempowerment", "War": "Avoid war"};
+const shown = l => { const k = short(l); return AVOID[k] && l.startsWith(k + ":") ? AVOID[k] + l.slice(k.length) : l; };
 const fmt = n => n.toLocaleString("en-GB");
 // Each build stamps its data with a version (stage_pages.py fills in DATA_V), so a browser never mixes cached files from
 // two builds: node numbers change between builds, and a stale branch file would not hold the nodes the new index names.
-const DATA_V = "de135b313d";
+const DATA_V = "a27692c753";
 async function getJSON(u) { const r = await fetch(u + (u.includes("?") ? "&" : "?") + "v=" + DATA_V); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }
 async function tree(s) { if (TREES[s]) return TREES[s]; PENDING["t" + s] ??= getJSON(`${BASE}t/${s}.json`); return TREES[s] = await PENDING["t" + s]; }
 async function dets(s) { if (DETS[s]) return DETS[s]; PENDING["d" + s] ??= getJSON(`${BASE}d/${s}.json`); return DETS[s] = await PENDING["d" + s]; }
@@ -130,7 +135,7 @@ function rowHTML(n, s, r) {
   const k = r[1], hasKids = r[6].length > 0, h = HUE.get(n);
   const st = h == null ? "" : ` style="--rc:${lineCol(h)};--rt:oklch(0.975 0.022 ${h})"`;
   return `<div class="row ${k}${h == null ? "" : " c"}" data-n="${n}" data-s="${s}"${st}><span class="tg">${hasKids ? (open.has(n) ? "▾" : "▸") : ""}</span>` +
-         `<span class="lb">${esc(r[0])}</span>` +
+         `<span class="lb">${esc(shown(r[0]))}</span>` +
          `<span class="n">${sizes(r)}${r[3] > 1 && k !== "t" ? " · " + r[3] + " authors" : ""}</span></div>`;
 }
 async function renderKids(el, n, s, limit = 60) {
@@ -188,8 +193,8 @@ async function show(n, s) {
   const r = await rec(n, s), path = await pathTo(n, s);
   const R = document.getElementById("right");
   const col = HUE.get(n) != null ? lineCol(HUE.get(n)) : (BRANCH_COL[branchOf(path)] || "var(--ink)");
-  let h = `<div class="path">` + path.slice(0, -1).map(([pn, ps]) => `<a data-n="${pn}" data-s="${ps}">${esc(short(TREES[ps][pn][0]))}</a>`).join(" › ") + `</div>`;
-  h += `<h2 style="border-left:4px solid ${col};padding-left:10px">${esc(r[0])}</h2>`;
+  let h = `<div class="path">` + path.slice(0, -1).map(([pn, ps]) => `<a data-n="${pn}" data-s="${ps}">${esc(short(shown(TREES[ps][pn][0])))}</a>`).join(" › ") + `</div>`;
+  h += `<h2 style="border-left:4px solid ${col};padding-left:10px">${esc(shown(r[0]))}</h2>`;
   h += `<div class="meta">${r[1] === "t" ? "Area written by hand" : r[1] === "f" ? "Family of similar work, grouped by a model" : r[1] === "g" ? "Group named by a model" : "Step from published theories of change"}` +
        (r[6].length ? ` · ${sizes(r, true)}` : "") + (r[3] && r[1] !== "t" ? ` · ${r[3]} author${r[3] > 1 ? "s" : ""}` : "") +
        (r[4] && r[1] !== "t" ? ` · ${r[4]} theor${r[4] > 1 ? "ies" : "y"} of change` : "") + `</div>`;
@@ -257,7 +262,7 @@ function run() {
   const total = hits.length; hits = hits.slice(0, 60); sel = 0; paint(total);
 }
 function paint(total) {
-  res.innerHTML = hits.map((i, j) => `<div class="${j === sel ? "sel" : ""}" data-i="${i}">${esc(SEARCH[i][0])} <span class="n">${SEARCH[i][3] ? fmt(SEARCH[i][3]) + " in subtree" : ""}</span></div>`).join("") +
+  res.innerHTML = hits.map((i, j) => `<div class="${j === sel ? "sel" : ""}" data-i="${i}">${esc(shown(SEARCH[i][0]))} <span class="n">${SEARCH[i][3] ? fmt(SEARCH[i][3]) + " in subtree" : ""}</span></div>`).join("") +
     (total > hits.length ? `<div class="n" style="cursor:default">${fmt(total)} matches; showing the biggest ${hits.length}. Add words to narrow it.</div>` : "") +
     (!hits.length ? `<div class="n" style="cursor:default">No step contains all those words.</div>` : "");
   res.style.display = "block";

@@ -101,7 +101,7 @@ if (location.protocol === "file:") document.addEventListener("DOMContentLoaded",
   <div class="tools"><button class="btn on" data-pv="day" type="button">Light</button><button class="btn" data-pv="night" type="button">Dark</button>
     <a class="btn" id="psvg" href="https://github.com/AverroesLabs/ai-safety-toc-map/releases/download/v1.0/poster-day.pdf" target="_blank" rel="noopener">Print file (PDF, A0)</a></div>
   <div class="poster light" id="pbox"><a id="plink" href="files/poster-day.png" target="_blank" rel="noopener"><img id="pimg" src="files/poster-day.webp" alt="Poster of the whole map: lines branching out of 'AI goes well' into areas such as loss of control, misuse and flourishing, with example first steps listed down both sides"></a></div>
-  <iframe class="frame" id="explorer" src="explore.html?v=de135b313d" title="Interactive map of AI safety theories of change" loading="lazy"></iframe>
+  <iframe class="frame" id="explorer" src="explore.html?v=a27692c753" title="Interactive map of AI safety theories of change" loading="lazy"></iframe>
   <p class="sub" style="margin-top:1.2rem">Download the map: <a href="https://github.com/AverroesLabs/ai-safety-toc-map/raw/main/data/toc-graph.json.gz">toc-graph.json.gz</a> (65 MB, gzipped JSON; <a href="https://github.com/AverroesLabs/ai-safety-toc-map/blob/main/data/README.md">format</a>).</p>
 </section>
 
@@ -157,7 +157,7 @@ My project or theory of change (one step, part of a theory of change, or all of 
 <script src="https://cdn.jsdelivr.net/npm/ag-grid-community@32.3.3/dist/ag-grid-community.min.js"></script>
 <script>
 const $ = s => document.querySelector(s);
-const DATA_V = "de135b313d", vurl = u => u + "?v=" + DATA_V;   // this build's data (see explore.html)
+const DATA_V = "a27692c753", vurl = u => u + "?v=" + DATA_V;   // this build's data (see explore.html)
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 
 // --- poster: dark or light ---
