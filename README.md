@@ -1,6 +1,6 @@
 # A map of AI safety theories of change
 
-Almost everyone working on AI safety has an account of how their work helps: a theory of change, a chain of steps from what they do to the outcome it should bring about. We collected 76,619 of them from blogs, forums, organisation sites, grant pages and papers, turned each into a small graph of steps, and merged the graphs into one map of about 215,000 steps under a hand-built tree of how AI could go well. The web page, with the poster, an explorer for the map and a table of the raw data, is at **[link to be added]**.
+Almost everyone working on AI safety has an account of how their work helps: a theory of change, a chain of steps from what they do to the outcome it should bring about. We collected 76,619 of them from blogs, forums, organisation sites, grant pages and papers, turned each into a small graph of steps, and merged the graphs into one map of about 215,000 steps under a hand-built tree of how AI could go well. The web page, with the poster, an explorer for the map and a table of the raw data, is at **[averroeslabs.org/ai-safety-toc-map](https://averroeslabs.org/ai-safety-toc-map/)**.
 
 ## What is here
 
