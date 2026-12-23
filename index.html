@@ -412,16 +412,16 @@ function dag(st, W) {
   Object.entries(inP).forEach(([b, l]) => { aim(l, box[b], sg => sg.p.length > 2 ? cx(sg.p[sg.p.length - 2]) : sg.x0); l.forEach(sg => sg.x1 = sg.px); });
   const mid = "m" + Math.random().toString(36).slice(2, 7);
   const Wtot = Wd + (W0 - W);
-  let o = `<svg viewBox="0 0 ${Wtot} ${H}" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
-    <defs><marker id="${mid}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#5f5f66"/></marker>
-    <marker id="${mid}l" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#7D5A73"/></marker></defs>`;
+  let o = `<svg viewBox="0 0 ${Wtot} ${H}" xmlns="http://www.w3.org/2000/svg" font-family="LM Roman, Latin Modern Roman, CMU Serif, Times New Roman, serif">
+    <defs><marker id="${mid}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#000"/></marker>
+    <marker id="${mid}l" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#000"/></marker></defs>`;
   loops.forEach(([a, b], k) => {   // a loop back up: down into the gap below a's row, right to the margin, up, and into b from above
     const A = box[a], B = box[b], lane = Wd + 10 + 8 * k, r = 5;
     const sx = A.x + A.w - 10 - 4 * k, tx = B.x + B.w - 10 - 4 * k;
     const gy1 = band[rowOf[a]].y + band[rowOf[a]].h + gapY * (0.3 + 0.1 * k), gy2 = band[rowOf[b]].y - gapY * (0.3 + 0.1 * k);
     o += `<path d="M${sx},${A.y + A.h} L${sx},${gy1 - r} Q${sx},${gy1} ${sx + r},${gy1} L${lane - r},${gy1} Q${lane},${gy1} ${lane},${gy1 - r}
       L${lane},${gy2 + r} Q${lane},${gy2} ${lane - r},${gy2} L${tx + r},${gy2} Q${tx},${gy2} ${tx},${gy2 + r} L${tx},${B.y - 2}"
-      fill="none" stroke="#7D5A73" stroke-width="1.25" stroke-dasharray="5,3" marker-end="url(#${mid}l)"><title>Loops back: the author's route repeats</title></path>`;
+      fill="none" stroke="#000" stroke-width="0.8" stroke-dasharray="4,3" marker-end="url(#${mid}l)"><title>Loops back: the author's route repeats</title></path>`;
   });
   for (const sg of segs) {
     const p = sg.p, a = box[p[0]], b = box[p[p.length - 1]];
@@ -434,14 +434,16 @@ function dag(st, W) {
       if (x1 === x2 && k % 2 === 1) { dpath += ` L${x2},${y2}`; continue; }   // straight through a waypoint's row
       const kk = (y2 - y1) / 2; dpath += ` C${x1},${y1 + kk} ${x2},${y2 - kk} ${x2},${y2}`;
     }
-    o += `<path d="${dpath}" fill="none" stroke="#7a7a80" stroke-width="1.25" marker-end="url(#${mid})"/>`;
+    o += `<path d="${dpath}" fill="none" stroke="#000" stroke-width="0.8" marker-end="url(#${mid})"/>`;
   }
   st.nodes.forEach(([label, t], i) => { const b = box[i];
-    const rx = t === "g" ? Math.min(b.h / 2, 16) : t === "a" ? 2 : 10;
-    const fill = t === "g" ? "#fff" : "#DCE6F2", line = t === "g" ? "#1d1d1f" : "#34557F", sw = t === "g" ? 2.2 : 1.1;
+    // the site's figures: white boxes with black hairlines; square for work someone does, rounded for changes in the
+    // world, a heavy outline for the author's goal
+    const rx = t === "g" ? Math.min(b.h / 2, 16) : t === "a" ? 0 : 8;
+    const fill = "#fff", line = "#000", sw = t === "g" ? 2 : 0.8;
     o += `<g><title>${esc(label)}</title><rect x="${b.x}" y="${b.y}" width="${b.w}" height="${b.h}" rx="${rx}" fill="${fill}" stroke="${line}" stroke-width="${sw}"/>`;
     const y0 = b.y + b.h / 2 - (b.lines.length - 1) * fs * 0.625 + fs * 0.35;
-    b.lines.forEach((l, k) => o += `<text x="${b.x + b.w / 2}" y="${y0 + k * fs * 1.25}" font-size="${fs}" text-anchor="middle" fill="#1d1d1f">${esc(l)}</text>`);
+    b.lines.forEach((l, k) => o += `<text x="${b.x + b.w / 2}" y="${y0 + k * fs * 1.25}" font-size="${fs}" text-anchor="middle" fill="#000">${esc(l)}</text>`);
     o += "</g>"; });
   return o + "</svg>";
 }
