@@ -19,7 +19,7 @@ Two more files are too big for git and come with the [latest release](https://gi
 1. **Find theories of change.** A model screens each document, then copies out every passage that states a theory of change ([prompt](prompts/1-find-tocs.md); `pipeline/1_find_tocs.py`).
 2. **Turn each into a graph.** A model lists the steps of each theory of change and links them in "leads to" order, keeping the quote behind every step ([prompt](prompts/2-extract-graph.md); `pipeline/2_extract_graph.py`).
 3. **Place and merge.** Judges walk each step down the hand-built tree to where it belongs and merge steps that different authors state the same way (`pipeline/3_place.py`).
-4. **Clean.** Wide nodes are split into families of similar work, and checks fix reversed links, vague parents and misplaced steps (`pipeline/4_clean.sh`).
+4. **Clean.** Wide nodes are split into families of similar work, and checks fix reversed links, vague parents and misplaced steps. Then the authors' own links between steps are put back as further edges: a link that a longer path already covers is removed, and the rest are walked down to the most specific step they lead to (`pipeline/4_clean.sh`, `pipeline/lib/refine_links.py`).
 5. **Export.** The map is written as the files the web page and the tool read (`pipeline/5_export.py`).
 
 The poster is drawn from the map by `poster/make_poster.sh`, with no model calls.

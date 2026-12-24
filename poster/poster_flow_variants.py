@@ -1433,7 +1433,7 @@ def render(cv, G, design, inches, dpi, out, png_only):
                     linespacing=1.0, zorder=6, multialignment="left" if side else "right",
                     bbox=dict(boxstyle="round,pad=0.25", fc=PAL["bg"], ec="none", alpha=0.82) if l["it"].get("near_node") else None)
     cv.title_depth = 0.025 * fig.get_size_inches()[1] * 72 + (112 + 44 + 22 + 20 + 10) * f
-    if cv.leaf_labels:
+    if cv.leaf_labels and not ST.get("plain"):            # plain: the map and its labels only (blog figure, 2026-12-24)
         # first steps along the poster's edges, clear of the drawing: each goes to the left margin, the right margin or
         # the bottom edge, whichever its region faces (the top belongs to the title); labels on one edge are spread out
         # so none overlap, and a faint hairline runs from each to its dot
@@ -1604,6 +1604,10 @@ def render(cv, G, design, inches, dpi, out, png_only):
     # title, top left, with the year and the Averroes Labs mark beneath (the logo's boxed A begins the name)
     ink = PAL["ink"]
     # (2026-12-23, reader feedback: capitalise Change, and say what the map is for readers who do not know the term)
+    if ST.get("plain"):                                     # no title, year or logo either
+        for ext in (("png",) if png_only else ("pdf", "png")):
+            fig.savefig(os.path.join(out, f"flow-{design}{cv.suffix}.{ext}"), dpi=dpi, facecolor=PAL["bg"])
+        return
     fig.text(0.035, 0.975, ST.get("title", "Theories of Change $-$ AI Safety"), ha="left", va="top", fontsize=96 * f, color=ink)
     fig.text(0.037, 0.975 - 112 * f / (72 * fig.get_size_inches()[1]), ST.get("subtitle", "A roadmap of AI safety, 2026"),
              ha="left", va="top", fontsize=44 * f, color=PAL["sub"])

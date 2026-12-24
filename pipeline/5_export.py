@@ -66,7 +66,8 @@ def main():
     ap.add_argument("--out", default=os.path.join(ROOT, "site", "data"))
     ap.add_argument("--quote", type=int, default=300); ap.add_argument("--max-sources", type=int, default=6)
     a = ap.parse_args()
-    g = json.load(open(os.path.join(ROOT, "site", f"{a.map_set}-tax", "data", "toc-graph.json")))
+    mp = os.path.join(ROOT, "site", f"{a.map_set}-tax", "data", "toc-graph.json")
+    g = json.load(open(mp) if os.path.exists(mp) else gzip.open(mp + ".gz", "rt"))
     N = {n["id"]: n for n in g["nodes"]}
     edges = g["edges"]
     del g
@@ -133,15 +134,34 @@ def main():
     own = {x: set(N[x]["tocs"]) if "tocs" in N[x] else {s_.get("id") for s_ in N[x].get("sources", []) if s_.get("id")}
            for x in order}
     # (steps from one ToC at or beneath the node, counted; ties broken by row number so the order is stable)
+    # A theory of change passes through every node one of its steps can reach, by its tree parent or by any other
+    # parent (the authors' own links, scripts/phase3/refine_links.py, 2026-12-23). Accumulated in topological order
+    # over all edges; a node's counter is freed once every node it leads to has taken it.
+    # (a hand-built node's own extra links are routes for tocmap.py, not membership: following them would put a whole
+    # subtree, such as all of Alignment, in a second branch)
+    # Counted along the tree only: a theory of change passes through the nodes its own steps sit in and their ancestors.
+    # Following the authors' links as well would chain authors together (a step another author linked into Misuse
+    # would put every theory of change beneath it in Misuse); the links stay in the map as routes ("also leads to").
+    ups = {x: ([par[x]] if x in par else []) for x in order}
+    indeg = collections.Counter(t for x in order for t in ups[x])
+    left_ = {x: len(ups[x]) for x in order}
     through_n, through_ids = {}, {}
     acc = {}
-    for x in reversed(order):
-        c = collections.Counter({t: 1 for t in own[x]})
-        for k in kids[x]:
-            c.update(acc.pop(k))
+    q = collections.deque(x for x in order if indeg[x] == 0)
+    seen_ = 0
+    while q:
+        x = q.popleft(); seen_ += 1
+        c = acc.pop(x, collections.Counter())
+        c.update({t: 1 for t in own[x]})
         through_n[x] = len(c)
         through_ids[x] = [t for t, _ in sorted(c.items(), key=lambda kv: (-kv[1], row_of.get(kv[0], 10**9)))]
-        acc[x] = c
+        for t in ups[x]:
+            acc.setdefault(t, collections.Counter()).update(c)
+            indeg[t] -= 1
+            if indeg[t] == 0:
+                q.append(t)
+    if seen_ != len(order):
+        raise SystemExit(f"the map has a cycle: {len(order) - seen_} nodes never reached in topological order")
     del acc
     through_rows = {x: [row_of[t] for t in through_ids[x] if t in row_of] for x in order}
     TOP = 10                                                 # shown first in the explorer; the rest is in map/th/

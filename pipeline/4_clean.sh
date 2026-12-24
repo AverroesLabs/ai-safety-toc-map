@@ -14,3 +14,5 @@ python3 $L/replace_leftovers.py --map lifted.json --apply leftovers.csv --out pl
 python3 $L/release_fixes.py --map placed.json --judge-dir release       # hold out odd steps; move multi-author steps off one author's chain
 python3 $L/release_fixes.py --map placed.json --apply release --out final.json
 python3 $L/rebuild_members.py final.json final.json.gz                 # every node's full list of theories of change
+python3 $L/refine_links.py final.json.gz --out linked.json.gz --batch  # put the authors' own links back: links a longer path
+                                                                         # covers removed, the rest walked down to the most specific step
