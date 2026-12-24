@@ -123,9 +123,10 @@ def main():
     # the explorer refers to theories of change by row number, which is far shorter than their ids
     csv.field_size_limit(10**9)
     row_of, i_, toc_info = {}, 0, {}
+    priv_ids = set()
     for r in csv.DictReader(open(os.path.join(ROOT, "data", "release", "tocs.csv"))):
         if r["round"] == "1" and "coefficientgiving.org" in r["url"]:
-            continue
+            priv_ids.add(r["toc_id"]); continue
         row_of[r["toc_id"]] = i_; i_ += 1
         toc_info[r["toc_id"]] = [r["title"], r["author"].replace("_", " "), r["url"]]
     # the theories of change that pass through each node (a step at the node or beneath it), most steps here first
@@ -133,6 +134,12 @@ def main():
     # "sources" list is cut at 12), or the sources where a map has no such list
     own = {x: set(N[x]["tocs"]) if "tocs" in N[x] else {s_.get("id") for s_ in N[x].get("sources", []) if s_.get("id")}
            for x in order}
+    # private sources stay private: the 27 round-1 Coefficient Giving theories of change are left out of every list and
+    # count (their ids name the pages; 2026-12-24, they had reached the public map's "tocs" lists through rebuild_members)
+    pub_ids = set(row_of)
+    import hashlib as _h                                     # a node named after a private theory of change's step (a merged
+    pid = lambda x: ("step-" + _h.md5(x.encode()).hexdigest()[:12]) if x.split("#")[0] in priv_ids else x   # node keeps public sources) gets a neutral id
+    own = {x: {t for t in v if t in pub_ids} for x, v in own.items()}
     # (steps from one ToC at or beneath the node, counted; ties broken by row number so the order is stable)
     # A theory of change passes through every node one of its steps can reach, by its tree parent or by any other
     # parent (the authors' own links, scripts/phase3/refine_links.py, 2026-12-23). Accumulated in topological order
@@ -201,7 +208,7 @@ def main():
                         q if len(q) <= a.quote else q[:a.quote].rsplit(" ", 1)[0] + "…", row_of.get(s.get("id", ""), -1)])
         dets[s_][num[x]] = {"src": src[:a.max_sources], "ns": len(seen), "m": (n.get("merged_steps") or [])[:8],
                        "a": [[num[t], N[t]["label"], shard.get(t)] for t in also.get(x, [])[:8] if t in num],
-                       "id": x, "nt": through_n[x], "t": through_rows[x][:TOP],
+                       "id": pid(x), "nt": through_n[x], "t": through_rows[x][:TOP],
                        "o": n.get("label_original", ""), "d": (n.get("description") or "")[:300] if kind(x) != "s" else ""}
     for s_, t in trees.items():
         json.dump(t, open(os.path.join(a.out, "map", "t", f"{s_}.json"), "w"), separators=(",", ":"))
@@ -232,15 +239,15 @@ def main():
     # the slim map for tocmap.py
     slim_nodes = []
     for x in order:
-        n = dict(N[x])
+        n = dict(N[x]); n["id"] = pid(x)
         n["sources"] = [{k: (v[:200] if k == "quote" and isinstance(v, str) else v) for k, v in s.items()
                          if k in ("id", "title", "url", "by", "date", "quote")} for s in n.get("sources", [])[:4]]
         n["merged_steps"] = (n.get("merged_steps") or [])[:10]
         n["tocs"] = sorted(own[x])                               # ToCs with a step merged into this node
         n["tocs_through"] = through_ids[x]                       # ToCs with a step here or beneath, most steps first
         slim_nodes.append(n)
-    slim_edges = [{"source": x, "target": par[x]} for x in order if x in par] + \
-                 [{"source": x, "target": t} for x in order for t in also.get(x, [])]
+    slim_edges = [{"source": pid(x), "target": pid(par[x])} for x in order if x in par] + \
+                 [{"source": pid(x), "target": pid(t)} for x in order for t in also.get(x, [])]
     with gzip.open(os.path.join(a.out, "toc-graph-slim.json.gz"), "wt") as f:
         used = {t for n in slim_nodes for t in n.get("tocs", [])}
         json.dump({"set": a.map_set, "tocs": {t: toc_info[t] for t in sorted(used) if t in toc_info},
