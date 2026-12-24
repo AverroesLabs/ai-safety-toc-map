@@ -16,15 +16,15 @@ Reads site/<map-set>-tax/data/toc-graph.json (about 230,000 nodes, 300 MB: too b
   lists "tocs" (the ToC ids with a step merged into it) and "tocs_through" (every ToC id with a step at it or beneath
   it, most steps first);
 - where.json.gz: for each ToC, where each of its extracted steps sits in the map (read by export_grid.py; not served).
-Left out: sources from coefficientgiving.org (round 1, fetched against that site's wishes); a step whose only sources
-were those is left out and its children move up to its parent.
+Nothing is left out by source since 2026-12-24 (Jason: the round-1 Coefficient Giving entries, once left out because
+they were fetched against that site's wishes, are included like any other source); PRIVATE stays as the hook.
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "lib"))
 import argparse, collections, csv, gzip, json, os, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-PRIVATE = ("coefficientgiving.org",)
+PRIVATE = ()   # Jason, 2026-12-24: Coefficient Giving included like any other source
 # research agendas the hand-built descriptions cite by code (research_notes/research-areas/technical.md)
 AGENDAS = {"SR2025": "the 2025 Shallow Review of technical AI safety", "SC2025": "the 2025 Singapore Consensus",
            "SC2026": "the 2026 Singapore Consensus", "AISI-AP2025": "the AISI Alignment Project agenda",
@@ -125,8 +125,6 @@ def main():
     row_of, i_, toc_info = {}, 0, {}
     priv_ids = set()
     for r in csv.DictReader(open(os.path.join(ROOT, "data", "release", "tocs.csv"))):
-        if r["round"] == "1" and "coefficientgiving.org" in r["url"]:
-            priv_ids.add(r["toc_id"]); continue
         row_of[r["toc_id"]] = i_; i_ += 1
         toc_info[r["toc_id"]] = [r["title"], r["author"].replace("_", " "), r["url"]]
     # the theories of change that pass through each node (a step at the node or beneath it), most steps here first
