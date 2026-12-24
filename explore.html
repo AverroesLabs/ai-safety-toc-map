@@ -95,7 +95,7 @@ const shown = l => { const k = short(l); return AVOID[k] && l.startsWith(k + ":"
 const fmt = n => n.toLocaleString("en-GB");
 // Each build stamps its data with a version (stage_pages.py fills in DATA_V), so a browser never mixes cached files from
 // two builds: node numbers change between builds, and a stale branch file would not hold the nodes the new index names.
-const DATA_V = "885bd4c72d";
+const DATA_V = "4c1089eec0";
 async function getJSON(u) { const r = await fetch(u + (u.includes("?") ? "&" : "?") + "v=" + DATA_V); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }
 async function tree(s) { if (TREES[s]) return TREES[s]; PENDING["t" + s] ??= getJSON(`${BASE}t/${s}.json`); return TREES[s] = await PENDING["t" + s]; }
 async function dets(s) { if (DETS[s]) return DETS[s]; PENDING["d" + s] ??= getJSON(`${BASE}d/${s}.json`); return DETS[s] = await PENDING["d" + s]; }
