@@ -1,7 +1,14 @@
 {
- "_about": "Shorter names for labels on the poster only (Jason, 2026-12-22). Each phrase is replaced wherever it appears in a label; the map's own node names are unchanged, and the label editor still matches labels by their original wording. Short names match a whole label only (2026-12-23: the two risk branches read as goals, \"Reduce X-risk\" and \"Reduce S-risk\", so a risk does not seem to flow into \"AI goes well\").",
+ "_about": "Names for labels on the poster only. A whole-label match is replaced; a phrase longer than 25 characters is also replaced inside longer labels. The map keeps its own node names, and the label editor matches labels by their original wording. 2026-12-22: first short names (Jason). 2026-12-23: the risk branches read as goals. 2026-12-24 (reviewers, then Jason): the risks named as actions (\"Avoid war\", \"Minimize concentration of power\"), the approaches keep their names; American spelling. Names can also be changed one by one in the label editor, which saves them in positions-final.json.",
+ "X-risk": "Reduce X-risk",
+ "S-risk": "Reduce S-risk",
+ "Loss of control": "Avoid loss of control",
+ "Misuse": "Prevent misuse",
+ "Accidents": "Prevent accidents",
+ "War": "Avoid war",
+ "Concentration of power": "Minimize concentration of power",
+ "Disempowerment": "Minimize disempowerment",
  "AI systems are not capable enough to overpower or evade humans": "AI stays weaker than humans",
  "Attackers cannot get models with dangerous capabilities": "Attackers cannot access dangerous models",
- "X-risk": "Reduce X-risk",
- "S-risk": "Reduce S-risk"
+ "Society's defences withstand and stop AI-enabled harm": "Society's defenses withstand AI-enabled harm"
 }

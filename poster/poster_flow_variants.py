@@ -1345,6 +1345,8 @@ def render(cv, G, design, inches, dpi, out, png_only):
                     if len(o_) > 25:
                         t_ = t_.replace(o_, n_)
             txt = wrap(t_, 22)
+        if man_.get(key_, {}).get("name"):                   # renamed in the label editor (2026-12-24)
+            txt = wrap(man_[key_]["name"], 22)
         show_ = man_.get(key_, {}).get("show", l.get("default", True))
         col_ = oklch(*PAL["label"], hue_of(l["col"]))           # in this palette, whatever palette the layout was made in
         labs.append(dict(txt=txt, fs=fs, it=dict(deep=col_, near_node=True), ax=l["anchor"][0], ay=l["anchor"][1],
@@ -1591,6 +1593,7 @@ def render(cv, G, design, inches, dpi, out, png_only):
         bname_ = ST.get("_names", {}).get(b["name"], b["name"])   # poster-only name ("X-risk" -> "Reduce X-risk")
         if key in manual:
             bx, by = manual[key]["x"], manual[key]["y"]
+            bname_ = manual[key].get("name") or bname_         # renamed in the label editor (2026-12-24)
         fsb = f * ST.get("branch_scale", 1.0) * (18 + 24 * (b["size"] / total) ** 0.5)
         cv.export.append(dict(key=key, kind="branch", txt=bname_, x=bx, y=by, nx=hx, ny=hy, fs=fsb,
                               color=matplotlib.colors.to_hex(PAL["branch"]), box=0))
@@ -1608,8 +1611,8 @@ def render(cv, G, design, inches, dpi, out, png_only):
         for ext in (("png",) if png_only else ("pdf", "png")):
             fig.savefig(os.path.join(out, f"flow-{design}{cv.suffix}.{ext}"), dpi=dpi, facecolor=PAL["bg"])
         return
-    fig.text(0.035, 0.975, ST.get("title", "Theories of Change $-$ AI Safety"), ha="left", va="top", fontsize=96 * f, color=ink)
-    fig.text(0.037, 0.975 - 112 * f / (72 * fig.get_size_inches()[1]), ST.get("subtitle", "A roadmap of AI safety, 2026"),
+    fig.text(0.035, 0.975, ST.get("title", "Making AI Go Well"), ha="left", va="top", fontsize=96 * f, color=ink)
+    fig.text(0.037, 0.975 - 112 * f / (72 * fig.get_size_inches()[1]), ST.get("subtitle", "The Collective Theory of Change of AI Safety, 2026"),
              ha="left", va="top", fontsize=44 * f, color=PAL["sub"])
     H = fig.get_size_inches()[1] * 72                        # page height in points
     Wp = fig.get_size_inches()[0] * 72
