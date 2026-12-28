@@ -81,13 +81,13 @@ if (location.protocol === "file:") document.addEventListener("DOMContentLoaded",
 </head>
 <body>
 <div class="page">
-<header>
+<div class="site-head"><header>
   <div class="inner">
-    <a class="name home" href="/">Averroes Labs</a>
+    <a class="name home" href="/"><img class="logo" src="/favicon.png" alt="" width="26" height="26"><span class="vh">A</span>verroes Labs</a>
     <span class="right"><a class="nav" href="/blog/">Blog</a><details class="menu current"><summary>Tools</summary><div class="menu-list"><a href="/ai-safety-toc-map/" aria-current="page">ToC map</a><a href="/letters/">Letters</a></div></details><span class="place">Cambridge, Massachusetts</span></span>
   </div>
   <div class="hatch" aria-hidden="true"></div>
-</header>
+</header></div>
 <script>
   /* close the Tools menu on a click elsewhere or on Escape (as on the site) */
   document.addEventListener("click", function (e) { document.querySelectorAll("details.menu[open]").forEach(function (d) { if (!d.contains(e.target)) d.removeAttribute("open"); }); });

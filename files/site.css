@@ -34,6 +34,11 @@
     background-color: var(--paper);
   }
 
+  html { scrollbar-gutter: stable; }   /* every page keeps room for a scrollbar, so the header never shifts (Jason, 2026-12-27) */
+  /* the header sits in the home page's column: 40rem wide, 4.5rem from the top, logo before the name */
+  .site-head { max-width: 40rem; margin: 0 auto; padding: 1.5rem 1.5rem 0; }   /* plus the page's 3rem top padding = 4.5rem */
+  .name .logo { display: inline-block; width: 1.6rem; height: 1.6rem; vertical-align: -0.434rem; margin-right: 0.1rem; }
+  .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   header { border-top: 2px solid var(--ink); padding-top: 3px; }
   header .inner {
     border-top: 0.6px solid var(--ink);
