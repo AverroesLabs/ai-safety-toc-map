@@ -105,25 +105,6 @@ if (location.protocol === "file:") document.addEventListener("DOMContentLoaded",
   <p class="sub" style="margin-top:1.2rem">Download the map: <a href="https://github.com/AverroesLabs/ai-safety-toc-map/raw/main/data/toc-graph.json.gz">toc-graph.json.gz</a> (68 MB, gzipped JSON; <a href="https://github.com/AverroesLabs/ai-safety-toc-map/blob/main/data/README.md">format</a>).</p>
 </section>
 
-<section class="part" id="data">
-  <h2>Raw data</h2>
-  <p class="sub">Here is the raw data of each link and the ToCs we extracted from it.</p>
-  <div class="dv-bar">
-    <input id="q" type="search" placeholder="Search titles, authors and organisations…" aria-label="Search the table">
-    <span id="sel"></span>
-    <label class="ck"><input type="checkbox" id="hassteps"> with extracted steps</label>
-    <label class="ck"><input type="checkbox" id="deep"> search passages too</label>
-    <button class="btn" id="dl" type="button">Download CSV</button>
-  </div>
-  <div class="count" id="count">Loading…</div>
-  <div class="note" id="onlybar" style="display:none;background:#eef3f9;border:1px solid #d5e1ee;border-radius:8px;padding:.4rem .7rem;margin:.3rem 0"></div>
-  <div class="dv">
-    <div id="grid" class="ag-theme-quartz"></div>
-    <div class="detail" id="detail"></div>
-  </div>
-  <p class="note">Download the data: <a href="https://github.com/AverroesLabs/ai-safety-toc-map/releases/latest">tocs.csv</a> (theories of change and passages) and <a href="https://github.com/AverroesLabs/ai-safety-toc-map/releases/latest">graphs.zip</a> (the extracted graphs).</p>
-</section>
-
 <section class="part" id="yours">
   <h2>Prompts</h2>
   <p class="sub">Please download <a href="https://github.com/AverroesLabs/ai-safety-toc-map">the repo</a> and explore the data yourself, or have your agent do it. Here are two prompts that might be useful in exploring or using the data.</p>
@@ -141,6 +122,25 @@ Topic:
 My project or theory of change (one step, part of a theory of change, or all of it):
 &lt;describe it here&gt;</div></div>
   </div>
+</section>
+
+<section class="part" id="data">
+  <h2>Raw data</h2>
+  <p class="sub">Here is the raw data of each link and the ToCs we extracted from it.</p>
+  <div class="dv-bar">
+    <input id="q" type="search" placeholder="Search titles, authors and organisations…" aria-label="Search the table">
+    <span id="sel"></span>
+    <label class="ck"><input type="checkbox" id="hassteps"> with extracted steps</label>
+    <label class="ck"><input type="checkbox" id="deep"> search passages too</label>
+    <button class="btn" id="dl" type="button">Download CSV</button>
+  </div>
+  <div class="count" id="count">Loading…</div>
+  <div class="note" id="onlybar" style="display:none;background:#eef3f9;border:1px solid #d5e1ee;border-radius:8px;padding:.4rem .7rem;margin:.3rem 0"></div>
+  <div class="dv">
+    <div id="grid" class="ag-theme-quartz"></div>
+    <div class="detail" id="detail"></div>
+  </div>
+  <p class="note">Download the data: <a href="https://github.com/AverroesLabs/ai-safety-toc-map/releases/latest">tocs.csv</a> (theories of change and passages) and <a href="https://github.com/AverroesLabs/ai-safety-toc-map/releases/latest">graphs.zip</a> (the extracted graphs).</p>
 </section>
 
 <dialog class="big" id="bigdag"><div style="display:flex;justify-content:space-between;align-items:center;gap:1rem"><h3 id="bigtitle" style="margin:0;font-size:1.05rem"></h3><button class="btn" type="button" onclick="this.closest('dialog').close()">Close</button></div><div id="bigbody"></div>
