@@ -51,6 +51,8 @@
   .name { font-family: "LM Roman Caps", var(--serif); font-size: 1rem; letter-spacing: 0.12em; }
   .place { font-size: 0.85rem; font-style: italic; color: var(--soft); }
   header .right { display: flex; align-items: baseline; gap: 1.1rem; }
+  a.home { text-decoration: none; }               /* as on the site: the name is a plain link, the current page unmarked */
+  a.nav[aria-current] { text-decoration: none; }
   a.nav { font-family: "LM Roman Caps", var(--serif); font-size: 0.9rem; letter-spacing: 0.1em; text-decoration: underline; text-decoration-color: var(--rubric); text-decoration-thickness: 1px; text-underline-offset: 3px; }
   /* Tools menu in the header: a details element, so it opens without JavaScript */
   .menu { position: relative; }
