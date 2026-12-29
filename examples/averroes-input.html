@@ -1,0 +1,159 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Input</title>
+<link rel="stylesheet" href="https://averroeslabs.org/ai-safety-toc-map/files/site.css">
+<style>html{color-scheme:light}body{background:#fff;font:17px/1.55 "LM Roman","Latin Modern Roman","CMU Serif","Times New Roman",serif;color:#000;margin:32px auto;max-width:76rem;padding:0 1.5rem;-webkit-font-smoothing:antialiased}
+h1{font-family:"LM Roman Display","LM Roman","Latin Modern Roman","CMU Serif",serif;font-weight:400;font-size:2rem;line-height:1.15;margin:0 0 1.2rem}
+h2{font-weight:700;font-size:1.1rem;margin:1.6rem 0 .4rem}p{max-width:46rem}a{color:#000;text-decoration-color:#1f6b3a;text-underline-offset:3px}
+.wrap{overflow:auto;border:0.6px solid #000;padding:10px}.lg span{display:inline-block;width:14px;height:14px;margin:0 6px -2px 14px}
+.lg span:first-child{margin-left:0}.hint{color:#4d4d4d;font-size:14px;margin-top:-6px}.tg{cursor:pointer}.tg:hover rect{fill:#f5f5f3}
+.foot{color:#4d4d4d;font-size:14px;border-top:0.6px solid #000;padding-top:.5rem;margin-top:2rem}</style></head><body>
+<div class="wrap" id="wrap"></div>
+
+<script>
+const D = {"nodes": [{"id": "a", "label": "We build public infrastructure for automated safety research", "kind": "user"}, {"id": "b1", "label": "More safety research", "kind": "user"}, {"id": "b2", "label": "More trust in research", "kind": "user"}, {"id": "b3", "label": "Humans oversee and steer research", "kind": "user"}, {"id": "c", "label": "Decentralized safety research keeps pace with the labs", "kind": "user"}], "edges": [["a", "b1", 0], ["a", "b2", 0], ["a", "b3", 0], ["b1", "c", 0], ["b2", "c", 0], ["b3", "c", 0]], "map": {"id": [], "label": [], "kind": [], "kids": [], "size": [], "more": []}};
+const M = D.map, MI = {}; M.id.forEach((x, i) => MI[x] = i);
+let nodes = D.nodes.map(n => ({...n})), edges = D.edges.map(([a, b, v]) => ({a, b, via: v}));
+const STY = {user: ["#eef4f0", "#1f6b3a", ""], map: ["#ffffff", "#000000", ""], bridge: ["#ffffff", "#000000", "5,4"],
+             goal: ["#ffffff", "#000000", ""], more: ["#ffffff", "#9a9a9a", "2,3"]};
+const opened = new Set();
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const kidsOf = n => n.map_id && MI[n.map_id] !== undefined ? M.kids[MI[n.map_id]] : [];
+function expand(id) {   // add everything in the map that feeds this step
+  const n = nodes.find(z => z.id === id);
+  kidsOf(n).forEach(ci => {
+    const mid = M.id[ci];
+    let c = nodes.find(z => z.map_id === mid);
+    if (!c) { c = {id: "e:" + mid, label: M.label[ci], kind: "more", map_id: mid, by: id, size: M.size[ci]}; nodes.push(c); }
+    if (c.id !== id && !edges.some(e => e.a === c.id && e.b === id)) edges.push({a: c.id, b: id, via: 0, by: id});
+  });
+  opened.add(id);
+}
+function collapse(id) {   // remove what opening it added, and everything opened beneath that
+  nodes.filter(n => n.by === id && opened.has(n.id)).forEach(n => collapse(n.id));
+  edges = edges.filter(e => e.by !== id);
+  const linked = new Set(edges.flatMap(e => [e.a, e.b]));
+  nodes = nodes.filter(n => !(n.by === id && !linked.has(n.id)));
+  opened.delete(id);
+}
+function draw() {
+  const BW = 210, BH = 64, CG = 70, RG = 22, DH = 10;
+  const ids = nodes.map(n => n.id), N = {}; nodes.forEach(n => N[n.id] = n);
+  const succ = {}, pred = {}; ids.forEach(x => { succ[x] = []; pred[x] = []; });
+  edges.forEach(e => { succ[e.a].push(e.b); pred[e.b].push(e.a); });
+  const col = {};
+  const depth = (x, seen) => { if (col[x] !== undefined) return col[x]; seen.add(x);
+    const ps = pred[x].filter(p => !seen.has(p)); const v = ps.length ? 1 + Math.max(...ps.map(p => depth(p, seen))) : 0;
+    seen.delete(x); return col[x] = v; };
+  ids.forEach(x => depth(x, new Set()));
+  for (let k = 0; k < ids.length; k++) {   // pull steps right, next to what they lead to
+    let moved = false;
+    ids.forEach(x => { if (succ[x].length) { const w = Math.min(...succ[x].map(y => col[y])) - 1; if (w > col[x]) { col[x] = w; moved = true; } } });
+    if (!moved) break;
+  }
+  const cols = {}; ids.forEach(x => (cols[col[x]] ||= []).push(x));
+  // a link that skips columns gets a waypoint in each column it crosses, so it runs in its own lane between boxes
+  const paths = [];
+  edges.forEach((e, k) => {
+    const p = [e.a];
+    for (let c = col[e.a] + 1; c < col[e.b]; c++) { const d = `~${k}~${c}`; (cols[c] ||= []).push(d); col[d] = c; p.push(d); }
+    p.push(e.b); paths.push({p, e});
+  });
+  const isD = x => x[0] === "~", hgt = x => isD(x) ? DH : BH;
+  const L = {}, R = {};
+  paths.forEach(({p}) => { for (let i = 0; i + 1 < p.length; i++) { (R[p[i]] ||= []).push(p[i + 1]); (L[p[i + 1]] ||= []).push(p[i]); } });
+  const cs = Object.keys(cols).map(Number).sort((a, b) => a - b);
+  // order within columns: barycentres of neighbours, sweeping right and left
+  const at = {}; cs.forEach(c => cols[c].forEach((x, i) => at[x] = i / Math.max(1, cols[c].length - 1)));
+  for (let s = 0; s < 8; s++) {
+    (s % 2 ? [...cs].reverse() : cs).forEach(c => {
+      const nb = x => (s % 2 ? R[x] : L[x]) || [];
+      const b = x => { const q = nb(x); return q.length ? q.reduce((t, y) => t + at[y], 0) / q.length : at[x]; };
+      cols[c].sort((x, y) => b(x) - b(y)); cols[c].forEach((x, i) => at[x] = i / Math.max(1, cols[c].length - 1));
+    });
+  }
+  // vertical placement by centres: pull each step and waypoint towards its neighbours (median), keeping gaps
+  const cy = {}; cs.forEach(c => cols[c].forEach((x, i) => cy[x] = i * (BH + RG)));
+  for (let it = 0; it < 40; it++) cs.forEach(c => {
+    const xs = cols[c], want = {};
+    xs.forEach(x => { const q = (L[x] || []).concat(R[x] || []).map(z => cy[z]).sort((a, b) => a - b), h = q.length >> 1;
+      want[x] = !q.length ? cy[x] : q.length % 2 ? q[h] : (q[h - 1] + q[h]) / 2; });
+    xs.sort((a, b) => want[a] - want[b]);
+    // closest positions to `want` that keep order and gaps, from a forward and a backward pass averaged, so loosely
+    // joined groups cannot drift apart (a one-sided pass did, 2026-12-08)
+    const m = xs.length, A = [], B = [], gap = i => (hgt(xs[i - 1]) + hgt(xs[i])) / 2 + RG;
+    for (let i = 0; i < m; i++) A[i] = i ? Math.max(want[xs[i]], A[i - 1] + gap(i)) : want[xs[i]];
+    for (let i = m - 1; i >= 0; i--) B[i] = i < m - 1 ? Math.min(want[xs[i]], B[i + 1] - gap(i + 1)) : want[xs[i]];
+    xs.forEach((x, i) => cy[x] = (A[i] + B[i]) / 2);
+    for (let i = 1; i < m; i++) cy[xs[i]] = Math.max(cy[xs[i]], cy[xs[i - 1]] + gap(i));
+  });
+  { // close empty horizontal bands across all columns
+    const iv = Object.keys(cy).map(x => [cy[x] - hgt(x) / 2, cy[x] + hgt(x) / 2]).sort((a, b) => a[0] - b[0]);
+    const cuts = []; let end = iv[0][1];
+    iv.forEach(([l, r]) => { if (l - end > 3 * RG) cuts.push([end, l - end - 3 * RG]); end = Math.max(end, r); });
+    Object.keys(cy).forEach(x => { cy[x] -= cuts.filter(([at]) => cy[x] > at).reduce((t, c) => t + c[1], 0); });
+  }
+  const y0 = Math.min(...Object.keys(cy).map(x => cy[x] - hgt(x) / 2)) - 24;
+  const mid = {}; Object.keys(cy).forEach(x => mid[x] = cy[x] - y0);
+  const cx0 = x => 14 + col[x] * (BW + CG);
+  const H = Math.max(...Object.keys(mid).map(x => mid[x] + hgt(x) / 2)) + 20, W = (cs[cs.length - 1] + 1) * (BW + CG) + 20;
+  const top = x => mid[x] - BH / 2;
+  // arrow ends spread along each box's right (out) and left (in) edge, aimed at the box at the other end
+  const outp = {}, inp = {}, py = {};
+  paths.forEach((q, k) => { (outp[q.p[0]] ||= []).push(k); (inp[q.p[q.p.length - 1]] ||= []).push(k); });
+  const aim = (ks, x, key, side) => {
+    const lo = top(x) + 8, hi = top(x) + BH - 8, sep = Math.min(10, (hi - lo) / Math.max(1, ks.length - 1));
+    ks.sort((a, b) => key(a) - key(b));
+    const want = ks.map(k => Math.max(lo, Math.min(hi, key(k)))), A = [], B = [];
+    want.forEach((w, i) => A.push(i ? Math.max(w, A[i - 1] + sep) : w));
+    for (let i = ks.length - 1; i >= 0; i--) B[i] = i < ks.length - 1 ? Math.min(want[i], B[i + 1] - sep) : want[i];
+    ks.forEach((k, i) => py[k + side] = Math.max(lo, Math.min(hi, (A[i] + B[i]) / 2)));
+  };
+  Object.entries(outp).forEach(([x, ks]) => aim(ks, x, k => mid[paths[k].p[1]], "o"));
+  Object.entries(inp).forEach(([x, ks]) => aim(ks, x, k => paths[k].p.length > 2 ? mid[paths[k].p[paths[k].p.length - 2]] : py[k + "o"], "i"));
+  const o = [`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" font-family="LM Roman, Latin Modern Roman, CMU Serif, Times New Roman, serif">`,
+    '<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#000"/></marker></defs>'];
+  paths.forEach(({p, e}, k) => {
+    const a = p[0], b = p[p.length - 1];
+    if (col[b] <= col[a]) return;   // only a cycle could do this; render refuses cycles in the file
+    const pts = [[cx0(a) + BW, py[k + "o"]]];
+    p.slice(1, -1).forEach(d => pts.push([cx0(d), mid[d]], [cx0(d) + BW, mid[d]]));
+    pts.push([cx0(b) - 3, py[k + "i"]]);
+    let dp = `M${pts[0][0]},${pts[0][1]}`;
+    for (let i = 0; i + 1 < pts.length; i++) {
+      const [x1, y1] = pts[i], [x2, y2] = pts[i + 1];
+      if (i % 2) dp += ` L${x2},${y2}`; else { const kk = (x2 - x1) / 2; dp += ` C${x1 + kk},${y1} ${x2 - kk},${y2} ${x2},${y2}`; }
+    }
+    const ka = N[a].kind, kb = N[b].kind;
+    const dash = ka === "bridge" || kb === "bridge" ? ' stroke-dasharray="5,4"' : e.via ? ' stroke-dasharray="2,3"' : "";
+    const stroke = ka === "more" ? "#9a9a9a" : "#000";
+    o.push(`<path d="${dp}" fill="none" stroke="${stroke}" stroke-width="0.9"${dash} marker-end="url(#ar)"/>`);
+    if (e.via) o.push(`<text x="${(pts[0][0] + pts[1][0]) / 2}" y="${(pts[0][1] + pts[1][1]) / 2 - 5}" font-size="12" text-anchor="middle" fill="#4d4d4d">+${e.via} steps</text>`);
+  });
+  const wrap = t => { const out = []; let line = "";
+    t.split(" ").forEach(w => { if ((line + " " + w).trim().length > 30) { if (line) out.push(line); line = w; } else line = (line + " " + w).trim(); });
+    if (line) out.push(line); if (out.length > 3) { out.length = 3; out[2] += "…"; } return out; };
+  nodes.forEach(n => {
+    const x = cx0(n.id), y = top(n.id);
+    const k = !succ[n.id].length && n.kind === "map" ? "goal" : n.kind;
+    const [fill, line, dash] = STY[k] || STY.user, sw = k === "goal" ? 2.4 : n.kind === "user" ? 1.6 : 0.8;
+    const tip = n.label + (n.note ? " — " + n.note : "") + (n.kind === "more" ? ` (opened from the map; ${n.size} steps beneath it)` : "");
+    o.push(`<g><title>${esc(tip)}</title><rect x="${x}" y="${y}" width="${BW}" height="${BH}" rx="4" fill="${fill}" stroke="${line}" stroke-width="${sw}"${dash ? ` stroke-dasharray="${dash}"` : ""}/>`);
+    const ls = wrap(n.label), c0 = y + BH / 2 - (ls.length - 1) * 7.5;
+    ls.forEach((l, i) => o.push(`<text x="${x + BW / 2}" y="${c0 + i * 15 + 4.5}" font-size="12.5" text-anchor="middle" fill="${n.kind === "more" ? "#4d4d4d" : "#000"}">${esc(l)}</text>`));
+    o.push("</g>");
+    const nk = kidsOf(n).length;
+    if (nk) {   // open or close what feeds it
+      const t = opened.has(n.id) ? "−" : "+" + nk, w = 12 + 7 * t.length;
+      o.push(`<g class="tg" data-id="${esc(n.id)}"><title>${opened.has(n.id) ? "Close what was opened here" : "Show everything in the map that feeds this step (" + nk + ")"}</title>` +
+             `<rect x="${x + 8}" y="${y - 9}" width="${w}" height="18" rx="0" fill="#fff" stroke="#000" stroke-width="0.6"/>` +
+             `<text x="${x + 8 + w / 2}" y="${y + 4}" font-size="12" text-anchor="middle" fill="#000">${t}</text></g>`);
+    }
+  });
+  o.push("</svg>");
+  const box = document.getElementById("wrap"), sx = box.scrollLeft, sy = box.scrollTop;
+  box.innerHTML = o.join("");
+  box.scrollLeft = sx; box.scrollTop = sy;
+  box.querySelectorAll(".tg").forEach(g => g.addEventListener("click", () => {
+    const id = g.dataset.id; opened.has(id) ? collapse(id) : expand(id); draw(); }));
+}
+draw();
+</script></body></html>

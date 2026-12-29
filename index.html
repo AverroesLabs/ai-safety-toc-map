@@ -7,7 +7,7 @@
 <meta name="description" content="Every theory of change for AI safety we could find, joined into one map: a poster, an interactive map of 215,000 steps, the raw data with each theory of change drawn as a graph, prompts for using the map with your own AI, and the data and code.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ag-grid-community@32.3.3/styles/ag-grid.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ag-grid-community@32.3.3/styles/ag-theme-quartz.css">
-<link rel="stylesheet" href="files/site.css?v=2e862c22">
+<link rel="stylesheet" href="files/site.css?v=91f5e50e">
 <style>
 /* The tool in the Averroes Labs site's style (files/site.css: fonts, header, footer), wider for the map and table. */
 :root{--fg:var(--ink);--muted:var(--soft);--rule:#000;--hair:0.6px solid var(--ink);--tint:#f5f5f3}
@@ -23,6 +23,8 @@ main{padding:0 0 1rem}
 section.part{padding:2.2rem 0 .5rem;border-top:var(--hair);margin-top:2.6rem;scroll-margin-top:1rem}
 section.part h2{font-weight:700;font-size:1.25rem;margin:0 0 .5rem}
 section.part .sub{margin:0 0 1rem;max-width:44rem}
+/* Everything below the header uses the page width; the header itself is centered, with its rules carried out to the edges. */
+
 .poster{position:relative;overflow:hidden;background:#0b0e1a;border:var(--hair)}
 .poster img{display:block;width:100%;height:auto;cursor:zoom-in}
 .poster.light{background:#fff}
@@ -31,9 +33,18 @@ section.part .sub{margin:0 0 1rem;max-width:44rem}
 .btn:hover{background:var(--tint)}
 .btn.on{background:var(--ink);color:var(--paper)}
 .frame{width:100%;height:860px;border:var(--hair);display:block;margin-top:.6rem}
-.uses{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;margin:1.2rem 0}
+.uses{display:grid;grid-template-columns:1fr;gap:1.6rem;margin:1.2rem 0}   /* stacked, full width, so the examples have room */
 @media (max-width:860px){.uses{grid-template-columns:1fr}}
 .uses .prompt{max-height:none}
+.example{margin:.8rem 0 0;border:var(--hair);padding:.5rem .9rem;font-size:.95rem}
+.example > summary{cursor:pointer;font-family:"LM Roman Caps",var(--serif);letter-spacing:.06em}
+.example[open] > summary{margin-bottom:.4rem}
+.example ul{margin:.3rem 0 .6rem;padding-left:1.2rem}
+.example li{margin:.15rem 0}
+.example .example-fig{display:block;max-width:44rem;width:100%;margin:.3rem 0 .8rem}
+.example .embed{display:block;width:100%;height:80vh;min-height:560px;border:var(--hair);margin:.4rem 0 .2rem;background:var(--paper)}
+.example .embed-link{font-size:.85rem;margin:.2rem 0 .4rem}
+.example blockquote{margin:.4rem 0 .6rem;padding-left:.8rem;border-left:var(--hair);color:var(--soft)}
 .uses h3{font-size:1rem;font-weight:700;margin:0 0 .3rem}
 .uses p{margin:.2rem 0 .6rem;font-size:.95rem}
 .inmap a{cursor:pointer}
@@ -81,13 +92,12 @@ if (location.protocol === "file:") document.addEventListener("DOMContentLoaded",
 </head>
 <body>
 <div class="page">
-<div class="site-head"><header>
+<div class="site-head"><div class="rules" aria-hidden="true"></div><header>
   <div class="inner">
     <a class="name home" href="/"><img class="logo" src="/favicon.png" alt="" width="26" height="26"><span class="vh">A</span>verroes Labs</a>
     <span class="right"><a class="nav" href="/blog/">Blog</a><details class="menu current"><summary>Tools</summary><div class="menu-list"><a href="/ai-safety-toc-map/" aria-current="page">ToC map</a><a href="/letters/">Letters</a></div></details><span class="place">Cambridge, Massachusetts</span></span>
   </div>
-  <div class="hatch" aria-hidden="true"></div>
-</header></div>
+</header><div class="hatch" aria-hidden="true"></div></div>
 <script>
   /* close the Tools menu on a click elsewhere or on Escape (as on the site) */
   document.addEventListener("click", function (e) { document.querySelectorAll("details.menu[open]").forEach(function (d) { if (!d.contains(e.target)) d.removeAttribute("open"); }); });
@@ -109,18 +119,20 @@ if (location.protocol === "file:") document.addEventListener("DOMContentLoaded",
   <h2>Prompts</h2>
   <p class="sub">Please download <a href="https://github.com/AverroesLabs/ai-safety-toc-map">the repo</a> and explore the data yourself, or have your agent do it. Here are two prompts that might be useful in exploring or using the data.</p>
   <div class="uses">
-    <div><h3>Search the map</h3>
-      <p>Find sources and ToCs related to a topic you are interested in.</p>
-      <div class="prompt"><button class="copy" type="button">Copy</button>Use toc-dag/tocmap.py in this repository (toc-dag/PROMPT.md explains it) to search the Averroes Labs map of AI safety theories of change for the topic below. Try several wordings and open the best matches with `node`. Tell me the main lines of thinking on this topic and what feeds into each, the most relevant sources to read (with links), and how the topic connects to AI going well (its routes up to "AI goes well"). Only report what the tool shows.
-
-Topic:
-&lt;for example: monitoring AI agents' chain of thought&gt;</div></div>
     <div><h3>Fill out your theory of change</h3>
       <p>If you have a partial ToC, even just a single node, you can use the existing data to fill out your ToC.</p>
       <div class="prompt"><button class="copy" type="button">Copy</button>Read toc-dag/PROMPT.md in this repository and follow it to fill out my theory of change using the Averroes Labs map of AI safety theories of change. Use toc-dag/tocmap.py for every fact about the map; do not guess what is in it. Where my theory of change skips a step, use a step another author wrote if the map has one, and only write your own when it does not. Draw the result with `python3 toc-dag/tocmap.py render`, open the HTML file, and tell me in plain words where my work plugs in, what it leads to, which steps you filled in and from whom, and what the map does not cover.
 
 My project or theory of change (one step, part of a theory of change, or all of it):
-&lt;describe it here&gt;</div></div>
+&lt;describe it here&gt;</div>
+      <details class="example"><summary>Example</summary><p><b>Input: <a href="https://averroeslabs.org/#toc-cap" target="_blank" rel="noopener">Averroes ToC</a></b></p><iframe class="embed" data-src="examples/averroes-input.html" title="Example" style="height:390px;min-height:0" loading="lazy"></iframe><p class="embed-link"><a href="examples/averroes-input.html" target="_blank" rel="noopener">Open it in its own tab</a></p><p><b>Output</b></p><iframe class="embed" data-src="examples/averroes-embed.html" title="Example" loading="lazy"></iframe><p class="embed-link"><a href="examples/averroes.html" target="_blank" rel="noopener">Open it in its own tab</a></p></details></div>
+    <div><h3>Search the map</h3>
+      <p>Find sources and ToCs related to a topic you are interested in.</p>
+      <div class="prompt"><button class="copy" type="button">Copy</button>Use toc-dag/tocmap.py in this repository (toc-dag/PROMPT.md explains it) to search the Averroes Labs map of AI safety theories of change for the topic below. Try several wordings and open the best matches with `node`. Tell me the main lines of thinking on this topic and what feeds into each, the most relevant sources to read (with links), and how the topic connects to AI going well (its routes up to "AI goes well"). Only report what the tool shows.
+
+Topic:
+&lt;for example: monitoring AI agents' chain of thought&gt;</div>
+      <details class="example"><summary>Example</summary><p><b>Input</b></p><blockquote>Topic: automating AI safety research, and making automated research trustworthy (for example reproducing papers and catching errors or sabotage)</blockquote><p><b>Output</b></p><p><b>The main lines of thinking</b></p><p>All of this sits under one hand-built step: <b>AI-accelerated research: AI systems speed up AI safety research</b> (1,379 theories of change pass through it). Three lines of thinking hang from it.</p><ul><li><b>Automate the research itself.</b> The idea is that AI systems take over more and more alignment research ("Alignment research is safely automated", 44 theories of change). This is fed by building AI research capabilities, making AI researchers trustworthy enough to hand work to, leaving AIs fewer ways to sabotage, and having enough time to do it.</li><li><b>Make automated research trustworthy.</b> Two groups cover this: "Human oversight makes AI research outputs trustworthy" (59) and "Developers make automated alignment research trustworthy" (37). They are fed by humans evaluating AI-made research, training and control that limit what AI researchers do, safety cases for automated alignment research, and getting honest, unsabotaged work out of the models.</li><li><b>Catch errors and sabotage.</b> "Researchers detect sabotage in AI-assisted research" (18) is fed by "Automated researchers do not sabotage research without detection" (11). Under that sit cross-checking, monitors that read research transcripts for sandbagging, and checking by weaker models. A separate group, "Safeguards make AI research sabotage harder" (23), covers making sabotage hard in the first place. Catching errors also appears under "Overseers assess AI-generated alignment research" (25), with steps such as "Errors in automated alignment research become easier to identify".</li></ul><p><b>Reproducing papers</b> gets little coverage. The closest step is "Models replicate interesting research results to build confidence" (Jan Leike, 1 theory of change).</p><p><b>Sources to read</b></p><ul><li>Joe Carlsmith, <a href="https://forum.effectivealtruism.org/posts/FGsRecvFcbczKtAQa/can-we-safely-automate-alignment-research" target="_blank" rel="noopener">Can we safely automate alignment research?</a></li><li>Forethought, <a href="https://www.forethought.org/research/three-types-of-automated-alignment-work" target="_blank" rel="noopener">Three types of automated alignment work</a></li><li>Ryan Greenblatt, <a href="https://www.lesswrong.com/posts/E8n93nnEaFeXTbHn5/plans-a-b-c-and-d-for-misalignment-risk" target="_blank" rel="noopener">Plans A, B, C, and D for misalignment risk</a></li><li>Bowkis, Buhl, Pfau et al., <a href="https://arxiv.org/abs/2605.06390" target="_blank" rel="noopener">Automated alignment is harder than you think</a></li><li>gasteigerjo, <a href="https://www.lesswrong.com/posts/niBXcbthcQRXG5M5Y/automated-researchers-can-subtly-sandbag" target="_blank" rel="noopener">Automated Researchers Can Subtly Sandbag</a></li><li>Shenoy, Zang, Gan et al., <a href="https://arxiv.org/abs/2611.21832" target="_blank" rel="noopener">Auditors Struggle to Catch Sabotage In End-to-End Transcripts of AI Safety Research</a></li><li>keshavs, <a href="https://www.lesswrong.com/posts/qKYx5NRsMcyadY8Bk/concrete-directions-for-preventing-ais-from-sabotaging" target="_blank" rel="noopener">Concrete directions for preventing AIs from sabotaging safety research</a></li><li>Jan Leike, <a href="https://aligned.substack.com/p/alignment-is-not-solved-but-increasingly-looks-solvable" target="_blank" rel="noopener">Alignment is not solved</a></li></ul><p><b>How it connects to AI going well</b></p><ul><li><b>Support route (main):</b> AI speeds up safety research → more safety work gets done before dangerous capabilities arrive → AI safety has the resources it needs → AI goes well. Automating research and making it trustworthy both run this way.</li><li><b>Loss of control, through control:</b> sabotage detection → black-box monitoring checks AI actions → harmful actions are caught and stopped → untrusted AI stays under measures it cannot get around → AI systems do not escape human control → no existential catastrophe → AI goes well. Safeguards against sabotage join this route at "Control".</li><li><b>Loss of control, through alignment:</b> checking AI-made research → scalable oversight → AI systems are trained toward the goals we intend → alignment → AI goes well.</li></ul><p>The map places these steps with a model, so treat the placements low in the map as good guesses.</p></details></div>
   </div>
 </section>
 
@@ -169,6 +181,9 @@ document.querySelectorAll("[data-pv]").forEach(b => b.addEventListener("click", 
 }));
 
 // --- prompt: copy ---
+document.querySelectorAll("details.example").forEach(d => d.addEventListener("toggle", () => {   // load an embedded example only when opened
+  d.querySelectorAll("iframe[data-src]").forEach(f => { if (d.open && !f.src) f.src = f.dataset.src; });
+}));
 document.querySelectorAll(".prompt .copy").forEach(b => b.addEventListener("click", () => {
   const t = b.parentElement.innerText.replace(/^Copy\s*/, "");
   navigator.clipboard.writeText(t).then(() => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1500); });

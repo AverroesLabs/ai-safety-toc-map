@@ -35,8 +35,13 @@
   }
 
   html { scrollbar-gutter: stable; }   /* every page keeps room for a scrollbar, so the header never shifts (Jason, 2026-12-27) */
-  /* the header sits in the home page's column: 40rem wide, 4.5rem from the top, logo before the name */
-  .site-head { max-width: 40rem; margin: 0 auto; padding: 1.5rem 1.5rem 0; }   /* plus the page's 3rem top padding = 4.5rem */
+  /* The header's text sits in the home page's column (37rem wide, 4.5rem from the top, logo before the name); its rules
+     and hatch band run unbroken across this wide page (Jason, 2026-12-28). Same heights as the site's header. */
+  .site-head { display: grid; grid-template-columns: 1fr minmax(0, 37rem) 1fr; padding-top: 1.5rem; }   /* + the page's 3rem */
+  .site-head .rules { grid-column: 1 / -1; border-top: 2px solid var(--ink); border-bottom: 0.6px solid var(--ink); height: 5.6px; }   /* 2px rule, 3px gap, 0.6px rule (border-box) */
+  .site-head header { grid-column: 2; border-top: 0; padding-top: 0; }
+  .site-head header .inner { border-top: 0; }
+  .site-head .hatch { grid-column: 1 / -1; }
   .name .logo { display: inline-block; width: 1.6rem; height: 1.6rem; vertical-align: -0.434rem; margin-right: 0.1rem; }
   .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   header { border-top: 2px solid var(--ink); padding-top: 3px; }
