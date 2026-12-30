@@ -42,8 +42,9 @@ section.part .sub{margin:0 0 1rem;max-width:44rem}
 .example ul{margin:.3rem 0 .6rem;padding-left:1.2rem}
 .example li{margin:.15rem 0}
 .example .example-fig{display:block;max-width:44rem;width:100%;margin:.3rem 0 .8rem}
-.example .embed{display:block;width:100%;height:80vh;min-height:560px;border:var(--hair);margin:.4rem 0 .2rem;background:var(--paper)}
+.example .embed{display:block;width:100%;height:80vh;min-height:560px;border:0;margin:.4rem 0 .6rem;background:var(--paper)}
 .example .embed-link{font-size:.85rem;margin:.2rem 0 .4rem}
+.example .prompt.sent{padding:12px 16px;margin:.4rem 0 .6rem;max-height:none}
 .example blockquote{margin:.4rem 0 .6rem;padding-left:.8rem;border-left:var(--hair);color:var(--soft)}
 .uses h3{font-size:1rem;font-weight:700;margin:0 0 .3rem}
 .uses p{margin:.2rem 0 .6rem;font-size:.95rem}
@@ -70,7 +71,7 @@ section.part .sub{margin:0 0 1rem;max-width:44rem}
 .detail .dag svg{display:block;width:100%;height:auto}
 .detail .dag{margin:.3rem 0}
 .minibtn{font-family:"LM Roman Caps",var(--serif);font-size:.75rem;letter-spacing:.06em;padding:.1rem .45rem;border:var(--hair);border-radius:0;background:var(--paper);cursor:pointer;margin-left:.4rem}
-dialog.big{border:var(--hair);border-radius:0;padding:18px 22px;max-width:min(1100px,94vw);width:94vw}
+dialog.big{border:var(--hair);border-radius:0;padding:18px 22px;max-width:96vw;width:96vw;max-height:94vh}
 dialog.big::backdrop{background:rgba(0,0,0,.35)}
 dialog.big svg{display:block;width:100%;height:auto}
 .chip{display:inline-block;font-size:.78rem;padding:0 .4rem;border:0.6px solid #999;color:var(--ink);margin:.1rem .25rem .1rem 0}
@@ -132,7 +133,7 @@ if (location.protocol === "file:") document.addEventListener("DOMContentLoaded",
 
 My project or theory of change (one step, part of a theory of change, or all of it):
 &lt;describe it here&gt;</div>
-      <details class="example"><summary>Example</summary><p><b>Input: <a href="https://averroeslabs.org/#toc-cap" target="_blank" rel="noopener">Averroes ToC</a></b></p><iframe class="embed" data-src="examples/averroes-input.html" title="Example" style="height:390px;min-height:0" loading="lazy"></iframe><p class="embed-link"><a href="examples/averroes-input.html" target="_blank" rel="noopener">Open it in its own tab</a></p><p><b>Output</b></p><iframe class="embed" data-src="examples/averroes-embed.html" title="Example" loading="lazy"></iframe><p class="embed-link"><a href="examples/averroes.html" target="_blank" rel="noopener">Open it in its own tab</a></p></details></div>
+      <details class="example"><summary>Example</summary><p><b>Input: <a href="https://averroeslabs.org/#toc-cap" target="_blank" rel="noopener">Averroes ToC</a></b></p><iframe class="embed" data-src="examples/averroes-input.html?v=73fb4202" title="Example" style="height:390px;min-height:0" loading="lazy"></iframe><p><b>Output</b></p><iframe class="embed" data-src="examples/averroes-embed.html?v=6846df53" title="Example" loading="lazy"></iframe><p class="embed-link"><a href="examples/averroes.html?v=4714628a" target="_blank" rel="noopener">Open it in its own tab</a></p></details></div>
     <div><h3>Search the map</h3>
       <p>Find sources and ToCs related to a topic you are interested in.</p>
       <div class="prompt"><button class="copy" type="button">Copy</button>Use toc-dag/tocmap.py in this repository (toc-dag/PROMPT.md explains it) to search the Averroes Labs map of AI safety theories of change for the topic below. Try several wordings and open the best matches with `node`. Tell me the main lines of thinking on this topic and what feeds into each, the most relevant sources to read (with links), and how the topic connects to AI going well (its routes up to "AI goes well"). Only report what the tool shows.
@@ -473,7 +474,10 @@ $("#detail").addEventListener("click", e => {
   const a = e.target.closest(".inmap a[data-n]");
   if (a) { $("#explorer").src = `explore.html?v=${DATA_V}#n=${a.dataset.n}&s=${a.dataset.s}`; $("#explore").scrollIntoView({behavior: "smooth"}); return; }
   if (e.target.id !== "enl" || !current) return;
-  $("#bigtitle").textContent = current.title; $("#bigbody").innerHTML = dag(current.st, 980); $("#bigdag").showModal();
+  $("#bigtitle").textContent = current.title; $("#bigdag").showModal();
+  // draw narrow and let it scale up to the popup's width, so the boxes and text come out about 1.8 times the size of the small drawing
+  const avail = $("#bigbody").clientWidth || innerWidth * 0.9;
+  $("#bigbody").innerHTML = dag(current.st, Math.round(Math.max(520, Math.min(980, avail / 1.8))));
 });
 
 $("#dl").addEventListener("click", () => api.exportDataAsCsv({fileName: "theories-of-change.csv", columnKeys: ["title", "author", "org", "date", "topic", "scope", "platform", "stated", "whose", "steps", "repeats"]}));
