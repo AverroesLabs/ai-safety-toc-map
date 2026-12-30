@@ -89,6 +89,13 @@ if (location.protocol === "file:") document.addEventListener("DOMContentLoaded",
   document.body.prepend(d);
 });
 </script>
+<style id="site-nav-toc">
+  @media (max-width: 560px) {
+    .site-head { margin-top: -2rem; }
+    .site-head header { margin: 0 -0.5rem; }
+    .site-head header .inner { flex-direction: column; gap: 0.15rem; }
+  }
+</style>
 </head>
 <body>
 <div class="page">
