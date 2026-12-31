@@ -96,9 +96,27 @@ const fmt = n => n.toLocaleString("en-GB");
 // Each build stamps its data with a version (stage_pages.py fills in DATA_V), so a browser never mixes cached files from
 // two builds: node numbers change between builds, and a stale branch file would not hold the nodes the new index names.
 const DATA_V = "e2b4b38939";
-async function getJSON(u) { const r = await fetch(u + (u.includes("?") ? "&" : "?") + "v=" + DATA_V); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }
-async function tree(s) { if (TREES[s]) return TREES[s]; PENDING["t" + s] ??= getJSON(`${BASE}t/${s}.json`); return TREES[s] = await PENDING["t" + s]; }
-async function dets(s) { if (DETS[s]) return DETS[s]; PENDING["d" + s] ??= getJSON(`${BASE}d/${s}.json`); return DETS[s] = await PENDING["d" + s]; }
+async function getJSON(u, low) { const r = await fetch(u + (u.includes("?") ? "&" : "?") + "v=" + DATA_V, low ? {priority: "low"} : {}); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }
+async function tree(s, low) { if (TREES[s]) return TREES[s]; PENDING["t" + s] ??= getJSON(`${BASE}t/${s}.json`, low); return TREES[s] = await PENDING["t" + s]; }
+async function dets(s, low) { if (DETS[s]) return DETS[s]; PENDING["d" + s] ??= getJSON(`${BASE}d/${s}.json`, low); return DETS[s] = await PENDING["d" + s]; }
+// Prefetching, so a row opens without waiting on the network. The tree is split into shards (t/<s>.json); a node's
+// children sit in its own shard unless a child starts a new one (IDX.nodes names those). When a list of rows appears,
+// the shards their children live in are fetched in the background, a few at a time; pointing at a row also fetches
+// its details shard (d/<s>.json), which the panel on the right needs when the row is clicked.
+const PREQ = []; let prefActive = 0;
+function prefetch(key, fn) {
+  if (PENDING[key] || PREQ.some(x => x[0] === key)) return;
+  PREQ.push([key, fn]); pumpPrefetch();
+}
+function pumpPrefetch() {
+  while (prefActive < 4 && PREQ.length) {
+    const [, fn] = PREQ.shift(); prefActive++;
+    fn().catch(() => {}).finally(() => { prefActive--; pumpPrefetch(); });
+  }
+}
+function prefetchBelow(n, s, r) {                             // the shards that n's children's children live in
+  for (const c of r[6]) if (IDX.nodes[c]) { const cs = IDX.nodes[c].s; prefetch("t" + cs, () => tree(cs, true)); }
+}
 // which shard holds node n, given the shard of the node it was reached from
 const shardOf = (n, from) => IDX.nodes[n] ? IDX.nodes[n].s : from;
 async function rec(n, s) { const t = await tree(s); return t[n]; }
@@ -139,10 +157,13 @@ function rowHTML(n, s, r) {
 }
 async function renderKids(el, n, s, limit = 60) {
   const r = await rec(n, s); const kids = r[6];
+  const shown_ = kids.slice(0, limit), shards = [...new Set(shown_.map(c => shardOf(c, s)))];
+  await Promise.all(shards.map(cs => tree(cs)));              // the children's shards at once, not one after another
   let html = "";
-  for (const c of kids.slice(0, limit)) {
+  for (const c of shown_) {
     const cs = shardOf(c, s); const cr = await rec(c, cs);
     if (!cr) continue;
+    if (cr[6].length) prefetchBelow(c, cs, cr);              // so opening this row next needs no fetch
     if (!HUE.has(c)) HUE.set(c, hueFor(cr[0], HUE.get(n), n === IDX.root));
     html += `<div class="node">${rowHTML(c, cs, cr)}<div class="kids" style="display:none"></div></div>`;
   }
@@ -157,6 +178,10 @@ async function toggle(rowEl, force) {
   else { open.delete(n); box.style.display = "none"; }
   rowEl.querySelector(".tg").textContent = willOpen ? "▾" : "▸";
 }
+document.getElementById("tree").addEventListener("pointerover", e => {   // about to click: fetch its details
+  const row = e.target.closest(".row"); if (!row) return;
+  const s = +row.dataset.s; prefetch("d" + s, () => dets(s, true));
+});
 document.getElementById("tree").addEventListener("click", async e => {
   const more = e.target.closest(".more[data-n]");
   if (more) { await renderKids(more.parentElement, +more.dataset.n, +more.dataset.s, +more.dataset.l); return; }
