@@ -1,6 +1,6 @@
 """Variants of the flow poster, to explore the look (Jason, 2026-12-17).
 
-Usage: python scripts/phase3/poster_flow_variants.py --graph MAP.json --design petals|swirl|blooms|tendrils [--out DIR]
+Usage: python poster/poster_flow_variants.py --graph MAP.json --design petals|swirl|blooms|tendrils [--out DIR]
        [--inches 40] [--dpi 100] [--png-only]
 Writes DIR/flow-<design>.pdf and .png.
 
@@ -1105,7 +1105,7 @@ def design_tendrils(N, kids, size, G, cv, rng, iters=260):
 
 def leaf_build(cv):
     """The first steps for the edges from cv.leaf_jobs: the judge's picks, with leaf_exclude's steps swapped for the next
-    unused step of the same shortlist (scripts/phase3/poster_edge_exclude.json) and leaf_keep thinning them (each area
+    unused step of the same shortlist (poster/poster_edge_exclude.json) and leaf_keep thinning them (each area
     its share, at least one, the judge's first picks first). No judge calls."""
     excl = set(json.load(open(ST["leaf_exclude"]))["exclude"]) if ST.get("leaf_exclude") else set()
     used, chosen, swapped = set(), [], []
@@ -1334,7 +1334,7 @@ def render(cv, G, design, inches, dpi, out, png_only):
         txt = wrap(l["txt"], 22)
         fs = f * min(ST.get("label_max", 40), ST.get("label_min", 13) + ST.get("label_k", 70) * l["share"])   # small categories get small type
         key_ = "L:" + txt.replace("\n", " ")
-        if ST.get("label_names"):                            # poster-only names (scripts/phase3/poster_label_names.json)
+        if ST.get("label_names"):                            # poster-only names (poster/poster_label_names.json)
             if "_names" not in ST:
                 ST["_names"] = {k_: v_ for k_, v_ in json.load(open(ST["label_names"])).items() if not k_.startswith("_")}
             t_ = l["txt"]

@@ -10,7 +10,7 @@ OUT=${2:-poster/out}
 WORK=${WORK:-$HOME/.cache/toc-poster}           # the slim map and the saved layout (kept, so redraws are quick)
 PY=${PY:-python3}
 mkdir -p "$WORK" "$OUT"
-export PYTHONPATH=scripts/phase3
+export PYTHONPATH=poster
 
 # 1. A slim copy of the map (only what the poster reads).
 [ -s "$WORK/slim.json" ] || $PY poster/slim_map.py "$MAP" "$WORK/slim.json"
@@ -43,5 +43,5 @@ done
 ls -la "$OUT"
 
 # 5. The poster's colours for the web explorer, which colours each row as its part of the map is on the poster.
-mkdir -p site/public/data && $PY poster/poster_colours.py "$WORK/layout.pkl" $OUT/poster-colours.json
+$PY poster/poster_colours.py "$WORK/layout.pkl" $OUT/poster-colours.json
 

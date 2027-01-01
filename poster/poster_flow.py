@@ -1,6 +1,6 @@
 """The "flow" poster of the map (Jason, 2026-12-17).
 
-Usage: python scripts/phase3/poster_flow.py --graph MAP.json [--out DIR] [--inches 40] [--dpi 150] [--name poster-flow]
+Usage: python poster/poster_flow.py --graph MAP.json [--out DIR] [--inches 40] [--dpi 150] [--name poster-flow]
 Writes DIR/<name>.pdf (print) and .png.
 
 Brief (Jason): white background; pastel colours; text only for the top few nodes; white space between sections;

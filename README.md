@@ -22,7 +22,11 @@ Two more files are too big for git and come with the [latest release](https://gi
 4. **Clean.** Wide nodes are split into families of similar work, and checks fix reversed links, vague parents and misplaced steps. Then the authors' own links between steps are put back as further edges: a link that a longer path already covers is removed, and the rest are walked down to the most specific step they lead to (`pipeline/4_clean.sh`, `pipeline/lib/refine_links.py`).
 5. **Export.** The map is written as the files the web page and the tool read (`pipeline/5_export.py`).
 
-The poster is drawn from the map by `poster/make_poster.sh`, with no model calls.
+The poster is drawn from the map by `poster/make_poster.sh`, with no model calls. It needs `pip install numpy scipy matplotlib`, about 8 GB of memory and 10 to 20 minutes, and writes the day and night posters (PNG and PDF) to `poster/out/`. With `gcc` installed, the layout step compiles a small C helper and runs about 50 times faster.
+
+```
+poster/make_poster.sh
+```
 
 The steps call OpenAI models (key in `.env` as `OPENAI_API_KEY`) and need `pip install openai numpy matplotlib`. They follow our working file layout, so expect to adjust paths, and model output varies, so a rerun will not match our files exactly.
 

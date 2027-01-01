@@ -1,7 +1,7 @@
 """Write the poster's colours for the web explorer (Jason, 2026-12-22: "color code the interactive rows by their colors
 on the poster").
 
-Usage: python scripts/phase3/poster_colours.py LAYOUT.pkl site/public/data/poster-colours.json
+Usage: python poster/poster_colours.py LAYOUT.pkl poster-colours.json
 Reads a layout saved by poster_flow_variants.py --save-layout (make_poster.sh keeps it as $WORK/layout.pkl) and writes
 {"line": [L, C], "cool": [h0, h1, dL, dC], "branches": {short name: hue}, "hues": {label: hue}}: the OKLCH hue of every
 node the poster can name (hand-built nodes and groups), the hue band's middle for each top branch, and the day palette's

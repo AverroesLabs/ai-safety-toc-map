@@ -1,7 +1,7 @@
 """Three poster designs for the full map (Jason, 2026-12-15), drawn from a map JSON (the full-size mock until the real
 map exists).
 
-Usage: python scripts/phase3/poster_designs.py --graph MAP.json --design burst|fan|rosettes [--out DIR] [--inches 40] [--dpi 150]
+Usage: python poster/poster_designs.py --graph MAP.json --design burst|fan|rosettes [--out DIR] [--inches 40] [--dpi 150]
 Writes DIR/poster-<design>.pdf (print) and .png.
 
 Brief (Jason): white ground, a chosen colour scheme; straight, natural-looking lines (the Opte Project map of the
