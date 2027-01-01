@@ -1054,8 +1054,8 @@ def design_tendrils(N, kids, size, G, cv, rng, iters=260):
         c["up"] = p_
     if ST.get("leaf_labels") and ST.get("leaf_final"):
         # The published poster's first steps as a fixed list by area (poster_first_steps_final.json). The judge picks
-        # from a shortlist that depends on the layout, and the layout on the copy of the map, so a poster drawn from
-        # another copy (the public map leaves out private sources) would otherwise show other steps.
+        # from a shortlist that depends on the layout, and the layout on the version of the map, so a poster drawn from
+        # a later version (the poster's layout is from 2026-12-22) would otherwise show other steps.
         fin = json.load(open(ST["leaf_final"]))
         by_label = {N[k]["label"]: k for k in ids if k in N}
         cv.leaf_jobs, missing = [], []
