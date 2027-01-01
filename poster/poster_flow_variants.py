@@ -1052,7 +1052,23 @@ def design_tendrils(N, kids, size, G, cv, rng, iters=260):
         while p_ and p_ not in cand_ids:
             p_ = nodes[p_]["par"] if p_ in nodes else None
         c["up"] = p_
-    if ST.get("leaf_labels"):
+    if ST.get("leaf_labels") and ST.get("leaf_final"):
+        # The published poster's first steps as a fixed list by area (poster_first_steps_final.json). The judge picks
+        # from a shortlist that depends on the layout, and the layout on the copy of the map, so a poster drawn from
+        # another copy (the public map leaves out private sources) would otherwise show other steps.
+        fin = json.load(open(ST["leaf_final"]))
+        by_label = {N[k]["label"]: k for k in ids if k in N}
+        cv.leaf_jobs, missing = [], []
+        for area_, txts in fin.items():
+            ks = [by_label[t] for t in txts if t in by_label]
+            missing += [t for t in txts if t not in by_label]
+            cv.leaf_jobs.append(dict(area=area_, picks=[N[k]["label"] for k in ks],
+                                     pool=[dict(txt=N[k]["label"], leaf=tuple(float(v) for v in pos[k]),
+                                                col=oklch(*PAL["example"], nodes[k]["it"]["hue"])) for k in ks]))
+        if missing:
+            print(f"first steps not in this map, left out: {len(missing)}: " + "; ".join(missing), flush=True)
+        leaf_build(cv)
+    elif ST.get("leaf_labels"):
         # First steps by impact area (Jason: concrete, and covering the areas representatively). Each area (a branch's
         # group, split into its own sub-areas) gets a share of LEAF_N slots that grows with the square root of its steps,
         # at least one; in each area the judge picks that many distinct, concrete actions from a shortlist of its leaf
@@ -1107,7 +1123,8 @@ def leaf_build(cv):
     """The first steps for the edges from cv.leaf_jobs: the judge's picks, with leaf_exclude's steps swapped for the next
     unused step of the same shortlist (poster/poster_edge_exclude.json) and leaf_keep thinning them (each area
     its share, at least one, the judge's first picks first). No judge calls."""
-    excl = set(json.load(open(ST["leaf_exclude"]))["exclude"]) if ST.get("leaf_exclude") else set()
+    fixed = bool(ST.get("leaf_final"))                       # a fixed list is already swapped and thinned
+    excl = set(json.load(open(ST["leaf_exclude"]))["exclude"]) if ST.get("leaf_exclude") and not fixed else set()
     used, chosen, swapped = set(), [], []
     for j in cv.leaf_jobs:
         used.update(j["picks"])
@@ -1121,7 +1138,7 @@ def leaf_build(cv):
         chosen.append(keep)
     if excl:
         print(f"first steps: {len(excl)} excluded, {len(swapped)} swapped in: " + "; ".join(swapped), flush=True)
-    if ST.get("leaf_keep"):
+    if ST.get("leaf_keep") and not fixed:
         tot_ = sum(len(ks) for ks in chosen)
         r_ = ST["leaf_keep"] / max(1, tot_)
         chosen = [ks[:max(1, round(len(ks) * r_))] for ks in chosen]

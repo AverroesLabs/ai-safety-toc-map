@@ -1,0 +1,160 @@
+{
+ "X-risk > Disempowerment > The economy, culture and states keep serving people": [
+  "Researchers test recommender systems' effects on views and violence acceptance"
+ ],
+ "X-risk > Disempowerment > Key decisions and roles stay with people": [
+  "Lawmakers write a law banning AIs from company officer roles"
+ ],
+ "X-risk > Disempowerment > People's say over society grows stronger": [
+  "A popular movement calls for legally binding citizens\u2019 assemblies on AI"
+ ],
+ "X-risk > Disempowerment > Other steps toward Disempowerment": [
+  "Organizations periodically perform tasks without AI assistance"
+ ],
+ "X-risk > Concentration of power > People with power stay accountable": [
+  "Internal auditors report directly to the board",
+  "The government introduces mandatory AI testing disclosure requirements",
+  "Nonprofit board members report mission progress to attorneys general"
+ ],
+ "X-risk > Concentration of power > No small group holds the power advanced AI brings": [
+  "States manufacture AI chips domestically"
+ ],
+ "X-risk > Concentration of power > AI does not help any person or group amass illegitimate power": [
+  "Developers train automated AI researchers to refuse covert goal changes"
+ ],
+ "X-risk > Loss of control > Alignment": [
+  "Monitors inspect frontier models\u2019 reasoning traces",
+  "Researchers probe neural network internals",
+  "AI models debate each other before a human judge",
+  "Developers repeatedly collect human preferences on model outputs"
+ ],
+ "X-risk > Loss of control > Control": [
+  "Developers sandbox AI systems",
+  "A weaker trusted model monitors the AI model",
+  "AI companies avoid directly training on chain-of-thought"
+ ],
+ "X-risk > Loss of control > AI systems are not capable enough to overpower or evade humans": [
+  "Legislators introduce a bill to ban artificial superintelligence",
+  "Researchers improve sandbagging detection protocols",
+  "Policymakers control access to frontier AI compute"
+ ],
+ "X-risk > Loss of control > Society's defences withstand and stop AI-enabled harm": [
+  "Developers build adversarially robust AI-enabled anomaly detection",
+  "Nation-states invest in analogue redundancy for critical infrastructure"
+ ],
+ "X-risk > Loss of control > Corrigibility": [
+  "Researchers build a behavioral benchmark of corrigibility"
+ ],
+ "X-risk > Loss of control > Cooperative AI": [
+  "Researchers create multi-agent challenges involving cooperation, communication and betrayal"
+ ],
+ "X-risk > Loss of control > AI systems gain more from cooperating than from resisting": [
+  "Researchers experiment with deals with current AIs"
+ ],
+ "X-risk > Loss of control > Other steps toward Loss of control": [
+  "Developers fine-tune language models against self-replication using RLHF"
+ ],
+ "X-risk > Misuse > Models do not help attackers": [
+  "Researchers test AI robustness against adversarial inputs",
+  "Researchers adversarially train models with latent perturbations"
+ ],
+ "X-risk > Misuse > Attackers cannot get models with dangerous capabilities": [
+  "Developers release models in stages",
+  "Firms red-team their models before release"
+ ],
+ "X-risk > Misuse > Dangerous knowledge does not reach attackers": [
+  "An internal board reviews research for dual-use applications before release"
+ ],
+ "X-risk > Misuse > Other steps toward Misuse": [
+  "Providers screen customers before granting access to high-misuse-potential models"
+ ],
+ "X-risk > Accidents > AI systems are built and checked with established safety-engineering practice": [
+  "Organizations implement mitigations for red-team findings",
+  "The developer expands regression tests for known failure modes"
+ ],
+ "X-risk > Accidents > Robustness": [
+  "Developers incorporate novel failure situations into training"
+ ],
+ "X-risk > Accidents > Other steps toward Accidents": [
+  "Developers extensively test autonomous agents in sandboxed environments"
+ ],
+ "X-risk > War > AI does not cause wars": [
+  "US and Chinese leaders reaffirm human control over nuclear use"
+ ],
+ "X-risk > War > AI does not make wars more destructive": [
+  "Campaigners push governments to ban lethal autonomous weapons"
+ ],
+ "Flourishing > Civilizational expansion > Civilizations build and sustain off-world settlements": [
+  "Researchers study how to create isolated ecosystems and climates"
+ ],
+ "Flourishing > Flourishing > Other steps toward Flourishing": [
+  "Developers use self-play to train transferable epistemic and conceptual skills"
+ ],
+ "Flourishing > Power stays broadly distributed after advanced AI > People keep agency and take part in decisions about AI and society": [
+  "Researchers develop and test agents representing diverse human perspectives"
+ ],
+ "Flourishing > Power stays broadly distributed after advanced AI > Economic and political power stays spread out": [
+  "Sovereign wealth funds invest in compute infrastructure"
+ ],
+ "Flourishing > The interests of all sentient beings, including digital minds, are respected > Humans and AI systems cooperate": [
+  "Developers build interfaces for human\u2013AI complementarity"
+ ],
+ "Flourishing > The interests of all sentient beings, including digital minds, are respected > Digital minds' interests and rights are respected": [
+  "Researchers test AI behavior under hypothetical rights and responsibilities"
+ ],
+ "Flourishing > The interests of all sentient beings, including digital minds, are respected > Other steps toward The interests of all sentient beings, including digital minds, are respected": [
+  "Researchers test whether models\u2019 moral consideration for animals generalizes"
+ ],
+ "Flourishing > Humanity makes wise, well-informed decisions about its future > AI helps people reason and decide well": [
+  "Developers build a research assistant using factored cognition"
+ ],
+ "Flourishing > Humanity makes wise, well-informed decisions about its future > Society makes good collective decisions about AI": [
+  "Participants prototype new institutions and coordination mechanisms for AI"
+ ],
+ "Flourishing > Humanity makes wise, well-informed decisions about its future > Other steps toward Humanity makes wise, well-informed decisions about its future": [
+  "Researchers test existing forecasting and decision-making techniques"
+ ],
+ "Flourishing > Humanity makes wise, well-informed decisions about its future > Moral pluralism": [
+  "Participants articulate their values through language model interviews"
+ ],
+ "Flourishing > Humanity makes wise, well-informed decisions about its future > Commitments stay revisable and no values are locked in too early": [
+  "Researchers develop voiding mechanisms and safeguards for early deals"
+ ],
+ "Flourishing > AI systems hold good values > Other steps toward AI systems hold good values": [
+  "Researchers develop a benchmark for animal welfare concern",
+  "Developers finetune models on difficult ethical advice"
+ ],
+ "Flourishing > AI systems hold good values > AI systems follow legitimate norms when people disagree": [
+  "Researchers compare AI constitutions' prescriptions for hypothetical cases"
+ ],
+ "Flourishing > The benefits of advanced AI are broadly shared > AI improves health and speeds up science": [
+  "Researchers mechanistically extract biological knowledge from single-cell foundation models"
+ ],
+ "Flourishing > The benefits of advanced AI are broadly shared > Prosperity is broadly shared, including through job displacement": [
+  "Researchers propose a voluntary windfall-sharing mechanism"
+ ],
+ "Flourishing > The benefits of advanced AI are broadly shared > Other steps toward The benefits of advanced AI are broadly shared": [
+  "UN offers AI scholarships to experts from lower-income countries"
+ ],
+ "Flourishing > Humanity's non-AI problems are solved > Other steps toward Humanity's non-AI problems are solved": [
+  "Researchers monitor complex data in real time for pandemic signs"
+ ],
+ "S-risk > S-risk > Other steps toward S-risk": [
+  "Researchers develop measurements for s-risk-conducive properties"
+ ],
+ "S-risk > Agential s-risks > Conflicts and threats involving AI do not cause astronomical suffering": [
+  "Rival actors use AI to negotiate positive-sum agreements"
+ ],
+ "S-risk > Agential s-risks > Worst-case AI safety": [
+  "Developers exclude vicious characters from decision-making LLMs' training data"
+ ],
+ "S-risk > Agential s-risks > Malevolent or fanatical actors do not shape the long-term future": [
+  "AI projects subject researchers to background checks"
+ ],
+ "S-risk > Incidental s-risks > AI welfare": [
+  "Researchers test hypotheses about consciousness using attention schema models"
+ ],
+ "S-risk > Natural s-risks > Researchers advance wild-animal welfare research": [
+  "Researchers advance wild-animal welfare research"
+ ]
+}

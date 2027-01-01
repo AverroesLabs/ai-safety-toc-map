@@ -17,9 +17,10 @@ export PYTHONPATH=poster
 
 # 2. The layout (about 8 minutes): the force layout with moves capped by length (no grid), fine steps, and edges kept
 #    from facing the root. The first steps for the edges come from the judge's cached picks (poster_first_steps.json),
-#    so no API calls are made. Saved, so steps 3 and 4 only redraw.
+#    so no API calls are made; the published poster's final list (poster_first_steps_final.json) fixes which are shown.
+#    Saved, so steps 3 and 4 only redraw.
 LAYOUT="--minw 0.22 --set lw_k=14 --set lw_exp=0.5 --set clip=norm --set step=0.005 --set angle_k=4.0 --set angle_min=0.1 \
- --set angle_minlen=0.015 --set leaf_labels=true --set dot_k=1.8 --set picks_cache=poster/poster_first_steps.json"
+ --set angle_minlen=0.015 --set leaf_labels=true --set dot_k=1.8 --set picks_cache=poster/poster_first_steps.json --set leaf_final=poster/poster_first_steps_final.json"
 [ -s "$WORK/layout.pkl" ] || $PY -u poster/poster_flow_variants.py --graph "$WORK/slim.json" --design tendrils \
   --style base --page a0 --dpi 40 --palette vivid-cool --png-only --out "$WORK" --tag layout-preview $LAYOUT \
   --save-layout "$WORK/layout.pkl"
@@ -31,7 +32,7 @@ DRAW="--design tendrils --style base --page a0 --minw 0.22 --set lw_k=14 --set l
  --set label_place=centroid --set label_t=0.5 --set label_box=0.75 --set label_align=center --set branch_box=0.75 \
  --set root_fs=72 --set label_file=poster/label-positions.json \
  --set label_names=poster/poster_label_names.json --set leaf_exclude=poster/poster_edge_exclude.json \
- --set leaf_pt=20 --set leaf_keep=50 --load-layout $WORK/layout.pkl"
+ --set leaf_pt=20 --set leaf_keep=50 --set leaf_final=poster/poster_first_steps_final.json --load-layout $WORK/layout.pkl"
 
 # 4. Day and night, 300 dpi, PNG and PDF.
 for PAL in vivid-cool night-cool; do

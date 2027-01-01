@@ -24,6 +24,8 @@ Two more files are too big for git and come with the [latest release](https://gi
 
 The poster is drawn from the map by `poster/make_poster.sh`, with no model calls. It needs `pip install numpy scipy matplotlib`, about 8 GB of memory and 10 to 20 minutes, and writes the day and night posters (PNG and PDF) to `poster/out/`. With `gcc` installed, the layout step compiles a small C helper and runs about 50 times faster.
 
+The poster was drawn from our working copy of the map, which also has the theories of change from private sources. The public map leaves those out, so a rebuilt poster has the same shape and the same first steps down the sides (`poster/poster_first_steps_final.json`), but its lines fall a little differently, the steps sit in a slightly different order, and one step the public map does not draw is left out.
+
 ```
 poster/make_poster.sh
 ```
